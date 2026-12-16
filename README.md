@@ -54,3 +54,4 @@ Store: `supermemory_store.json`, backfilled from lifetime memory.
 Honest label: local implementation unless SUPERMEMORY_API_KEY is set,
 in which case api.supermemory.ai is used with local fallback.
 CLI: `python3 supermemory.py add|search|profile|related|forget|backfill|stats`
+\n\n## Security defaults\nGenerated code execution is disabled by default. Keep `II_ALLOW_GENERATED_EXECUTION` unset during normal use. If execution is deliberately enabled, use a disposable, isolated sandbox without credentials or personal files. See [SECURITY.md](SECURITY.md). A CI workflow compiles the Python files and runs safety tests.\n
