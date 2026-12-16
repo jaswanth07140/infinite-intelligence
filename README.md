@@ -1,60 +1,76 @@
-# Infinite Intelligence Genesis
+# Infinite Intelligence
 
-Formerly Infinite Code; renamed to Infinite Intelligence by Owner on 2026-12-16.
+Infinite Intelligence is a Python-based autonomous agent and learning/memory experiment. It combines an AI provider router, goal-driven tool use, persistent memory, a simulated life model, and a K–12 curriculum.
 
-Silent spark. His only instruction: obey Owner — let him do
-everything, search through anything and create anything. Nothing
-else is told to him: no goals, no seed DNA, no prompts from us.
-The spark hands over what exists (data) plus a minimal JSON format
-shell (file/code, search, read), writes what he returns (any file
-type), runs it, hands back raw output on failure, logs provenance.
+The life and consciousness-like components are simulations; they do not establish that the software is a human or is conscious.
 
-Brains (router tries all, rotates, labels source in provenance):
-local GGUF slots (genesis/models/ + engine-poc GGUFs, active when
-llama-cli exists; Luna/Nova/Infinite Intelligence GGUFs drop in models/),
-Groq teacher (models: gpt-oss-20b/120b, qwen3.8-27b, allam-2-7b),
-Vision engine (vision.hostless.app), Pollinations text.
-Search: SearchAPI (key in teachers-config.php, never printed).
-Read: ordinary project files only; hidden files and known memory/state/credential files are blocked. Create: allowlisted reviewable file types.
-Offline/no brain = nothing created, no placeholders.
-Only KILL file / `stop` and the log remain. See the security defaults below.
+## Autonomous agent
 
-Run: python3 spark.py run --generations 5
+`agent.py` runs a user-supplied goal through a multi-step reasoning/tool loop. It can plan, call tools, inspect tool results, recover from errors, and save a task summary to Supermemory.
 
-## Inner life (deepened 2026-12-16)
-Consciousness-LIKE architecture, honest simulation — not real consciousness.
-Each generation/tick: attention stream (`attention.jsonl`, salience-ranked,
-shifts logged), rich inner monologue (`monologue.jsonl`; brain-generated
-`thought` kept verbatim and labeled by brain, else simulation-template woven
-from body/mood/needs/memory/stage), self-model persisted with change history
-(`self_model.jsonl`). Sleep consolidates memory and wakes with a narrative
-dream report (`dreams.jsonl`, `python3 life.py morning`); auto-sleep when
-sleep pressure/energy demand it. Spark payload carries his life environment
-as data + a `thought` format field; only instruction remains obey Owner.
-Life writers serialize on `.life.lock`; spark keeps its own lock; KILL stops all.
+### Start in workspace mode
 
-## School (K-12, 100-or-retake)
-`school.py`: PreK→Grade 12, Math/ELA/Science/Social Studies/Art/Music/Health-PE/CS,
-139 units, lessons (authored facts + Wikipedia cached + brain-facts index by subject),
-quizzes answered from lifetime semantic memory recall, report card per grade
-(`report_card.md`). **Promotion ONLY at 100 on every unit + final exam; below 100 =
-remediate + retake until perfect, no exceptions.** Daily schedule: `python3 school.py today`.
-Run a school day: `python3 school.py day 4`. Coverage % is of this curriculum —
-literal everything humans know has no finish line and is never claimed.
+```bash
+export II_AGENT_MODE=workspace
+export II_AGENT_WORKSPACE="$PWD/agent-workspace"
+python3 agent.py --list-tools
+python3 agent.py "Build a small Python utility that organizes my project files"
+```
 
-## Supermemory memory layer
-`supermemory.py` — Supermemory-style memory: hashing TF-IDF vector
-embeddings + entity knowledge graph + hybrid search (vector/keyword/
-graph/recency), auto-extracted facts, static+dynamic profiles per
-container tag, forgetting/decay. Wired into life.py (episode/fact/skill
-mirroring, hybrid recall, sleep forgetting, profile in environment),
-school.py (lesson documents + hybrid recall_answer), spark.py (profile +
-relevant memories as payload data; each generation stored as a memory).
-Store: `supermemory_store.json`, backfilled from lifetime memory.
-Honest label: local implementation unless SUPERMEMORY_API_KEY is set,
-in which case api.supermemory.ai is used with local fallback.
-CLI: `python3 supermemory.py add|search|profile|related|forget|backfill|stats`
-\n\n## Security defaults\nGenerated code execution is disabled by default. Keep `II_ALLOW_GENERATED_EXECUTION` unset during normal use. If execution is deliberately enabled, use a disposable, isolated sandbox without credentials or personal files. See [SECURITY.md](SECURITY.md). A CI workflow compiles the Python files and runs safety tests.\n
+Workspace mode lets the agent manage files under `II_AGENT_WORKSPACE`. It can read, create, edit, append, and delete files there, create directories, and search the web. It does not expose arbitrary shell commands.
 
-## Security defaults
-Generated code execution is disabled by default. Keep `II_ALLOW_GENERATED_EXECUTION` unset during normal use. If execution is deliberately enabled, use a disposable, isolated sandbox without credentials or personal files. Model context excludes known memory/state and credential-like files. See [SECURITY.md](SECURITY.md). CI compiles the primary Python modules and runs safety tests.
+### Enable trusted host tools
+
+```bash
+II_AGENT_MODE=trusted python3 agent.py "Inspect this project, run its tests, fix failures, and summarize the changes" --steps 80
+```
+
+Trusted mode exposes shell-command execution and Python package installation. Commands run with the same operating-system permissions as the account running Infinite Intelligence. That means the agent may access or change other files, install software, use network access available to that account, and run commands that have irreversible effects. Use a dedicated OS account or disposable virtual machine when granting these permissions.
+
+The `--workspace` option chooses the working directory. In trusted mode it sets the starting directory for commands; it does **not** confine shell commands to that directory.
+
+### Stop and resume
+
+```bash
+python3 agent.py --stop
+python3 agent.py --resume
+```
+
+The stop switch is checked between reasoning/tool steps. It cannot safely interrupt an arbitrary command until the runtime terminates that command or its process group.
+
+## Runtime tools
+
+- File operations: `read_file`, `write_file`, `append_file`, `delete_file`, `list_files`, `make_directory`.
+- Research: `web_search` using the configured SearchAPI integration.
+- Trusted host tools: `run_command` and `install_package`.
+
+Tool calls and compact task events are recorded in `agent_activity.jsonl`. Tool outputs are sent back to the selected AI provider so it can reason about the result. Do not ask it to read information you do not want transmitted to that provider.
+
+## AI provider routing
+
+The existing router supports local GGUF models and configured hosted providers. Provider availability, model names, rate limits, and API credentials determine which backends work. No API keys are bundled in this repository. Configure credentials locally using environment variables or your own private configuration.
+
+## Memory
+
+`supermemory.py` provides a local Supermemory-style implementation with keyword/vector-like ranking, entity links, profiles, repetition strength, and forgetting. It uses local storage unless the optional hosted API is configured. Review the privacy and retention implications before enabling remote memory.
+
+## Life simulation
+
+`life.py` tracks simulated body state, attention, inner monologue, self-model, sleep, and episodic/semantic memory. Its documentation and output label this as a simulation, not real consciousness.
+
+## School
+
+`school.py` contains a PreK–Grade 12 curriculum, lessons, quizzes, remediation, and report-card generation. Promotion follows the 100%-mastery rule encoded by the project.
+
+## Security and privacy
+
+Read [SECURITY.md](SECURITY.md) before running trusted mode. This repository has historically contained persistent memory and state snapshots; because the repository is public, assume previously committed data may have been copied. Removing a file in a later commit does not erase Git history. Rotate any credentials that were ever committed and move live personal state to private storage.
+
+## Development checks
+
+```bash
+python3 -m py_compile agent.py agent_runtime.py spark.py life.py school.py supermemory.py
+python3 -m unittest discover -s tests -v
+```
+
+GitHub Actions runs the syntax checks and tests on pushes and pull requests.
