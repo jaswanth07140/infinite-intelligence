@@ -79,7 +79,7 @@ def payload(generation, extra=None, budget=14000):
 
 def parse(raw):
     raw = raw.strip()
-    if re.match(r"^```(?:sh|bash)\\b", raw, re.I):
+    if re.match(r"^```(?:sh|bash)\b", raw, re.I):
         raise ValueError("shell-script output is not accepted; generate a reviewable supported file instead")
     m = re.search(r"```(?:python|py|html|js|json|md|text|css)?\n(.*?)```", raw, re.S)
     if m and '"file"' not in raw[:200]:
@@ -272,7 +272,7 @@ def read_any(path):
         fp.relative_to(ROOT.resolve())
         rel = fp.relative_to(ROOT.resolve()).as_posix()
         blocked = re.compile(
-            r"(^|/)(?:\\.env(?:\\..*)?|.*(?:secret|credential|private.?key|memory|provenance|attention|monologue|dream|life_state|lifetime_memory|supermemory_store|state|school_state|learning_log|day_log|developmental_log|self_model).*|id_rsa|.*\\.(?:pem|key))$",
+            r"(^|/)(?:\.env(?:\..*)?|.*(?:secret|credential|private.?key|memory|provenance|attention|monologue|dream|life_state|lifetime_memory|supermemory_store|state|school_state|learning_log|day_log|developmental_log|self_model).*|id_rsa|.*\.(?:pem|key))$",
             re.I,
         )
         if any(part.startswith(".") for part in Path(rel).parts) or blocked.search(rel):
