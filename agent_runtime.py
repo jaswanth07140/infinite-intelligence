@@ -20,6 +20,7 @@ import subprocess
 import time
 import socket
 import urllib.request
+import threading
 from urllib.parse import urlparse
 from pathlib import Path
 from typing import Any
@@ -126,8 +127,11 @@ class AgentRuntime:
                 result = self._fetch_url(args.get("url"))
             elif name == "run_command":
                 result = self._run_command(args)
-                if result.get("returncode") != 0 or result.get("timed_out"):
-                    raise RuntimeError("command failed or timed out")
+                if result.get("returncode") != 0 or result.get("timed_out") or result.get("stopped"):
+                    reason = "stopped" if result.get("stopped") else "timed out" if result.get("timed_out") else "exited unsuccessfully"
+                    return {"ok": False, "tool": name, "result": result,
+                            "error": f"command {reason}",
+                            "elapsed_seconds": round(time.time() - started, 3)}
             elif name == "install_package":
                 if not self.trusted:
                     raise PermissionError("install_package requires II_AGENT_MODE=trusted")
@@ -135,8 +139,11 @@ class AgentRuntime:
                 if not isinstance(package, str) or not package.strip():
                     raise ValueError("package must be non-empty text")
                 result = self._run_command({"command": f"{shlex.quote(os.sys.executable)} -m pip install {shlex.quote(package)}", "timeout_seconds": 900})
-                if result.get("returncode") != 0 or result.get("timed_out"):
-                    raise RuntimeError("package installation failed or timed out")
+                if result.get("returncode") != 0 or result.get("timed_out") or result.get("stopped"):
+                    reason = "stopped" if result.get("stopped") else "timed out" if result.get("timed_out") else "exited unsuccessfully"
+                    return {"ok": False, "tool": name, "result": result,
+                            "error": f"package installation {reason}",
+                            "elapsed_seconds": round(time.time() - started, 3)}
             else:
                 raise ValueError(f"unknown tool: {name}")
             return {"ok": True, "tool": name, "result": result, "elapsed_seconds": round(time.time() - started, 3)}
@@ -187,27 +194,90 @@ class AgentRuntime:
         timeout = int(args.get("timeout_seconds", 120))
         if timeout < 1 or timeout > 3600:
             raise ValueError("timeout_seconds must be between 1 and 3600")
+
         process = subprocess.Popen(
-            command,
-            shell=True,
-            cwd=str(self.workspace),
-            stdin=subprocess.DEVNULL,
-            stdout=subprocess.PIPE,
-            stderr=subprocess.STDOUT,
-            text=True,
-            errors="replace",
-            start_new_session=True,
-        )
+            command, shell=True, cwd=str(self.workspace), stdin=subprocess.DEVNULL,
+            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, start_new_session=(os.name == "posix"))
+        output_tail = bytearray()
+        output_bytes = 0
+
+        def drain_output() -> None:
+            nonlocal output_bytes
+            assert process.stdout is not None
+            while True:
+                chunk = process.stdout.read(8192)
+                if not chunk:
+                    break
+                output_bytes += len(chunk)
+                output_tail.extend(chunk)
+                if len(output_tail) > 50_000:
+                    del output_tail[:-50_000]
+
+        reader = threading.Thread(target=drain_output, name="ii-command-output", daemon=True)
+        reader.start()
         try:
-            output, _ = process.communicate(timeout=timeout)
-            return {"returncode": process.returncode, "output": (output or "")[-50_000:]}
-        except subprocess.TimeoutExpired:
+            import agent_state
+            should_stop = agent_state.stop_requested
+        except Exception:
+            should_stop = lambda: False
+
+        deadline = time.monotonic() + timeout
+        timed_out = False
+        stopped = False
+        while process.poll() is None:
+            if should_stop():
+                stopped = True
+                break
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                timed_out = True
+                break
             try:
-                os.killpg(process.pid, signal.SIGKILL)
+                process.wait(timeout=min(0.2, remaining))
+            except subprocess.TimeoutExpired:
+                pass
+
+        if timed_out or stopped:
+            try:
+                if os.name == "posix":
+                    os.killpg(process.pid, signal.SIGTERM)
+                else:
+                    process.terminate()
             except ProcessLookupError:
                 pass
-            output, _ = process.communicate()
-            return {"returncode": process.returncode, "timed_out": True, "output": (output or "")[-50_000:]}
+            except OSError:
+                process.terminate()
+            try:
+                process.wait(timeout=2)
+            except subprocess.TimeoutExpired:
+                try:
+                    if os.name == "posix":
+                        os.killpg(process.pid, signal.SIGKILL)
+                    else:
+                        process.kill()
+                except ProcessLookupError:
+                    pass
+                process.wait()
+        else:
+            process.wait()
+
+        reader.join(timeout=3)
+        if reader.is_alive():
+            try:
+                if os.name == "posix":
+                    os.killpg(process.pid, signal.SIGKILL)
+            except (ProcessLookupError, OSError):
+                pass
+            reader.join(timeout=2)
+
+        return {
+            "returncode": process.returncode,
+            "output": bytes(output_tail).decode("utf-8", errors="replace"),
+            "output_bytes": output_bytes,
+            "output_truncated": output_bytes > len(output_tail),
+            "timed_out": timed_out,
+            "stopped": stopped,
+        }
 
 
 def main() -> int:
