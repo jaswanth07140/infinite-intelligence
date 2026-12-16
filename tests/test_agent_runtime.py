@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 from agent_runtime import AgentRuntime
@@ -48,6 +49,28 @@ class AgentRuntimeTests(unittest.TestCase):
             runtime = AgentRuntime(workspace=tmp, mode="workspace")
             result = runtime.call("fetch_url", {"url": "http://127.0.0.1/"})
             self.assertFalse(result["ok"])
+
+    def test_trusted_command_output_is_bounded(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="trusted")
+            result = runtime.call("run_command", {
+                "command": "python -c \"import sys; sys.stdout.write('x' * 200000)\""
+            })
+            self.assertTrue(result["ok"])
+            self.assertEqual(result["result"]["output_bytes"], 200000)
+            self.assertTrue(result["result"]["output_truncated"])
+            self.assertLessEqual(len(result["result"]["output"]), 50000)
+
+    def test_stop_switch_terminates_running_command(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="trusted")
+            with patch("agent_state.stop_requested", side_effect=[False, True, True]):
+                result = runtime.call("run_command", {
+                    "command": "python -c \"import time; time.sleep(10)\"",
+                    "timeout_seconds": 20,
+                })
+            self.assertFalse(result["ok"])
+            self.assertTrue(result["result"]["stopped"])
 
     def test_search_requires_nonempty_query(self):
         with tempfile.TemporaryDirectory() as tmp:
