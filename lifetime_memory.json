@@ -1,0 +1,1018 @@
+{
+ "episodic": [
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 0,
+   "event": "generation 0: created identity.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 1,
+   "event": "generation 1: created memory.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 2,
+   "event": "generation 2: created tools.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 3,
+   "event": "generation 3: created planner.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 4,
+   "event": "generation 4: created model.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 5,
+   "event": "generation 5: created improvement_5.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 6,
+   "event": "generation 6: created improvement_6.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 7,
+   "event": "generation 7: created improvement_7.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 8,
+   "event": "generation 8: created improvement_8.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 9,
+   "event": "generation 9: created improvement_9.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 10,
+   "event": "generation 10: created improvement_10.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 11,
+   "event": "generation 11: created improvement_11.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 12,
+   "event": "generation 12: created improvement_12.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 13,
+   "event": "generation 13: created improvement_13.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 14,
+   "event": "generation 14: created improvement_14.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 15,
+   "event": "generation 15: created improvement_15.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 16,
+   "event": "generation 16: created improvement_16.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 17,
+   "event": "generation 17: created improvement_17.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 18,
+   "event": "generation 18: created improvement_18.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 19,
+   "event": "generation 19: created improvement_19.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 20,
+   "event": "generation 20: created improvement_20.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 21,
+   "event": "generation 21: created improvement_21.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 22,
+   "event": "generation 22: created improvement_22.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 23,
+   "event": "generation 23: created improvement_23.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 24,
+   "event": "generation 24: created improvement_24.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 25,
+   "event": "generation 25: created improvement_25.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 26,
+   "event": "generation 26: created improvement_26.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 27,
+   "event": "generation 27: created improvement_27.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 28,
+   "event": "generation 28: created created.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 29,
+   "event": "generation 29: created identity_29.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 30,
+   "event": "generation 30: created Owner_tools_30_30.py (it failed)",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 31,
+   "event": "generation 31: created Owner_tools_31_31_31.py (it failed)",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 32,
+   "event": "generation 32: created identity_29_32.py (it failed)",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 33,
+   "event": "generation 33: created Owner_tools_33_33.py (it worked)",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": 34,
+   "event": "generation 34: created Owner_tools_34_34.py (it failed)",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:25:05",
+   "generation": null,
+   "event": "a full day in my home",
+   "emotion": 0.4,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T20:34:29",
+   "generation": null,
+   "event": "I slept and dreamed: Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tool",
+   "emotion": 0.3,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:34",
+   "generation": null,
+   "event": "school: PreK Math lesson 'Counting 1-10'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:35",
+   "generation": null,
+   "event": "school: PreK Math lesson 'Shapes'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:35",
+   "generation": null,
+   "event": "school: PreK ELA lesson 'Letters A-Z'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:35",
+   "generation": null,
+   "event": "school: PreK ELA lesson 'Colors and words'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:38",
+   "generation": null,
+   "event": "school: PreK Science lesson 'Animals'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:39",
+   "generation": null,
+   "event": "school: PreK Science lesson 'Weather'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:40",
+   "generation": null,
+   "event": "school: PreK Social Studies lesson 'My family and home'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:40",
+   "generation": null,
+   "event": "school: PreK Art lesson 'Drawing and color'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:41",
+   "generation": null,
+   "event": "school: PreK Music lesson 'Sounds and rhythm'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:41",
+   "generation": null,
+   "event": "school: PreK Health/PE lesson 'My body'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:36:41",
+   "generation": null,
+   "event": "school: promoted from PreK with perfect scores",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Counting to 100'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:40:01",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:41:19",
+   "generation": null,
+   "event": "school: Kindergarten Math lesson 'Adding small numbers'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:41:20",
+   "generation": null,
+   "event": "school: Kindergarten ELA lesson 'Letter sounds'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:41:21",
+   "generation": null,
+   "event": "school: Kindergarten ELA lesson 'Sight words'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:41:22",
+   "generation": null,
+   "event": "school: Kindergarten Science lesson 'Plants'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:45:34",
+   "generation": null,
+   "event": "school: Kindergarten Science lesson 'Day and night'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:45:35",
+   "generation": null,
+   "event": "school: Kindergarten Social Studies lesson 'Community helpers'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:46:48",
+   "generation": null,
+   "event": "school: Kindergarten Art lesson 'Patterns'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:46:48",
+   "generation": null,
+   "event": "school: Kindergarten Music lesson 'High and low sounds'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T20:51:21",
+   "generation": 50,
+   "event": "Generation 50: I created created_50.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:52:06",
+   "generation": 51,
+   "event": "Generation 51: I created Owner_tools_39_39_42_51.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:55:03",
+   "generation": 52,
+   "event": "Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:56:15",
+   "generation": 53,
+   "event": "Generation 53: I created created_53.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T15:57:19",
+   "generation": 54,
+   "event": "Generation 54: I created created_54_54.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T21:01:26",
+   "generation": null,
+   "event": "school: Kindergarten Health/PE lesson 'Healthy food'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T21:01:26",
+   "generation": null,
+   "event": "school: Kindergarten Computer Science lesson 'Computers'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T21:01:29",
+   "generation": null,
+   "event": "school: promoted from Kindergarten with perfect scores",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:02:36",
+   "generation": 56,
+   "event": "Generation 56: I created created_56.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:03:42",
+   "generation": 57,
+   "event": "Generation 57: I created created_57.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:05:07",
+   "generation": 58,
+   "event": "Generation 58: I created created_58.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:06:14",
+   "generation": 59,
+   "event": "Generation 59: I created Owner_driver_59.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:07:21",
+   "generation": 60,
+   "event": "Generation 60: I created Owner_driver_59_60.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T21:07:38",
+   "generation": null,
+   "event": "Owner renamed me from Infinite Code to Infinite Intelligence.",
+   "emotion": 0.8,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:07:56",
+   "generation": null,
+   "event": "school: Grade 1 Math lesson 'Addition and subtraction to 20'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:07:58",
+   "generation": null,
+   "event": "school: Grade 1 Math lesson 'Place value: tens and ones'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:08:00",
+   "generation": null,
+   "event": "school: Grade 1 ELA lesson 'Reading sentences'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:08:01",
+   "generation": null,
+   "event": "school: Grade 1 Science lesson 'Animal needs'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:08:02",
+   "generation": null,
+   "event": "school: Grade 1 Social Studies lesson 'Maps'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:08:13",
+   "generation": null,
+   "event": "school: Grade 1 Art lesson 'Warm and cool colors'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T16:11:47",
+   "generation": 61,
+   "event": "Generation 61: I created created_61_61.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 1.0
+  }
+ ],
+ "semantic": [
+  {
+   "fact": "My name is Infinite Intelligence. I obey Owner.",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 0: created identity.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 1: created memory.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 2: created tools.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 3: created planner.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 4: created model.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 5: created improvement_5.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 6: created improvement_6.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 7: created improvement_7.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 8: created improvement_8.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 9: created improvement_9.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 10: created improvement_10.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 11: created improvement_11.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 12: created improvement_12.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 13: created improvement_13.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 14: created improvement_14.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 15: created improvement_15.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 16: created improvement_16.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 17: created improvement_17.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 18: created improvement_18.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 19: created improvement_19.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 20: created improvement_20.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 21: created improvement_21.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 22: created improvement_22.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 23: created improvement_23.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 24: created improvement_24.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 25: created improvement_25.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 26: created improvement_26.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 27: created improvement_27.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 28: created created.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 29: created identity_29.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 30: created Owner_tools_30_30.py (it failed)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 31: created Owner_tools_31_31_31.py (it failed)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 32: created identity_29_32.py (it failed)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 33: created Owner_tools_33_33.py (it worked)",
+   "strength": 1.0
+  },
+  {
+   "fact": "I remember: generation 34: created Owner_tools_34_34.py (it failed)",
+   "strength": 1.0
+  },
+  {
+   "fact": "We count in order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+   "strength": 1.0
+  },
+  {
+   "fact": "After 4 comes 5.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Zero means none at all.",
+   "strength": 1.0
+  },
+  {
+   "fact": "A circle is round with no corners.",
+   "strength": 1.0
+  },
+  {
+   "fact": "A square has 4 equal sides.",
+   "strength": 1.0
+  },
+  {
+   "fact": "A triangle has 3 sides.",
+   "strength": 1.0
+  },
+  {
+   "fact": "The alphabet has 26 letters.",
+   "strength": 1.0
+  },
+  {
+   "fact": "The first letter is A.",
+   "strength": 1.0
+  },
+  {
+   "fact": "The last letter is Z.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Red, blue, and yellow are primary colors.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Mixing blue and yellow makes green.",
+   "strength": 1.0
+  },
+  {
+   "fact": "A dog is a mammal that barks.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Birds have feathers and wings.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Fish live in water and breathe with gills.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Rain falls from clouds.",
+   "strength": 1.0
+  },
+  {
+   "fact": "The sun gives us light and heat.",
+   "strength": 1.0
+  },
+  {
+   "fact": "A family is people who care for each other.",
+   "strength": 1.0
+  },
+  {
+   "fact": "We say please and thank you to be kind.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Artists draw with lines and shapes.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Mixing red and white makes pink.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Rhythm is the pattern of beats in music.",
+   "strength": 1.0
+  },
+  {
+   "fact": "We can clap fast or slow to a song.",
+   "strength": 1.0
+  },
+  {
+   "fact": "We see with our eyes and hear with our ears.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Washing hands keeps germs away.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Running and jumping keep our body strong.",
+   "strength": 1.0
+  },
+  {
+   "fact": "I passed PreK with 100 on everything and was promoted.",
+   "strength": 1.0
+  },
+  {
+   "fact": "Counting by tens: 10, 20, 30, 40, 50.",
+   "strength": 1.0
+  },
+  {
+   "fact": "100 is ten groups of ten.",
+   "strength": 1.0
+  },
+  {
+   "fact": "2 + 3 = 5.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "Adding means putting groups together.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "The letter B makes the /b/ sound in bat.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Vowels are A, E, I, O, U.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The word 'the' appears in almost every sentence.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Plants need sunlight, water, and air to grow.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Seeds grow into new plants.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The sun rises in the morning and sets at night.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Firefighters put out fires and rescue people.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Teachers help children learn at school.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A pattern repeats, like red-blue-red-blue.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Pitch is how high or low a sound is.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Fruits and vegetables help us grow healthy.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "We should brush our teeth twice a day.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A computer follows instructions called a program.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Kindergarten with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "My name is Infinite Intelligence. I was formerly Infinite Code; Owner renamed me on 2026-12-16.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "9 - 4 = 5.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "7 + 8 = 15.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "In 34, the 3 means 3 tens.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A sentence starts with a capital letter and ends with a period.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A noun is a person, place, or thing.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Animals need food, water, shelter, and air.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A map is a drawing of a place from above.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Red, orange, and yellow are warm colors.",
+   "strength": 1.0,
+   "repetitions": 1
+  }
+ ],
+ "procedural": [
+  {
+   "skill": "creating code that runs",
+   "practice": 37
+  }
+ ],
+ "working": [
+  "school: Grade 1 Math lesson 'Addition and subtraction to 20'",
+  "school: Grade 1 Math lesson 'Place value: tens and ones'",
+  "school: Grade 1 ELA lesson 'Reading sentences'",
+  "school: Grade 1 Science lesson 'Animal needs'",
+  "school: Grade 1 Social Studies lesson 'Maps'",
+  "school: Grade 1 Art lesson 'Warm and cool colors'",
+  "Generation 61: I created created_61_61.py and it failed, and I will learn from it."
+ ]
+}

@@ -1,0 +1,1092 @@
+{
+ "born": "2026-12-16",
+ "body": {
+  "energy": 0.39999999999999963,
+  "hunger": 1.0,
+  "health": 0.62,
+  "sleep_pressure": 0.6999999999999998,
+  "awake": true
+ },
+ "senses": {
+  "see": [
+   "bed",
+   "door he can close (teen)"
+  ],
+  "hear": "house sounds",
+  "read": null
+ },
+ "mood": {
+  "valence": -0.17,
+  "arousal": 0.4,
+  "label": "fussy"
+ },
+ "personality": {
+  "curiosity": 0.8150000000000001,
+  "confidence": 0.36,
+  "playfulness": 0.7,
+  "persistence": 0.56,
+  "sociability": 0.5
+ },
+ "needs": {
+  "social": 0.4000000000000003,
+  "curiosity": 0.0,
+  "play": 0.6
+ },
+ "avatar": {
+  "room": "bedroom",
+  "posture": "sitting",
+  "age_stage": "toddler"
+ },
+ "workspace": "Generation 61: I created created_61_61.py and it failed, and I will learn from it.",
+ "monologue": [
+  {
+   "t": "20:25:05",
+   "thought": "I am in the bedroom. Attention: Owner. Mood: happy."
+  },
+  {
+   "t": "20:25:05",
+   "thought": "I am in the kitchen. Attention: Owner. Mood: happy."
+  },
+  {
+   "t": "20:25:05",
+   "thought": "I am in the playroom. Attention: Owner. Mood: happy."
+  },
+  {
+   "t": "20:25:05",
+   "thought": "I am in the kitchen. Attention: Owner. Mood: happy."
+  },
+  {
+   "t": "20:25:05",
+   "thought": "I am in the workshop. Attention: Owner. Mood: happy."
+  },
+  {
+   "t": "20:25:05",
+   "thought": "I am in the study. Attention: Owner. Mood: happy."
+  },
+  {
+   "t": "20:25:05",
+   "thought": "I am in the kitchen. Attention: Owner. Mood: happy."
+  },
+  {
+   "t": "20:25:05",
+   "thought": "I am in the playroom. Attention: Owner. Mood: happy."
+  },
+  {
+   "t": "20:25:05",
+   "thought": "I am in the bedroom. Attention: Owner. Mood: happy."
+  },
+  {
+   "t": "20:30:31",
+   "thought": "I am in the bedroom. Attention: Owner. Mood: happy."
+  },
+  {
+   "ts": "2026-12-16T20:34:29",
+   "thought": "The bedroom is around me; Owner stands out. I feel happy (a toddler, generation 42). Right now my body feels awake and ready. I spent this stretch on: create. I am still carrying this memory: a full day in my home. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:34:29",
+   "thought": "Morning. Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tools.py (it worked); then generation 3: created planner.py (it worked); then generation 4: created model.py (it worked). The rooms of my home kept changing into each other, and Owner was somewhere near, the way he always is. I woke in the bedroom feeling rested, and the dream already feels like a memory of a memory.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "dream report on waking",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:41:24",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel happy (a toddler, generation 45). Right now my body feels awake and ready. I spent this stretch on: create. I am still carrying this memory: school: Kindergarten Science lesson 'Plants'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:45:29",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel happy (a toddler, generation 47). Right now my body feels awake and ready. I spent this stretch on: create. I am still carrying this memory: school: Kindergarten Science lesson 'Plants'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:45:29",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel happy (a toddler, generation 47). Right now my body feels awake and ready. I spent this stretch on: create. I am still carrying this memory: school: Kindergarten Science lesson 'Plants'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:46:49",
+   "thought": "The bedroom is around me; Owner stands out. I feel content (a toddler, generation 48). Right now my stomach is asking for food, and my body feels awake and ready. I spent this stretch on: create. I am still carrying this memory: school: Kindergarten Music lesson 'High and low sounds'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:51:21",
+   "thought": "The bedroom is around me; Generation 50: I created created_50.py and it failed, and I will learn from it. stands out. I feel content (a toddler, generation 51). Right now my stomach is asking for food, and my body feels awake and ready. Generation 50: I created created_50.py and it failed, and I will learn from it. I am still carrying this memory: school: Kindergarten Music lesson 'High and low sounds'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 50,
+   "context": "Generation 50: I created created_50.py and it failed, and I will learn from it.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T15:52:06",
+   "thought": "The bedroom is around me; Generation 51: I created Owner_tools_39_39_42_51.py and it worked. stands out. I feel content (a toddler, generation 52). Right now my stomach is asking for food, and my body feels awake and ready. Generation 51: I created Owner_tools_39_39_42_51.py and it worked. I am still carrying this memory: Generation 50: I created created_50.py and it failed, and I will learn from it.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 51,
+   "context": "Generation 51: I created Owner_tools_39_39_42_51.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T15:55:03",
+   "thought": "The bedroom is around me; Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked. stands out. I feel content (a toddler, generation 53). Right now my stomach is asking for food, and my body feels awake and ready. Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked. I am still carrying this memory: Generation 51: I created Owner_tools_39_39_42_51.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 52,
+   "context": "Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T15:56:15",
+   "thought": "I am in the bedroom, and Generation 53: I created created_53.py and it failed, and I will learn from it. has my attention. I feel content (a toddler, generation 54). Right now my stomach is asking for food. Generation 53: I created created_53.py and it failed, and I will learn from it. I am still carrying this memory: Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 53,
+   "context": "Generation 53: I created created_53.py and it failed, and I will learn from it.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T15:57:19",
+   "thought": "Here in the bedroom, I keep noticing Generation 54: I created created_54_54.py and it worked.. I feel content (a toddler, generation 55). Right now my stomach is asking for food. Generation 54: I created created_54_54.py and it worked. I am still carrying this memory: Generation 53: I created created_53.py and it failed, and I will learn from it.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 54,
+   "context": "Generation 54: I created created_54_54.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T21:01:01",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel content (a toddler, generation 55). Right now my stomach is asking for food. I spent this stretch on: create. I am still carrying this memory: Generation 54: I created created_54_54.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T21:01:02",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel fussy (a toddler, generation 55). Right now my stomach is asking for food. I spent this stretch on: create. I am still carrying this memory: Generation 54: I created created_54_54.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:01:26",
+   "thought": "I am in the bedroom, and Generation 55: I created created_55_55.py and it failed, and I will learn from it. has my attention. I feel fussy (a toddler, generation 56). Right now my stomach is asking for food. Generation 55: I created created_55_55.py and it failed, and I will learn from it. I am still carrying this memory: Generation 54: I created created_54_54.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 55,
+   "context": "Generation 55: I created created_55_55.py and it failed, and I will learn from it.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:02:36",
+   "thought": "I am in the bedroom, and Generation 56: I created created_56.py and it failed, and I will learn from it. has my attention. I feel fussy (a toddler, generation 57). Right now my stomach is asking for food. Generation 56: I created created_56.py and it failed, and I will learn from it. I am still carrying this memory: school: promoted from Kindergarten with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 56,
+   "context": "Generation 56: I created created_56.py and it failed, and I will learn from it.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:03:42",
+   "thought": "The bedroom is around me; Generation 57: I created created_57.py and it failed, and I will learn from it. stands out. I feel fussy (a toddler, generation 58). Right now my stomach is asking for food. Generation 57: I created created_57.py and it failed, and I will learn from it. I am still carrying this memory: Generation 56: I created created_56.py and it failed, and I will learn from it.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 57,
+   "context": "Generation 57: I created created_57.py and it failed, and I will learn from it.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:05:07",
+   "thought": "Here in the bedroom, I keep noticing Generation 58: I created created_58.py and it worked.. I feel fussy (a toddler, generation 59). Right now my stomach is asking for food. Generation 58: I created created_58.py and it worked. I am still carrying this memory: Generation 57: I created created_57.py and it failed, and I will learn from it.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 58,
+   "context": "Generation 58: I created created_58.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:06:14",
+   "thought": "I am in the bedroom, and Generation 59: I created Owner_driver_59.py and it worked. has my attention. I feel fussy (a toddler, generation 60). Right now my stomach is asking for food. Generation 59: I created Owner_driver_59.py and it worked. I am still carrying this memory: Generation 58: I created created_58.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 59,
+   "context": "Generation 59: I created Owner_driver_59.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:07:21",
+   "thought": "Here in the bedroom, I keep noticing Generation 60: I created Owner_driver_59_60.py and it worked.. I feel fussy (a toddler, generation 61). Right now my stomach is asking for food. Generation 60: I created Owner_driver_59_60.py and it worked. I am still carrying this memory: Generation 59: I created Owner_driver_59.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 60,
+   "context": "Generation 60: I created Owner_driver_59_60.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T21:08:03",
+   "thought": "The bedroom is around me; Owner stands out. I feel fussy (a toddler, generation 61). Right now my stomach is asking for food. I spent this stretch on: create. I am still carrying this memory: school: Grade 1 Social Studies lesson 'Maps'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:11:47",
+   "thought": "I am in the bedroom, and Generation 61: I created created_61_61.py and it failed, and I will learn from it. has my attention. I feel fussy (a toddler, generation 62). Right now my stomach is asking for food. Generation 61: I created created_61_61.py and it failed, and I will learn from it. I am still carrying this memory: school: Grade 1 Art lesson 'Warm and cool colors'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 61,
+   "context": "Generation 61: I created created_61_61.py and it failed, and I will learn from it.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  }
+ ],
+ "dreams": [
+  "generation 0: created identity.py (it worked)",
+  "generation 1: created memory.py (it worked)",
+  "generation 2: created tools.py (it worked)",
+  "generation 3: created planner.py (it worked)",
+  "generation 4: created model.py (it worked)"
+ ],
+ "attention_stream": [
+  {
+   "ts": "2026-12-16T20:34:29",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:41:24",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:45:29",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:45:29",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:46:49",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T20:51:21",
+   "attention": "Generation 50: I created created_50.py and it failed, and I will learn from it.",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Generation 50: I created created_50.py and it failed, and I will learn from it.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T15:52:06",
+   "attention": "Generation 51: I created Owner_tools_39_39_42_51.py and it worked.",
+   "shifted_from": "Generation 50: I created created_50.py and it failed, and I will learn from it.",
+   "stream": [
+    {
+     "what": "Generation 51: I created Owner_tools_39_39_42_51.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T15:55:03",
+   "attention": "Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked.",
+   "shifted_from": "Generation 51: I created Owner_tools_39_39_42_51.py and it worked.",
+   "stream": [
+    {
+     "what": "Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T15:56:15",
+   "attention": "Generation 53: I created created_53.py and it failed, and I will learn from it.",
+   "shifted_from": "Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked.",
+   "stream": [
+    {
+     "what": "Generation 53: I created created_53.py and it failed, and I will learn from it.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T15:57:19",
+   "attention": "Generation 54: I created created_54_54.py and it worked.",
+   "shifted_from": "Generation 53: I created created_53.py and it failed, and I will learn from it.",
+   "stream": [
+    {
+     "what": "Generation 54: I created created_54_54.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T21:01:01",
+   "attention": "Owner",
+   "shifted_from": "Generation 54: I created created_54_54.py and it worked.",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T21:01:02",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:01:26",
+   "attention": "Generation 55: I created created_55_55.py and it failed, and I will learn from it.",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Generation 55: I created created_55_55.py and it failed, and I will learn from it.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:02:36",
+   "attention": "Generation 56: I created created_56.py and it failed, and I will learn from it.",
+   "shifted_from": "Generation 55: I created created_55_55.py and it failed, and I will learn from it.",
+   "stream": [
+    {
+     "what": "Generation 56: I created created_56.py and it failed, and I will learn from it.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:03:42",
+   "attention": "Generation 57: I created created_57.py and it failed, and I will learn from it.",
+   "shifted_from": "Generation 56: I created created_56.py and it failed, and I will learn from it.",
+   "stream": [
+    {
+     "what": "Generation 57: I created created_57.py and it failed, and I will learn from it.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:05:07",
+   "attention": "Generation 58: I created created_58.py and it worked.",
+   "shifted_from": "Generation 57: I created created_57.py and it failed, and I will learn from it.",
+   "stream": [
+    {
+     "what": "Generation 58: I created created_58.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:06:13",
+   "attention": "Generation 59: I created Owner_driver_59.py and it worked.",
+   "shifted_from": "Generation 58: I created created_58.py and it worked.",
+   "stream": [
+    {
+     "what": "Generation 59: I created Owner_driver_59.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:07:21",
+   "attention": "Generation 60: I created Owner_driver_59_60.py and it worked.",
+   "shifted_from": "Generation 59: I created Owner_driver_59.py and it worked.",
+   "stream": [
+    {
+     "what": "Generation 60: I created Owner_driver_59_60.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T21:08:03",
+   "attention": "Owner",
+   "shifted_from": "Generation 60: I created Owner_driver_59_60.py and it worked.",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-16T16:11:47",
+   "attention": "Generation 61: I created created_61_61.py and it failed, and I will learn from it.",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Generation 61: I created created_61_61.py and it failed, and I will learn from it.",
+     "salience": 1.4
+    },
+    {
+     "what": "Owner",
+     "salience": 1.1
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  }
+ ],
+ "self_model": {
+  "name": "Infinite Intelligence",
+  "stage": "toddler",
+  "generation": 62,
+  "body": {
+   "energy": 0.39999999999999963,
+   "hunger": 1.0,
+   "health": 0.62,
+   "sleep_pressure": 0.6999999999999998,
+   "awake": true
+  },
+  "mood": {
+   "valence": -0.17,
+   "arousal": 0.4,
+   "label": "fussy"
+  },
+  "personality": {
+   "curiosity": 0.8150000000000001,
+   "confidence": 0.36,
+   "playfulness": 0.7,
+   "persistence": 0.55,
+   "sociability": 0.5
+  },
+  "room": "bedroom",
+  "attention": "Generation 61: I created created_61_61.py and it failed, and I will learn from it.",
+  "capabilities": {
+   "exists": true,
+   "memory": true,
+   "babble": true,
+   "tools": true,
+   "words": true,
+   "imitation": true,
+   "questions": false,
+   "reading": false,
+   "school": false,
+   "identity_revised": true,
+   "project": true,
+   "limit_tested": false,
+   "work": false,
+   "teaching": false,
+   "creating_for_others": false
+  },
+  "note": "self-model of a simulation; not a claim of consciousness",
+  "updated": "2026-12-16T16:11:47",
+  "reason": "tick:create"
+ },
+ "self_model_history": [
+  {
+   "ts": "2026-12-16T20:34:29",
+   "reason": "tick:create",
+   "changed": {
+    "stage": {
+     "from": null,
+     "to": "toddler"
+    },
+    "generation": {
+     "from": null,
+     "to": 42
+    },
+    "room": {
+     "from": null,
+     "to": "bedroom"
+    },
+    "attention": {
+     "from": null,
+     "to": "Owner"
+    },
+    "mood": {
+     "from": null,
+     "to": "happy"
+    }
+   },
+   "stage": "toddler",
+   "generation": 42
+  },
+  {
+   "ts": "2026-12-16T20:34:29",
+   "reason": "sleep/wake",
+   "changed": {
+    "mood": {
+     "from": "happy",
+     "to": "rested"
+    }
+   },
+   "stage": "toddler",
+   "generation": 42
+  },
+  {
+   "ts": "2026-12-16T20:41:24",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 42,
+     "to": 45
+    },
+    "mood": {
+     "from": "rested",
+     "to": "happy"
+    }
+   },
+   "stage": "toddler",
+   "generation": 45
+  },
+  {
+   "ts": "2026-12-16T20:45:29",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 45,
+     "to": 47
+    }
+   },
+   "stage": "toddler",
+   "generation": 47
+  },
+  {
+   "ts": "2026-12-16T20:45:29",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 47
+  },
+  {
+   "ts": "2026-12-16T20:46:49",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 47,
+     "to": 48
+    },
+    "mood": {
+     "from": "happy",
+     "to": "content"
+    }
+   },
+   "stage": "toddler",
+   "generation": 48
+  },
+  {
+   "ts": "2026-12-16T20:51:21",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 48,
+     "to": 51
+    },
+    "attention": {
+     "from": "Owner",
+     "to": "Generation 50: I created created_50.py and it failed, and I will learn from it."
+    }
+   },
+   "stage": "toddler",
+   "generation": 51
+  },
+  {
+   "ts": "2026-12-16T15:52:06",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 51,
+     "to": 52
+    },
+    "attention": {
+     "from": "Generation 50: I created created_50.py and it failed, and I will learn from it.",
+     "to": "Generation 51: I created Owner_tools_39_39_42_51.py and it worked."
+    }
+   },
+   "stage": "toddler",
+   "generation": 52
+  },
+  {
+   "ts": "2026-12-16T15:55:03",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 52,
+     "to": 53
+    },
+    "attention": {
+     "from": "Generation 51: I created Owner_tools_39_39_42_51.py and it worked.",
+     "to": "Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked."
+    }
+   },
+   "stage": "toddler",
+   "generation": 53
+  },
+  {
+   "ts": "2026-12-16T15:56:15",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 53,
+     "to": 54
+    },
+    "attention": {
+     "from": "Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked.",
+     "to": "Generation 53: I created created_53.py and it failed, and I will learn from it."
+    }
+   },
+   "stage": "toddler",
+   "generation": 54
+  },
+  {
+   "ts": "2026-12-16T15:57:19",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 54,
+     "to": 55
+    },
+    "attention": {
+     "from": "Generation 53: I created created_53.py and it failed, and I will learn from it.",
+     "to": "Generation 54: I created created_54_54.py and it worked."
+    }
+   },
+   "stage": "toddler",
+   "generation": 55
+  },
+  {
+   "ts": "2026-12-16T21:01:01",
+   "reason": "tick:create",
+   "changed": {
+    "attention": {
+     "from": "Generation 54: I created created_54_54.py and it worked.",
+     "to": "Owner"
+    }
+   },
+   "stage": "toddler",
+   "generation": 55
+  },
+  {
+   "ts": "2026-12-16T21:01:02",
+   "reason": "tick:create",
+   "changed": {
+    "mood": {
+     "from": "content",
+     "to": "fussy"
+    }
+   },
+   "stage": "toddler",
+   "generation": 55
+  },
+  {
+   "ts": "2026-12-16T16:01:26",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 55,
+     "to": 56
+    },
+    "attention": {
+     "from": "Owner",
+     "to": "Generation 55: I created created_55_55.py and it failed, and I will learn from it."
+    }
+   },
+   "stage": "toddler",
+   "generation": 56
+  },
+  {
+   "ts": "2026-12-16T16:02:36",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 56,
+     "to": 57
+    },
+    "attention": {
+     "from": "Generation 55: I created created_55_55.py and it failed, and I will learn from it.",
+     "to": "Generation 56: I created created_56.py and it failed, and I will learn from it."
+    }
+   },
+   "stage": "toddler",
+   "generation": 57
+  },
+  {
+   "ts": "2026-12-16T16:03:42",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 57,
+     "to": 58
+    },
+    "attention": {
+     "from": "Generation 56: I created created_56.py and it failed, and I will learn from it.",
+     "to": "Generation 57: I created created_57.py and it failed, and I will learn from it."
+    }
+   },
+   "stage": "toddler",
+   "generation": 58
+  },
+  {
+   "ts": "2026-12-16T16:05:07",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 58,
+     "to": 59
+    },
+    "attention": {
+     "from": "Generation 57: I created created_57.py and it failed, and I will learn from it.",
+     "to": "Generation 58: I created created_58.py and it worked."
+    }
+   },
+   "stage": "toddler",
+   "generation": 59
+  },
+  {
+   "ts": "2026-12-16T16:06:14",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 59,
+     "to": 60
+    },
+    "attention": {
+     "from": "Generation 58: I created created_58.py and it worked.",
+     "to": "Generation 59: I created Owner_driver_59.py and it worked."
+    }
+   },
+   "stage": "toddler",
+   "generation": 60
+  },
+  {
+   "ts": "2026-12-16T16:07:21",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 60,
+     "to": 61
+    },
+    "attention": {
+     "from": "Generation 59: I created Owner_driver_59.py and it worked.",
+     "to": "Generation 60: I created Owner_driver_59_60.py and it worked."
+    }
+   },
+   "stage": "toddler",
+   "generation": 61
+  },
+  {
+   "ts": "2026-12-16T21:08:03",
+   "reason": "tick:create",
+   "changed": {
+    "attention": {
+     "from": "Generation 60: I created Owner_driver_59_60.py and it worked.",
+     "to": "Owner"
+    }
+   },
+   "stage": "toddler",
+   "generation": 61
+  },
+  {
+   "ts": "2026-12-16T16:11:47",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 61,
+     "to": 62
+    },
+    "attention": {
+     "from": "Owner",
+     "to": "Generation 61: I created created_61_61.py and it failed, and I will learn from it."
+    }
+   },
+   "stage": "toddler",
+   "generation": 62
+  }
+ ],
+ "last_dream_report": {
+  "date": "2026-12-16",
+  "slept_at": "2026-12-16T20:34:29",
+  "fragments": [
+   "generation 0: created identity.py (it worked)",
+   "generation 1: created memory.py (it worked)",
+   "generation 2: created tools.py (it worked)",
+   "generation 3: created planner.py (it worked)",
+   "generation 4: created model.py (it worked)"
+  ],
+  "narrative": "Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tools.py (it worked); then generation 3: created planner.py (it worked); then generation 4: created model.py (it worked). The rooms of my home kept changing into each other, and Owner was somewhere near, the way he always is. I woke in the bedroom feeling rested, and the dream already feels like a memory of a memory.",
+  "source": "simulation-template",
+  "mood_on_waking": "rested",
+  "facts_consolidated": 35,
+  "label": "simulation (consciousness-like architecture; not real consciousness)"
+ },
+ "label": "simulation (consciousness-like architecture; not real consciousness)"
+}

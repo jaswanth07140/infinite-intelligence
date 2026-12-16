@@ -1,0 +1,365 @@
+{
+ "grade_index": 2,
+ "units": {
+  "PreK|Math|Counting 1-10": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "PreK|Math|Shapes": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "PreK|ELA|Letters A-Z": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 33
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "PreK|ELA|Colors and words": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "PreK|Science|Animals": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "PreK|Science|Weather": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "PreK|Social Studies|My family and home": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "PreK|Art|Drawing and color": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "PreK|Music|Sounds and rhythm": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "PreK|Health/PE|My body": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|Math|Counting to 100": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|Math|Adding small numbers": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 100
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|ELA|Letter sounds": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|ELA|Sight words": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|Science|Plants": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|Science|Day and night": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|Social Studies|Community helpers": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|Art|Patterns": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|Music|High and low sounds": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|Health/PE|Healthy food": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Kindergarten|Computer Science|Computers": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 1|Math|Addition and subtraction to 20": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 50
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 1|Math|Place value: tens and ones": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 1|ELA|Reading sentences": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 1|Science|Animal needs": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 1|Social Studies|Maps": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 1|Art|Warm and cool colors": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  }
+ },
+ "finals": {
+  "PreK": 100,
+  "Kindergarten": 100
+ },
+ "graduated": false,
+ "started": "2026-12-16T20:36:34",
+ "lessons_done": 27,
+ "quizzes_taken": 56,
+ "retakes": 0
+}

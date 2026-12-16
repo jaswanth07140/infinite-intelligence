@@ -1,0 +1,106 @@
+{"event": "quiz", "grade": "PreK", "subject": "Math", "unit": "Counting 1-10", "kind": "pretest", "score": 0, "t": "2026-12-16T20:36:34"}
+{"event": "lesson", "grade": "PreK", "subject": "Math", "unit": "Counting 1-10", "facts_taught": 3, "wiki": "Counting", "wiki_extract_chars": 601, "remediation": false, "t": "2026-12-16T20:36:34"}
+{"event": "quiz", "grade": "PreK", "subject": "Math", "unit": "Counting 1-10", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:34"}
+{"event": "quiz", "grade": "PreK", "subject": "Math", "unit": "Shapes", "kind": "pretest", "score": 0, "t": "2026-12-16T20:36:34"}
+{"event": "lesson", "grade": "PreK", "subject": "Math", "unit": "Shapes", "facts_taught": 3, "wiki": "Shape", "wiki_extract_chars": 362, "remediation": false, "t": "2026-12-16T20:36:35"}
+{"event": "quiz", "grade": "PreK", "subject": "Math", "unit": "Shapes", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:35"}
+{"event": "quiz", "grade": "PreK", "subject": "ELA", "unit": "Letters A-Z", "kind": "pretest", "score": 33, "t": "2026-12-16T20:36:35"}
+{"event": "lesson", "grade": "PreK", "subject": "ELA", "unit": "Letters A-Z", "facts_taught": 3, "wiki": "Alphabet", "wiki_extract_chars": 538, "remediation": false, "t": "2026-12-16T20:36:35"}
+{"event": "quiz", "grade": "PreK", "subject": "ELA", "unit": "Letters A-Z", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:35"}
+{"event": "quiz", "grade": "PreK", "subject": "ELA", "unit": "Colors and words", "kind": "pretest", "score": 0, "t": "2026-12-16T20:36:35"}
+{"event": "lesson", "grade": "PreK", "subject": "ELA", "unit": "Colors and words", "facts_taught": 2, "wiki": "Color", "wiki_extract_chars": 780, "remediation": false, "t": "2026-12-16T20:36:35"}
+{"event": "quiz", "grade": "PreK", "subject": "ELA", "unit": "Colors and words", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:35"}
+{"event": "quiz", "grade": "PreK", "subject": "Science", "unit": "Animals", "kind": "pretest", "score": 0, "t": "2026-12-16T20:36:37"}
+{"event": "lesson", "grade": "PreK", "subject": "Science", "unit": "Animals", "facts_taught": 3, "wiki": "Animal", "wiki_extract_chars": 932, "remediation": false, "t": "2026-12-16T20:36:38"}
+{"event": "quiz", "grade": "PreK", "subject": "Science", "unit": "Animals", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:38"}
+{"event": "quiz", "grade": "PreK", "subject": "Science", "unit": "Weather", "kind": "pretest", "score": 0, "t": "2026-12-16T20:36:38"}
+{"event": "lesson", "grade": "PreK", "subject": "Science", "unit": "Weather", "facts_taught": 2, "wiki": "Weather", "wiki_extract_chars": 581, "remediation": false, "t": "2026-12-16T20:36:39"}
+{"event": "quiz", "grade": "PreK", "subject": "Science", "unit": "Weather", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:39"}
+{"event": "quiz", "grade": "PreK", "subject": "Social Studies", "unit": "My family and home", "kind": "pretest", "score": 0, "t": "2026-12-16T20:36:39"}
+{"event": "lesson", "grade": "PreK", "subject": "Social Studies", "unit": "My family and home", "facts_taught": 2, "wiki": "Family", "wiki_extract_chars": 347, "remediation": false, "t": "2026-12-16T20:36:40"}
+{"event": "quiz", "grade": "PreK", "subject": "Social Studies", "unit": "My family and home", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:40"}
+{"event": "quiz", "grade": "PreK", "subject": "Art", "unit": "Drawing and color", "kind": "pretest", "score": 0, "t": "2026-12-16T20:36:40"}
+{"event": "lesson", "grade": "PreK", "subject": "Art", "unit": "Drawing and color", "facts_taught": 2, "wiki": "Drawing", "wiki_extract_chars": 384, "remediation": false, "t": "2026-12-16T20:36:40"}
+{"event": "quiz", "grade": "PreK", "subject": "Art", "unit": "Drawing and color", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:40"}
+{"event": "quiz", "grade": "PreK", "subject": "Music", "unit": "Sounds and rhythm", "kind": "pretest", "score": 0, "t": "2026-12-16T20:36:40"}
+{"event": "lesson", "grade": "PreK", "subject": "Music", "unit": "Sounds and rhythm", "facts_taught": 2, "wiki": "Rhythm", "wiki_extract_chars": 561, "remediation": false, "t": "2026-12-16T20:36:41"}
+{"event": "quiz", "grade": "PreK", "subject": "Music", "unit": "Sounds and rhythm", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:41"}
+{"event": "quiz", "grade": "PreK", "subject": "Health/PE", "unit": "My body", "kind": "pretest", "score": 0, "t": "2026-12-16T20:36:41"}
+{"event": "lesson", "grade": "PreK", "subject": "Health/PE", "unit": "My body", "facts_taught": 3, "wiki": "Human body", "wiki_extract_chars": 138, "remediation": false, "t": "2026-12-16T20:36:41"}
+{"event": "quiz", "grade": "PreK", "subject": "Health/PE", "unit": "My body", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:36:41"}
+{"event": "final_exam", "grade": "PreK", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-16T20:36:41"}
+{"event": "promotion", "from": "PreK", "to": "Kindergarten", "rule": "100 on everything", "t": "2026-12-16T20:36:41"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Counting to 100", "kind": "pretest", "score": 0, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Counting to 100", "facts_taught": 2, "wiki": "Counting", "wiki_extract_chars": 601, "remediation": false, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Counting to 100", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "pretest", "score": 0, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 2, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": false, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "quiz", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 1, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": true, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "retake", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 1, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": true, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "retake", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 1, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": true, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "retake", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 1, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": true, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "retake", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 1, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": true, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "retake", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 1, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": true, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "retake", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 1, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": true, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "retake", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 1, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": true, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "retake", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 1, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": true, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "retake", "score": 50, "pass_mark": 100, "t": "2026-12-16T15:40:01"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "pretest", "score": 100, "t": "2026-12-16T20:41:19"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "facts_taught": 2, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": false, "t": "2026-12-16T20:41:19"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Math", "unit": "Adding small numbers", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:41:19"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "ELA", "unit": "Letter sounds", "kind": "pretest", "score": 0, "t": "2026-12-16T20:41:19"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "ELA", "unit": "Letter sounds", "facts_taught": 2, "wiki": "Phonics", "wiki_extract_chars": 626, "remediation": false, "t": "2026-12-16T20:41:20"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "ELA", "unit": "Letter sounds", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:41:20"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "ELA", "unit": "Sight words", "kind": "pretest", "score": 0, "t": "2026-12-16T20:41:20"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "ELA", "unit": "Sight words", "facts_taught": 1, "wiki": "Sight word", "wiki_extract_chars": 329, "remediation": false, "t": "2026-12-16T20:41:21"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "ELA", "unit": "Sight words", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:41:21"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Science", "unit": "Plants", "kind": "pretest", "score": 0, "t": "2026-12-16T20:41:21"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Science", "unit": "Plants", "facts_taught": 2, "wiki": "Plant", "wiki_extract_chars": 519, "remediation": false, "t": "2026-12-16T20:41:22"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Science", "unit": "Plants", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:41:22"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Science", "unit": "Day and night", "kind": "pretest", "score": 0, "t": "2026-12-16T20:45:33"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Science", "unit": "Day and night", "facts_taught": 1, "wiki": "Day", "wiki_extract_chars": 303, "remediation": false, "t": "2026-12-16T20:45:34"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Science", "unit": "Day and night", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:45:34"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Social Studies", "unit": "Community helpers", "kind": "pretest", "score": 0, "t": "2026-12-16T20:45:34"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Social Studies", "unit": "Community helpers", "facts_taught": 2, "wiki": "Community", "wiki_extract_chars": 751, "remediation": false, "t": "2026-12-16T20:45:35"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Social Studies", "unit": "Community helpers", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:45:35"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Art", "unit": "Patterns", "kind": "pretest", "score": 0, "t": "2026-12-16T20:46:48"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Art", "unit": "Patterns", "facts_taught": 1, "wiki": "Pattern", "wiki_extract_chars": 443, "remediation": false, "t": "2026-12-16T20:46:48"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Art", "unit": "Patterns", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:46:48"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Music", "unit": "High and low sounds", "kind": "pretest", "score": 0, "t": "2026-12-16T20:46:48"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Music", "unit": "High and low sounds", "facts_taught": 1, "wiki": "Pitch (music)", "wiki_extract_chars": 322, "remediation": false, "t": "2026-12-16T20:46:48"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Music", "unit": "High and low sounds", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T20:46:49"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Health/PE", "unit": "Healthy food", "kind": "pretest", "score": 0, "t": "2026-12-16T21:01:25"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Health/PE", "unit": "Healthy food", "facts_taught": 2, "wiki": "Nutrition", "wiki_extract_chars": 421, "remediation": false, "t": "2026-12-16T21:01:26"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Health/PE", "unit": "Healthy food", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:01:26"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Computer Science", "unit": "Computers", "kind": "pretest", "score": 0, "t": "2026-12-16T21:01:26"}
+{"event": "lesson", "grade": "Kindergarten", "subject": "Computer Science", "unit": "Computers", "facts_taught": 1, "wiki": "Computer", "wiki_extract_chars": 584, "remediation": false, "t": "2026-12-16T21:01:26"}
+{"event": "quiz", "grade": "Kindergarten", "subject": "Computer Science", "unit": "Computers", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:01:27"}
+{"event": "final_exam", "grade": "Kindergarten", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-16T21:01:29"}
+{"event": "promotion", "from": "Kindergarten", "to": "Grade 1", "rule": "100 on everything", "t": "2026-12-16T21:01:29"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Math", "unit": "Addition and subtraction to 20", "kind": "pretest", "score": 50, "t": "2026-12-16T16:07:54"}
+{"event": "lesson", "grade": "Grade 1", "subject": "Math", "unit": "Addition and subtraction to 20", "facts_taught": 2, "wiki": "Subtraction", "wiki_extract_chars": 667, "remediation": false, "t": "2026-12-16T16:07:56"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Math", "unit": "Addition and subtraction to 20", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:07:56"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Math", "unit": "Place value: tens and ones", "kind": "pretest", "score": 0, "t": "2026-12-16T16:07:57"}
+{"event": "lesson", "grade": "Grade 1", "subject": "Math", "unit": "Place value: tens and ones", "facts_taught": 1, "wiki": "Positional notation", "wiki_extract_chars": 620, "remediation": false, "t": "2026-12-16T16:07:58"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Math", "unit": "Place value: tens and ones", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:07:58"}
+{"event": "quiz", "grade": "Grade 1", "subject": "ELA", "unit": "Reading sentences", "kind": "pretest", "score": 0, "t": "2026-12-16T16:07:58"}
+{"event": "lesson", "grade": "Grade 1", "subject": "ELA", "unit": "Reading sentences", "facts_taught": 2, "wiki": "Sentence (linguistics)", "wiki_extract_chars": 971, "remediation": false, "t": "2026-12-16T16:08:00"}
+{"event": "quiz", "grade": "Grade 1", "subject": "ELA", "unit": "Reading sentences", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:08:00"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Science", "unit": "Animal needs", "kind": "pretest", "score": 0, "t": "2026-12-16T16:08:01"}
+{"event": "lesson", "grade": "Grade 1", "subject": "Science", "unit": "Animal needs", "facts_taught": 1, "wiki": "Animal", "wiki_extract_chars": 932, "remediation": false, "t": "2026-12-16T16:08:01"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Science", "unit": "Animal needs", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:08:01"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Social Studies", "unit": "Maps", "kind": "pretest", "score": 0, "t": "2026-12-16T16:08:01"}
+{"event": "lesson", "grade": "Grade 1", "subject": "Social Studies", "unit": "Maps", "facts_taught": 1, "wiki": "Map", "wiki_extract_chars": 757, "remediation": false, "t": "2026-12-16T16:08:02"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Social Studies", "unit": "Maps", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:08:02"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Art", "unit": "Warm and cool colors", "kind": "pretest", "score": 0, "t": "2026-12-16T16:08:03"}
+{"event": "lesson", "grade": "Grade 1", "subject": "Art", "unit": "Warm and cool colors", "facts_taught": 1, "wiki": "Color theory", "wiki_extract_chars": 645, "remediation": false, "t": "2026-12-16T16:08:13"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Art", "unit": "Warm and cool colors", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:08:13"}
