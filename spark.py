@@ -393,6 +393,10 @@ def run(generations=5):
                         log({"event": "read", "generation": gen, "path": idea["read"]})
                         extra = {"life": env, "supermemory": sm_ctx, "read": idea["read"], "content": read_any(idea["read"])}
                     idea = brain.invent(gen, extra)
+                if isinstance(idea, dict) and ("tool" in idea or "done" in idea):
+                    log({"event": "agent_action_requires_agent_py", "generation": gen})
+                    idea = None
+                    break
             except Exception as e:
                 log({"event": "brain_error", "generation": gen, "attempt": attempt,
                      "error": type(e).__name__, "detail": str(e)[:300]})
@@ -402,7 +406,7 @@ def run(generations=5):
             if target.exists():
                 target = SELF / f"{target.stem}_{gen}{target.suffix}"
             target.write_text(idea["code"])
-                    ok = False
+            ok = False
             out = "saved for review; use agent.py for goal-driven tool execution"
             if ok:
                 break
