@@ -1,6 +1,6 @@
 """Private, crash-safe state storage for the Infinite Intelligence agent."""
 from __future__ import annotations
-import json, os, tempfile, time
+import errno, json, os, tempfile, time
 from pathlib import Path
 from typing import Any
 
@@ -21,6 +21,49 @@ def ensure_state_dir() -> Path:
     try: STATE_DIR.chmod(0o700)
     except OSError: pass
     return STATE_DIR
+
+
+def acquire_task_lock():
+    """Acquire the single-run lock or fail immediately when another run is active."""
+    ensure_state_dir()
+    lock_path = STATE_DIR / "agent.lock"
+    fd = os.open(lock_path, os.O_RDWR | os.O_CREAT, 0o600)
+    try:
+        try:
+            os.fchmod(fd, 0o600)
+        except OSError:
+            pass
+        if os.name == "posix":
+            import fcntl
+            fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        else:
+            import msvcrt
+            if os.fstat(fd).st_size == 0:
+                os.write(fd, b"0")
+            os.lseek(fd, 0, os.SEEK_SET)
+            msvcrt.locking(fd, msvcrt.LK_NBLCK, 1)
+        return os.fdopen(fd, "r+")
+    except OSError as exc:
+        os.close(fd)
+        if isinstance(exc, BlockingIOError) or exc.errno in {errno.EACCES, errno.EAGAIN}:
+            raise RuntimeError("another Infinite Intelligence task is already running") from exc
+        raise RuntimeError("could not acquire the Infinite Intelligence task lock") from exc
+
+
+def release_task_lock(handle) -> None:
+    """Release the task lock; process termination also releases OS file locks."""
+    if handle is None:
+        return
+    try:
+        if os.name == "posix":
+            import fcntl
+            fcntl.flock(handle.fileno(), fcntl.LOCK_UN)
+        else:
+            import msvcrt
+            os.lseek(handle.fileno(), 0, os.SEEK_SET)
+            msvcrt.locking(handle.fileno(), msvcrt.LK_UNLCK, 1)
+    finally:
+        handle.close()
 
 def _secure_mode(path: Path) -> None:
     try: path.chmod(0o600)
