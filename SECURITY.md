@@ -1,23 +1,33 @@
-# Security notes
+# Security, permissions, and privacy
 
-## Generated code
+Infinite Intelligence has two runtime modes. Choose deliberately.
 
-AI-generated files are untrusted input. The default behavior is to save generated output for inspection and **not execute it**. Keep `II_ALLOW_GENERATED_EXECUTION` unset in normal use.
+## Workspace mode (default)
 
-If you intentionally enable execution, do so only in a disposable, network-restricted sandbox with no credentials, personal files, or write access to important data. The opt-in flag is not a sandbox and does not make generated code safe.
+Set `II_AGENT_MODE=workspace` and choose `II_AGENT_WORKSPACE`. File tools can read, create, append, and delete files within that directory. Paths resolving outside it are rejected. Arbitrary shell commands and package installation are not exposed in this mode.
 
-## File access
+## Trusted mode
 
-The built-in read helper is limited to the repository and rejects hidden files and known sensitive state, memory, log, key, and credential filenames. Do not treat this as a substitute for operating-system isolation.
+Set `II_AGENT_MODE=trusted` or pass `--mode trusted` to `agent.py`. Trusted mode exposes `run_command` and `install_package`, and file tools may operate on paths accessible to the current operating-system account.
+
+This is intentionally powerful. It is **not a sandbox**. A model-generated command can delete files, overwrite source code, install software, launch network requests, access local credentials, or make other changes available to that OS account. The workspace setting only chooses the command's starting directory; shell commands are not confined to it.
+
+For broad autonomy without risking your everyday account, run Infinite Intelligence under a dedicated low-privilege OS account or inside a disposable virtual machine/container. Give that environment only the files, network access, and credentials it needs. This uses operating-system isolation rather than pretending Python code can securely sandbox itself.
+
+## Autonomous operation
+
+`agent.py` runs a goal for a configurable number of steps (default 40, maximum 500). It checks the shared `KILL` stop switch between tool steps. A long-running shell command is subject to its execution timeout; the stop switch is not an instantaneous kill signal for every child process.
+
+Tool results are returned to the active model provider so it can reason about them. Search queries, file contents read by the agent, command output, and task context may therefore be transmitted to the AI provider configured by the project. Do not grant access to data you do not want sent to that provider. Remote Supermemory is optional; configure it only after reviewing its privacy and retention terms.
 
 ## Public repository data
 
-This repository has been public. Persistent memory, logs, state snapshots, and generated artifacts can contain personal or sensitive information. Keep live user data outside version control; use synthetic fixtures for tests. Removing a file in a new commit does not erase it from Git history. If secrets were ever committed, revoke/rotate them and consider history cleanup.
+The project has contained persistent memory, life state, learning logs, and other personal data in a public Git repository. Assume committed data may have been copied. Deleting a file in a new commit does not erase historical copies. Move live state to private storage, rotate any credentials that may have been committed, and review Git history before using this repository with real personal data.
 
-## API credentials
+## Credentials
 
-Load credentials from environment variables or a secret manager. Never commit provider keys or private configuration files. Do not print authorization headers or raw secret values in logs.
+Use environment variables or a secret manager. Never commit provider keys, private configuration files, passwords, or tokens. Avoid logging authorization headers and raw secret values.
 
-## Reporting
+## Intended use
 
-Before deploying, review generated files, dependency changes, and any new network integrations. Run the test suite in an isolated environment.
+Use trusted mode only on systems and accounts you own or are authorized to administer. Do not use the agent to access third-party systems, accounts, or data without permission.
