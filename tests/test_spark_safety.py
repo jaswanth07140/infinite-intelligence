@@ -21,6 +21,32 @@ class SparkSafetyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             spark.parse("```bash\necho unsafe\n```")
 
+
+    def test_strict_agent_parser_rejects_plain_prose(self):
+        with self.assertRaisesRegex(ValueError, "structured JSON"):
+            spark.parse("I will inspect the project now.", strict=True)
+
+    def test_strict_agent_parser_rejects_malformed_json(self):
+        with self.assertRaisesRegex(ValueError, "structured JSON"):
+            spark.parse('{"tool": "write_file",}', strict=True)
+
+    def test_strict_agent_parser_rejects_empty_completion(self):
+        with self.assertRaisesRegex(ValueError, "cannot be empty"):
+            spark.parse('{"done": ""}', strict=True)
+
+    def test_strict_agent_parser_requires_object_tool_args(self):
+        with self.assertRaisesRegex(ValueError, "JSON object"):
+            spark.parse('{"tool": "write_file", "args": ["bad"]}', strict=True)
+
+    def test_strict_agent_parser_accepts_structured_tool(self):
+        parsed = spark.parse('{"tool": "read_file", "args": {"path": "README.md"}}', strict=True)
+        self.assertEqual(parsed["tool"], "read_file")
+        self.assertEqual(parsed["args"]["path"], "README.md")
+
+    def test_strict_agent_parser_accepts_python_fence(self):
+        parsed = spark.parse("```python\nprint('safe')\n```", strict=True)
+        self.assertEqual(parsed["file"], "created.py")
+        self.assertIn("print('safe')", parsed["code"])
     def test_read_any_allows_project_readme(self):
         result = spark.read_any("README.md")
         self.assertIsInstance(result, str)
@@ -52,6 +78,53 @@ class SparkSafetyTests(unittest.TestCase):
 
 
 class ProviderReliabilityTests(unittest.TestCase):
+    def test_router_circuit_breaker_skips_repeatedly_failing_provider(self):
+        class FailingProvider:
+            calls = 0
+            def invent(self, generation, extra=None):
+                self.calls += 1
+                raise RuntimeError("offline")
+        class HealthyProvider:
+            calls = 0
+            def invent(self, generation, extra=None):
+                self.calls += 1
+                return {"done": "completed"}
+        router = spark.RouterBrain.__new__(spark.RouterBrain)
+        failing, healthy = FailingProvider(), HealthyProvider()
+        router.sources = [("flaky", failing), ("healthy", healthy)]
+        router._provider_failures = {}
+        router._provider_retry_at = {}
+        router._provider_latency = {}
+        router.name = "router"
+        with patch.object(spark, "log"):
+            first = router.invent(1)
+            second = router.invent(2)
+        self.assertEqual(first["done"], "completed")
+        self.assertEqual(second["done"], "completed")
+        self.assertEqual(failing.calls, 1)
+        self.assertEqual(healthy.calls, 2)
+        self.assertEqual(router.health_snapshot()[0]["consecutive_failures"], 1)
+
+    def test_router_circuit_breaker_probes_when_all_providers_are_cooling(self):
+        class FailingProvider:
+            calls = 0
+            def invent(self, generation, extra=None):
+                self.calls += 1
+                raise RuntimeError("offline")
+        router = spark.RouterBrain.__new__(spark.RouterBrain)
+        failing = FailingProvider()
+        router.sources = [("flaky", failing)]
+        router._provider_failures = {}
+        router._provider_retry_at = {}
+        router._provider_latency = {}
+        router.name = "router"
+        with patch.object(spark, "log"):
+            with self.assertRaisesRegex(RuntimeError, "offline"):
+                router.invent(1)
+            with self.assertRaisesRegex(RuntimeError, "offline"):
+                router.invent(2)
+        self.assertEqual(failing.calls, 2)
+
     def test_bad_optional_teacher_config_does_not_block_fallbacks(self):
         with tempfile.TemporaryDirectory() as tmp:
             config = Path(tmp) / "teachers-config.php"
