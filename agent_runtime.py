@@ -10,6 +10,7 @@ anything the current OS account is permitted to access.
 """
 from __future__ import annotations
 
+import http.client
 import ipaddress
 import json
 import os
@@ -19,14 +20,44 @@ import signal
 import subprocess
 import time
 import socket
-import urllib.request
+import ssl
 import threading
 import tempfile
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlsplit
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent
+
+
+class _PinnedHTTPConnection(http.client.HTTPConnection):
+    """HTTP connection that connects only to the IP validated by the caller."""
+
+    def __init__(self, host: str, port: int, pinned_ip: str, timeout: int = 30):
+        super().__init__(host, port, timeout=timeout)
+        self._pinned_ip = pinned_ip
+
+    def connect(self) -> None:
+        self.sock = socket.create_connection(
+            (self._pinned_ip, self.port), self.timeout, self.source_address
+        )
+
+
+class _PinnedHTTPSConnection(http.client.HTTPSConnection):
+    """HTTPS connection with a pinned TCP destination and hostname TLS checks."""
+
+    def __init__(self, host: str, port: int, pinned_ip: str, timeout: int = 30):
+        super().__init__(host, port, timeout=timeout, context=ssl.create_default_context())
+        self._pinned_ip = pinned_ip
+
+    def connect(self) -> None:
+        sock = socket.create_connection(
+            (self._pinned_ip, self.port), self.timeout, self.source_address
+        )
+        if self._tunnel_host:
+            self.sock = sock
+            self._tunnel()
+        self.sock = self._context.wrap_socket(sock, server_hostname=self.host)
 
 
 class AgentRuntime:
@@ -167,40 +198,102 @@ class AgentRuntime:
             return {"ok": False, "tool": name, "error": f"{type(exc).__name__}: {exc}", "elapsed_seconds": round(time.time() - started, 3)}
 
     @staticmethod
-    def _validate_public_url(raw_url: str) -> str:
-        if not isinstance(raw_url, str) or not raw_url.strip():
-            raise ValueError("url must be non-empty text")
-        parsed = urlparse(raw_url)
-        if parsed.scheme not in {"http", "https"} or not parsed.hostname or parsed.username or parsed.password:
-            raise ValueError("only public HTTP(S) URLs are supported")
+    def _resolve_public_address(hostname: str, port: int) -> str:
+        """Resolve once, reject non-public answers, and return the pinned IP."""
         try:
-            addresses = socket.getaddrinfo(parsed.hostname, parsed.port or (443 if parsed.scheme == "https" else 80))
+            records = socket.getaddrinfo(hostname, port, type=socket.SOCK_STREAM)
         except OSError as exc:
             raise ValueError("URL host could not be resolved") from exc
-        for address in addresses:
-            if not ipaddress.ip_address(address[4][0]).is_global:
+        addresses: list[str] = []
+        for record in records:
+            address = record[4][0].split("%", 1)[0]
+            try:
+                parsed_address = ipaddress.ip_address(address)
+            except ValueError as exc:
+                raise ValueError("URL host returned an invalid IP address") from exc
+            if not parsed_address.is_global:
                 raise PermissionError("fetch_url only accesses publicly routable hosts")
+            if address not in addresses:
+                addresses.append(address)
+        if not addresses:
+            raise ValueError("URL host did not resolve to a usable address")
+        return addresses[0]
+
+    @classmethod
+    def _parse_public_url(cls, raw_url: str):
+        if not isinstance(raw_url, str) or not raw_url.strip():
+            raise ValueError("url must be non-empty text")
+        try:
+            parsed = urlsplit(raw_url)
+            port = parsed.port or (443 if parsed.scheme.lower() == "https" else 80)
+        except ValueError as exc:
+            raise ValueError("URL contains an invalid host or port") from exc
+        if (parsed.scheme.lower() not in {"http", "https"} or not parsed.hostname
+                or parsed.username or parsed.password or not 1 <= port <= 65535):
+            raise ValueError("only public HTTP(S) URLs are supported")
+        pinned_ip = cls._resolve_public_address(parsed.hostname, port)
+        return parsed, pinned_ip, port
+
+    @staticmethod
+    def _validate_public_url(raw_url: str) -> str:
+        # Retained for callers that only need validation. Fetches use the
+        # returned pinned address directly rather than resolving the host twice.
+        AgentRuntime._parse_public_url(raw_url)
         return raw_url
 
     def _fetch_url(self, raw_url: str) -> dict[str, Any]:
-        runtime = self
-        class PublicRedirectHandler(urllib.request.HTTPRedirectHandler):
-            def redirect_request(self, req, fp, code, msg, headers, newurl):
-                runtime._validate_public_url(newurl)
-                return super().redirect_request(req, fp, code, msg, headers, newurl)
-        url = self._validate_public_url(raw_url)
-        request = urllib.request.Request(url, headers={"User-Agent": "InfiniteIntelligence/1.0"})
-        opener = urllib.request.build_opener(PublicRedirectHandler())
-        with opener.open(request, timeout=30) as response:
-            body = response.read(300_001)
-            charset = response.headers.get_content_charset() or "utf-8"
-            return {
-                "url": response.geturl(),
-                "status": response.status,
-                "content_type": response.headers.get("Content-Type"),
-                "content": body[:300_000].decode(charset, errors="replace"),
-                "truncated": len(body) > 300_000,
-            }
+        url = raw_url
+        redirects = 0
+        redirect_statuses = {301, 302, 303, 307, 308}
+        while True:
+            parsed, pinned_ip, port = self._parse_public_url(url)
+            hostname = parsed.hostname
+            if not hostname:
+                raise ValueError("URL has no hostname")
+            path = parsed.path or "/"
+            if parsed.query:
+                path += "?" + parsed.query
+            if parsed.scheme.lower() == "https":
+                connection = _PinnedHTTPSConnection(hostname, port, pinned_ip, timeout=30)
+            else:
+                connection = _PinnedHTTPConnection(hostname, port, pinned_ip, timeout=30)
+            try:
+                connection.request("GET", path, headers={
+                    "User-Agent": "InfiniteIntelligence/1.0",
+                    "Accept": "text/html,application/xhtml+xml,text/plain,application/json,*/*",
+                    "Accept-Encoding": "identity",
+                    "Connection": "close",
+                })
+                response = connection.getresponse()
+                if response.status in redirect_statuses:
+                    location = response.getheader("Location")
+                    if not location:
+                        raise RuntimeError("public URL returned a redirect without a location")
+                    if redirects >= 5:
+                        raise RuntimeError("public URL exceeded the five-redirect limit")
+                    next_url = urljoin(url, location)
+                    next_parts = urlsplit(next_url)
+                    if parsed.scheme.lower() == "https" and next_parts.scheme.lower() != "https":
+                        raise PermissionError("fetch_url does not follow HTTPS redirects to HTTP")
+                    url = next_url
+                    redirects += 1
+                    continue
+
+                body = response.read(300_001)
+                charset = response.headers.get_content_charset() or "utf-8"
+                return {
+                    "url": url,
+                    "status": response.status,
+                    "content_type": response.getheader("Content-Type"),
+                    "content": body[:300_000].decode(charset, errors="replace"),
+                    "truncated": len(body) > 300_000,
+                    "redirects": redirects,
+                    "resolved_ip": pinned_ip,
+                }
+            finally:
+                connection.close()
+
+
     def _run_command(self, args: dict[str, Any]) -> dict[str, Any]:
         if not self.trusted:
             raise PermissionError("run_command requires II_AGENT_MODE=trusted; workspace mode intentionally does not run arbitrary host commands")
