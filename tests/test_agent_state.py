@@ -49,5 +49,18 @@ class AgentStateTests(unittest.TestCase):
             self.assertEqual(agent_state.STATE_DIR.stat().st_mode & 0o777, 0o700)
             self.assertEqual(agent_state.TASK_FILE.stat().st_mode & 0o777, 0o600)
 
+
+    def test_task_lock_prevents_overlap_and_can_be_reacquired(self):
+        first = agent_state.acquire_task_lock()
+        try:
+            with self.assertRaisesRegex(RuntimeError, "already running"):
+                agent_state.acquire_task_lock()
+        finally:
+            agent_state.release_task_lock(first)
+
+        second = agent_state.acquire_task_lock()
+        agent_state.release_task_lock(second)
+
+
 if __name__ == "__main__":
     unittest.main()
