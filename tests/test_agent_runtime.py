@@ -1,0 +1,70 @@
+import tempfile
+import unittest
+from pathlib import Path
+
+from agent_runtime import AgentRuntime
+import spark
+
+
+class AgentRuntimeTests(unittest.TestCase):
+    def test_workspace_file_lifecycle(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            written = runtime.call("write_file", {"path": "nested/demo.txt", "content": "hello"})
+            self.assertTrue(written["ok"])
+            read = runtime.call("read_file", {"path": "nested/demo.txt"})
+            self.assertEqual(read["result"]["content"], "hello")
+            appended = runtime.call("append_file", {"path": "nested/demo.txt", "content": " world"})
+            self.assertTrue(appended["ok"])
+            listed = runtime.call("list_files", {"path": "nested"})
+            self.assertEqual(listed["result"]["entries"][0]["name"], "demo.txt")
+            deleted = runtime.call("delete_file", {"path": "nested/demo.txt"})
+            self.assertTrue(deleted["ok"])
+
+    def test_workspace_blocks_paths_outside_workspace(self):
+        with tempfile.TemporaryDirectory() as tmp, tempfile.TemporaryDirectory() as outside:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            target = Path(outside) / "private.txt"
+            target.write_text("secret")
+            result = runtime.call("read_file", {"path": str(target)})
+            self.assertFalse(result["ok"])
+            self.assertIn("PermissionError", result["error"])
+
+    def test_shell_tools_are_available_only_in_trusted_mode(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            workspace = AgentRuntime(workspace=tmp, mode="workspace")
+            self.assertNotIn("run_command", [t["name"] for t in workspace.describe_tools()])
+            denied = workspace.call("run_command", {"command": "echo blocked"})
+            self.assertFalse(denied["ok"])
+            trusted = AgentRuntime(workspace=tmp, mode="trusted")
+            self.assertIn("run_command", [t["name"] for t in trusted.describe_tools()])
+            result = trusted.call("run_command", {"command": "python -c \"print('trusted-ok')\""})
+            self.assertTrue(result["ok"])
+            self.assertEqual(result["result"]["returncode"], 0)
+            self.assertIn("trusted-ok", result["result"]["output"])
+
+    def test_search_requires_nonempty_query(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            result = runtime.call("web_search", {"query": ""})
+            self.assertFalse(result["ok"])
+
+
+class SparkStructuredResponseTests(unittest.TestCase):
+    def test_parse_tool_call(self):
+        result = spark.parse('{"tool":"write_file","args":{"path":"a.txt","content":"hi"}}')
+        self.assertEqual(result["tool"], "write_file")
+        self.assertEqual(result["args"]["path"], "a.txt")
+
+    def test_parse_nested_tool_call(self):
+        result = spark.parse('{"tool":{"name":"read_file","args":{"path":"README.md"}}}')
+        self.assertEqual(result["tool"], "read_file")
+        self.assertEqual(result["args"]["path"], "README.md")
+
+    def test_parse_done(self):
+        result = spark.parse('{"done":"Finished the task."}')
+        self.assertEqual(result["done"], "Finished the task.")
+
+
+if __name__ == "__main__":
+    unittest.main()
