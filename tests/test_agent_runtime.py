@@ -43,6 +43,12 @@ class AgentRuntimeTests(unittest.TestCase):
             self.assertEqual(result["result"]["returncode"], 0)
             self.assertIn("trusted-ok", result["result"]["output"])
 
+    def test_fetch_url_rejects_local_addresses(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            result = runtime.call("fetch_url", {"url": "http://127.0.0.1/"})
+            self.assertFalse(result["ok"])
+
     def test_search_requires_nonempty_query(self):
         with tempfile.TemporaryDirectory() as tmp:
             runtime = AgentRuntime(workspace=tmp, mode="workspace")
