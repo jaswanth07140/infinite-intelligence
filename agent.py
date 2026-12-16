@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import shlex
 import time
 from pathlib import Path
 from typing import Any
@@ -120,7 +121,7 @@ def run_goal(goal: str, max_steps: int = 40, mode: str | None = None,
             history.append({"tool": "write_file", "ok": saved.get("ok"), "result": saved.get("result", saved.get("error"))})
             if saved.get("ok") and filename.endswith(".py") and runtime.trusted:
                 executed = runtime.call("run_command", {
-                    "command": f'"{os.sys.executable}" "{runtime.workspace / relpath}"',
+                    "command": shlex.join([os.sys.executable, str(runtime.workspace / relpath)]),
                     "timeout_seconds": 120,
                 })
                 history.append({"tool": "run_command", "ok": executed.get("ok"), "result": executed.get("result", executed.get("error"))})
