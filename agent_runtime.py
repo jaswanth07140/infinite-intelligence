@@ -21,6 +21,7 @@ import time
 import socket
 import urllib.request
 import threading
+import tempfile
 from urllib.parse import urlparse
 from pathlib import Path
 from typing import Any
@@ -93,10 +94,25 @@ class AgentRuntime:
                     raise TypeError("content must be text")
                 path.parent.mkdir(parents=True, exist_ok=True)
                 if name == "write_file":
-                    path.write_text(content, encoding="utf-8")
+                    # Replace atomically so a crash cannot leave a half-written file.
+                    old_mode = (path.stat().st_mode & 0o777) if path.exists() else 0o600
+                    fd, temporary = tempfile.mkstemp(prefix=".ii-write-", suffix=".tmp", dir=path.parent)
+                    temporary_path = Path(temporary)
+                    try:
+                        os.fchmod(fd, old_mode)
+                        with os.fdopen(fd, "w", encoding="utf-8") as handle:
+                            handle.write(content)
+                            handle.flush()
+                            os.fsync(handle.fileno())
+                        os.replace(temporary_path, path)
+                    except Exception:
+                        temporary_path.unlink(missing_ok=True)
+                        raise
                 else:
                     with path.open("a", encoding="utf-8") as handle:
                         handle.write(content)
+                        handle.flush()
+                        os.fsync(handle.fileno())
                 result = {"path": str(path), "bytes": path.stat().st_size}
             elif name == "delete_file":
                 path = self._path(args.get("path"))
