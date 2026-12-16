@@ -4,7 +4,7 @@ Infinite Intelligence has two runtime modes. Choose deliberately.
 
 ## Workspace mode (default)
 
-Set `II_AGENT_MODE=workspace` and choose `II_AGENT_WORKSPACE`. File tools can read, create, append, and delete files within that directory. Paths resolving outside it are rejected. Arbitrary shell commands and package installation are not exposed in this mode.
+Set `II_AGENT_MODE=workspace` to use the restricted file tools. `II_AGENT_WORKSPACE` selects the allowed directory; when unset, the default is `~/.local/share/infinite-intelligence/workspace` (or `$XDG_DATA_HOME/infinite-intelligence/workspace`), outside the source repository. Paths resolving outside that directory are rejected. Arbitrary shell commands and package installation are not exposed in this mode.
 
 ## Private runtime state
 
