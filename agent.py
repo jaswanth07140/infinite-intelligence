@@ -206,6 +206,7 @@ def main() -> int:
     if args.discard_pending: agent_state.clear_task()
     elif agent_state.load_task() is not None:
         parser.error("a task is already pending; use --resume or --discard-pending")
+    agent_state.clear_stop()
     result = run_goal(args.goal, args.steps, args.mode, args.workspace)
     print(json.dumps(result, indent=2, ensure_ascii=False))
     return 0 if result["ok"] else 1
