@@ -29,10 +29,11 @@ def acquire_task_lock():
     lock_path = STATE_DIR / "agent.lock"
     fd = os.open(lock_path, os.O_RDWR | os.O_CREAT, 0o600)
     try:
-        try:
-            os.fchmod(fd, 0o600)
-        except OSError:
-            pass
+        if hasattr(os, "fchmod"):
+            try:
+                os.fchmod(fd, 0o600)
+            except OSError:
+                pass
         if os.name == "posix":
             import fcntl
             fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -139,12 +140,24 @@ def clear_stop() -> None:
 def stop_requested() -> bool:
     return STOP_FILE.exists()
 
+
+def task_running() -> bool:
+    """Return whether another process currently holds the task lock."""
+    try:
+        handle = acquire_task_lock()
+    except RuntimeError as exc:
+        if "already running" in str(exc):
+            return True
+        raise
+    release_task_lock(handle)
+    return False
+
 def status() -> dict[str, Any]:
     task = load_task()
     if task is None:
-        return {"pending_task": False, "stop_requested": stop_requested(), "state_dir": str(STATE_DIR)}
+        return {"pending_task": False, "task_running": task_running(), "stop_requested": stop_requested(), "state_dir": str(STATE_DIR)}
     return {
-        "pending_task": True, "stop_requested": stop_requested(),
+        "pending_task": True, "task_running": task_running(), "stop_requested": stop_requested(),
         "goal": task.get("goal"), "status": task.get("status", "paused"),
         "completed_steps": task.get("step", 0),
         "history_entries": len(task.get("history", [])),
