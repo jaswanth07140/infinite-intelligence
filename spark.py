@@ -14,6 +14,10 @@ Only KILL file / `stop` and the log remain.
 import fcntl, hashlib, json, os, re, subprocess, sys, time, urllib.request, urllib.error
 from pathlib import Path
 
+# Generated programs are stored for review and are NOT executed by default.
+ALLOW_GENERATED_EXECUTION = os.environ.get("II_ALLOW_GENERATED_EXECUTION", "").strip().lower() in {"1", "true", "yes"}
+ALLOWED_OUTPUT_SUFFIXES = {".py", ".md", ".txt", ".json", ".html", ".js", ".css"}
+
 ROOT = Path(__file__).resolve().parent
 SELF = ROOT / "self"
 LOG = ROOT / "provenance.jsonl"
@@ -78,10 +82,12 @@ def parse(raw):
     m = re.search(r"```(?:python|py|sh|bash|html|js|json|md)?\n(.*?)```", raw, re.S)
     if m and '"file"' not in raw[:200]:
         code = m.group(1)
-        fm = re.search(r"#\s*=+\s*([\w.-]+)\s*=+", code) or re.search(r"([\w-]+\.(?:py|sh|html|js|json|md|txt))", raw[:400])
-        name = fm.group(1) if fm else "created.py"
+        fm = re.search(r"#\s*=+\s*([\w.-]+)\s*=+", code) or re.search(r"([\w-]+\.(?:py|html|js|json|md|txt|css))", raw[:400])
+        name = Path(fm.group(1) if fm else "created.py").name
+        if Path(name).suffix.lower() not in ALLOWED_OUTPUT_SUFFIXES:
+            name = "created.py"
         code = re.sub(r"^#\s*=+.*=+\s*\n", "", code)
-        return {"file": Path(name).name, "code": code.strip() + "\n"}
+        return {"file": name, "code": code.strip() + "\n"}
     if raw.startswith("```"):
         raw = re.sub(r"^```[a-z]*\n|```$", "", raw, flags=re.M).strip()
     if "{" not in raw:
@@ -106,6 +112,8 @@ def parse(raw):
         # Was a bare KeyError on obj["file"]/obj["code"].
         raise ValueError(f"brain reply had no file/code (keys: {sorted(obj)})")
     name = Path(str(obj.get("file") or "created.py")).name
+    if Path(name).suffix.lower() not in ALLOWED_OUTPUT_SUFFIXES:
+        raise ValueError(f"unsupported generated file type: {Path(name).suffix}")
     return {"file": name, "code": str(obj["code"]), "thought": thought}
 
 def _content(data):
@@ -255,13 +263,30 @@ def web_search(q):
         return {"error": type(e).__name__}
 
 def read_any(path):
+    """Read only ordinary project files; model-generated paths are untrusted."""
     try:
-        fp = Path(path).expanduser()
+        candidate = Path(path).expanduser()
+        fp = (ROOT / candidate).resolve() if not candidate.is_absolute() else candidate.resolve()
+        fp.relative_to(ROOT.resolve())
+        rel = fp.relative_to(ROOT.resolve()).as_posix()
+        blocked = re.compile(
+            r"(^|/)(?:\\.env(?:\\..*)?|.*(?:secret|credential|private.?key|memory|provenance|attention|monologue|dream|life_state|lifetime_memory|supermemory_store|state|school_state|learning_log|day_log|developmental_log|self_model).*|id_rsa|.*\\.(?:pem|key))$",
+            re.I,
+        )
+        if any(part.startswith(".") for part in Path(rel).parts) or blocked.search(rel):
+            return {"error": "path is not readable"}
         if fp.is_dir():
-            return sorted(str(x) for x in fp.iterdir())[:200]
+            visible = []
+            for item in sorted(fp.iterdir())[:200]:
+                child = item.relative_to(ROOT.resolve()).as_posix()
+                if not any(part.startswith(".") for part in Path(child).parts) and not blocked.search(child):
+                    visible.append(child)
+            return visible
+        if not fp.is_file():
+            return {"error": "not a regular file"}
         return fp.read_text(errors="replace")[:8000]
-    except Exception as e:
-        return {"error": type(e).__name__}
+    except (OSError, ValueError):
+        return {"error": "path is outside the project or unavailable"}
 
 def pick_brain():
     return RouterBrain()
@@ -362,13 +387,13 @@ def run(generations=5):
                 target = SELF / f"{target.stem}_{gen}.py"
             target.write_text(idea["code"])
             try:
+                if not ALLOW_GENERATED_EXECUTION:
+                    ok = False
+                    out = ("not executed; inspect the generated file first. "
+                           "Only enable II_ALLOW_GENERATED_EXECUTION=1 inside a disposable sandbox.")
+                    break
                 if target.suffix == ".py":
                     r = subprocess.run([sys.executable, str(target)], capture_output=True,
-                                       text=True, cwd=SELF, timeout=30, stdin=subprocess.DEVNULL)
-                    ok = r.returncode == 0
-                    out = (r.stdout + r.stderr).strip()
-                elif target.suffix == ".sh":
-                    r = subprocess.run(["bash", str(target)], capture_output=True,
                                        text=True, cwd=SELF, timeout=30, stdin=subprocess.DEVNULL)
                     ok = r.returncode == 0
                     out = (r.stdout + r.stderr).strip()
