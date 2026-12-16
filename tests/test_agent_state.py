@@ -38,6 +38,11 @@ class AgentStateTests(unittest.TestCase):
         agent_state.clear_stop()
         self.assertFalse(agent_state.stop_requested())
 
+    def test_activity_event_is_valid_jsonl(self):
+        agent_state.append_event({"event": "unit_test"})
+        record = json.loads(agent_state.ACTIVITY_FILE.read_text(encoding="utf-8"))
+        self.assertEqual(record["event"], "unit_test")
+
     def test_private_permissions(self):
         agent_state.save_task({"version": 1, "goal": "test", "step": 0, "history": []})
         if os.name == "posix":
