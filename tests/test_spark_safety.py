@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 import spark
@@ -29,6 +30,20 @@ class SparkSafetyTests(unittest.TestCase):
         self.assertIsInstance(result, dict)
         self.assertIn("error", result)
 
+    def test_existing_files_skips_symlinks_and_missing_directory(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            original = spark.SELF
+            try:
+                spark.SELF = Path(tmp) / "missing"
+                self.assertEqual(spark.existing_files(), {})
+                spark.SELF.mkdir()
+                outside = Path(tmp) / "outside.py"
+                outside.write_text("secret = True")
+                (spark.SELF / "innocent.py").symlink_to(outside)
+                self.assertEqual(spark.existing_files(), {})
+            finally:
+                spark.SELF = original
+
     def test_read_any_rejects_sensitive_filename(self):
         result = spark.read_any("lifetime_memory.json")
         self.assertEqual(result, {"error": "path is not readable"})
@@ -36,3 +51,49 @@ class SparkSafetyTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ProviderReliabilityTests(unittest.TestCase):
+    def test_bad_optional_teacher_config_does_not_block_fallbacks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            config = Path(tmp) / "teachers-config.php"
+            config.write_text("<?php return ['broken' => true];")
+            with patch.object(spark, "TEACHER_CONFIG", config), patch.object(spark, "log"):
+                router = spark.RouterBrain()
+            labels = [label for label, _ in router.sources]
+            self.assertNotIn("configured teacher", labels)
+            self.assertIn("Vision engine", labels)
+            self.assertIn("Pollinations text", labels)
+
+    def test_teacher_config_missing_fields_has_clear_error_without_values(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            config = Path(tmp) / "teachers-config.php"
+            config.write_text("<?php return ['key' => 'do-not-leak'];")
+            with patch.object(spark, "TEACHER_CONFIG", config):
+                with self.assertRaisesRegex(ValueError, "model"):
+                    spark.TeacherBrain()
+
+    def test_provider_post_uses_stdlib_and_parses_json(self):
+        class FakeResponse:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self, limit): return b'{"choices": []}'
+        with patch("urllib.request.urlopen", return_value=FakeResponse()) as opened:
+            result = spark._curl_json("https://provider.example/v1", {"hello": "world"})
+        self.assertEqual(result, {"choices": []})
+        self.assertEqual(opened.call_args.kwargs["timeout"], 180)
+
+    def test_provider_http_errors_are_descriptive(self):
+        from urllib.error import HTTPError
+        error = HTTPError("https://provider.example", 429, "rate limited", {}, None)
+        with patch("urllib.request.urlopen", side_effect=error):
+            with self.assertRaisesRegex(RuntimeError, "HTTP 429"):
+                spark._curl_json("https://provider.example/v1", {"x": 1})
+
+    def test_search_missing_key_is_reported_cleanly(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            config = Path(tmp) / "teachers-config.php"
+            config.write_text("<?php return ['key' => 'present'];")
+            with patch.object(spark, "TEACHER_CONFIG", config):
+                result = spark.web_search("test")
+        self.assertIn("searchapi_key", result["error"])
