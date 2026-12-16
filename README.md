@@ -17,7 +17,7 @@ Vision engine (vision.hostless.app), Pollinations text.
 Search: SearchAPI (key in teachers-config.php, never printed).
 Read: ordinary project files only; hidden files and known memory/state/credential files are blocked. Create: allowlisted reviewable file types.
 Offline/no brain = nothing created, no placeholders.
-Only KILL file / `stop` and the log remain. Unrestricted per owner.
+Only KILL file / `stop` and the log remain. See the security defaults below.
 
 Run: python3 spark.py run --generations 5
 
