@@ -112,8 +112,12 @@ class AgentRuntime:
                     raise ValueError("query must be non-empty text")
                 import spark
                 result = spark.web_search(query)
+                if isinstance(result, dict) and result.get("error"):
+                    raise RuntimeError("web search failed: " + str(result["error"]))
             elif name == "run_command":
                 result = self._run_command(args)
+                if result.get("returncode") != 0 or result.get("timed_out"):
+                    raise RuntimeError("command failed or timed out")
             elif name == "install_package":
                 if not self.trusted:
                     raise PermissionError("install_package requires II_AGENT_MODE=trusted")
@@ -121,6 +125,8 @@ class AgentRuntime:
                 if not isinstance(package, str) or not package.strip():
                     raise ValueError("package must be non-empty text")
                 result = self._run_command({"command": f"{shlex.quote(os.sys.executable)} -m pip install {shlex.quote(package)}", "timeout_seconds": 900})
+                if result.get("returncode") != 0 or result.get("timed_out"):
+                    raise RuntimeError("package installation failed or timed out")
             else:
                 raise ValueError(f"unknown tool: {name}")
             return {"ok": True, "tool": name, "result": result, "elapsed_seconds": round(time.time() - started, 3)}
