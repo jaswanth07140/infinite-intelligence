@@ -53,11 +53,13 @@ class AgentStateTests(unittest.TestCase):
     def test_task_lock_prevents_overlap_and_can_be_reacquired(self):
         first = agent_state.acquire_task_lock()
         try:
+            self.assertTrue(agent_state.task_running())
             with self.assertRaisesRegex(RuntimeError, "already running"):
                 agent_state.acquire_task_lock()
         finally:
             agent_state.release_task_lock(first)
 
+        self.assertFalse(agent_state.task_running())
         second = agent_state.acquire_task_lock()
         agent_state.release_task_lock(second)
 
