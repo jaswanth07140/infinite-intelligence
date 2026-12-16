@@ -54,7 +54,7 @@ def _checkpoint(goal: str, runtime: AgentRuntime, step: int,
         "summary": summary[:2_000], "updated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
     })
 
-def run_goal(goal: str, max_steps: int = 40, mode: str | None = None,
+def _run_goal_unlocked(goal: str, max_steps: int = 40, mode: str | None = None,
              workspace: str | None = None,
              resume_state: dict[str, Any] | None = None,
              team: bool | None = None) -> dict[str, Any]:
@@ -102,6 +102,15 @@ def run_goal(goal: str, max_steps: int = 40, mode: str | None = None,
             _checkpoint(goal, runtime, step - 1, history, "model_error", last_summary)
             _event({"event": "model_error", "step": step, "error": last_summary})
             return {"ok": False, "status": "model_error", "steps": step - 1,
+                    "summary": last_summary, "resume": "python3 agent.py --resume"}
+
+        # A stop requested during the model call must be honored before any
+        # returned tool action is allowed to execute.
+        if agent_state.stop_requested():
+            last_summary = "stop requested while the model was responding"
+            _checkpoint(goal, runtime, step - 1, history, "stopped", last_summary)
+            _event({"event": "task_stopped", "step": step, "reason": last_summary})
+            return {"ok": False, "status": "stopped", "steps": step - 1,
                     "summary": last_summary, "resume": "python3 agent.py --resume"}
 
         if isinstance(action, dict) and action.get("done") is not None:
@@ -166,6 +175,35 @@ def run_goal(goal: str, max_steps: int = 40, mode: str | None = None,
             "summary": last_summary,
             "note": "Run python3 agent.py --resume to continue. --steps is the number of additional steps for this run."}
 
+def run_goal(goal: str, max_steps: int = 40, mode: str | None = None,
+             workspace: str | None = None,
+             resume_state: dict[str, Any] | None = None,
+             team: bool | None = None,
+             discard_pending: bool = False,
+             clear_stop: bool = False) -> dict[str, Any]:
+    """Run one task while holding the process-wide task lock."""
+    try:
+        lock = agent_state.acquire_task_lock()
+    except RuntimeError as exc:
+        return {"ok": False, "status": "already_running", "steps": 0,
+                "summary": str(exc)}
+    try:
+        if resume_state is None:
+            if discard_pending:
+                agent_state.clear_task()
+            elif agent_state.load_task() is not None:
+                return {"ok": False, "status": "pending_task", "steps": 0,
+                        "summary": "A saved task exists; resume it or pass discard_pending=True."}
+        if clear_stop:
+            agent_state.clear_stop()
+        return _run_goal_unlocked(
+            goal, max_steps, mode, workspace, resume_state=resume_state, team=team
+        )
+    finally:
+        agent_state.release_task_lock(lock)
+
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Run a goal with Infinite Intelligence.")
     parser.add_argument("goal", nargs="?", help="What should the agent accomplish?")
@@ -202,7 +240,7 @@ def main() -> int:
         agent_state.clear_stop()
         result = run_goal(saved["goal"], args.steps, args.mode or saved.get("mode"),
                           args.workspace or saved.get("workspace"), resume_state=saved,
-                          team=args.team)
+                          team=args.team, clear_stop=True)
         print(json.dumps(result, indent=2, ensure_ascii=False))
         return 0 if result["ok"] else 1
 
@@ -212,11 +250,9 @@ def main() -> int:
                           "tools": runtime.describe_tools()}, indent=2))
         return 0
     if not args.goal: parser.error("provide a goal or use --list-tools, --status, or --resume")
-    if args.discard_pending: agent_state.clear_task()
-    elif agent_state.load_task() is not None:
-        parser.error("a task is already pending; use --resume or --discard-pending")
-    agent_state.clear_stop()
-    result = run_goal(args.goal, args.steps, args.mode, args.workspace, team=args.team)
+    result = run_goal(args.goal, args.steps, args.mode, args.workspace,
+                      team=args.team, discard_pending=args.discard_pending,
+                      clear_stop=True)
     print(json.dumps(result, indent=2, ensure_ascii=False))
     return 0 if result["ok"] else 1
 
