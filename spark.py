@@ -14,8 +14,6 @@ Only KILL file / `stop` and the log remain.
 import fcntl, hashlib, json, os, re, subprocess, sys, time, urllib.request, urllib.error, urllib.parse
 from pathlib import Path
 
-# Generated programs are stored for review and are NOT executed by default.
-ALLOW_GENERATED_EXECUTION = os.environ.get("II_ALLOW_GENERATED_EXECUTION", "").strip().lower() in {"1", "true", "yes"}
 ALLOWED_OUTPUT_SUFFIXES = {".py", ".md", ".txt", ".json", ".html", ".js", ".css"}
 
 ROOT = Path(__file__).resolve().parent
