@@ -1,4 +1,5 @@
 import os, tempfile, unittest
+from pathlib import Path
 from unittest.mock import patch
 from agent_runtime import AgentRuntime
 
@@ -10,5 +11,4 @@ class WorkspaceDefaultTests(unittest.TestCase):
             self.assertEqual(runtime.workspace, (Path(tmp) / "infinite-intelligence" / "workspace").resolve())
 
 if __name__ == "__main__":
-    from pathlib import Path
     unittest.main()
