@@ -15,7 +15,7 @@ llama-cli exists; Luna/Nova/Infinite Intelligence GGUFs drop in models/),
 Groq teacher (models: gpt-oss-20b/120b, qwen3.8-27b, allam-2-7b),
 Vision engine (vision.hostless.app), Pollinations text.
 Search: SearchAPI (key in teachers-config.php, never printed).
-Read: any filesystem path. Create: any file type.
+Read: ordinary project files only; hidden files and known memory/state/credential files are blocked. Create: allowlisted reviewable file types.
 Offline/no brain = nothing created, no placeholders.
 Only KILL file / `stop` and the log remain. Unrestricted per owner.
 
@@ -55,3 +55,6 @@ Honest label: local implementation unless SUPERMEMORY_API_KEY is set,
 in which case api.supermemory.ai is used with local fallback.
 CLI: `python3 supermemory.py add|search|profile|related|forget|backfill|stats`
 \n\n## Security defaults\nGenerated code execution is disabled by default. Keep `II_ALLOW_GENERATED_EXECUTION` unset during normal use. If execution is deliberately enabled, use a disposable, isolated sandbox without credentials or personal files. See [SECURITY.md](SECURITY.md). A CI workflow compiles the Python files and runs safety tests.\n
+
+## Security defaults
+Generated code execution is disabled by default. Keep `II_ALLOW_GENERATED_EXECUTION` unset during normal use. If execution is deliberately enabled, use a disposable, isolated sandbox without credentials or personal files. Model context excludes known memory/state and credential-like files. See [SECURITY.md](SECURITY.md). CI compiles the primary Python modules and runs safety tests.
