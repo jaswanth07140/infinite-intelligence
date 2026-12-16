@@ -47,7 +47,9 @@ Checkpoints and activity logs are stored outside the repository in `~/.local/sta
 - Research: `web_search` using the configured SearchAPI integration and `fetch_url` for public HTTP(S) pages.
 - Trusted host tools: `run_command` and `install_package`.
 
-Tool calls and compact task events are recorded in `agent_activity.jsonl`. Tool outputs are sent back to the selected AI provider so it can reason about the result. Do not ask it to read information you do not want transmitted to that provider.
+Tool calls and compact task events are recorded in the private state directory. Tool outputs are sent back to the selected AI provider so it can reason about the result. Do not ask it to read information you do not want transmitted to that provider.
+
+Trusted shell output is streamed into a bounded 50 KB tail buffer rather than accumulated without a limit. The runner checks the stop switch while commands are running and terminates the command process group when a stop is requested on POSIX systems.
 
 ## AI provider routing
 
