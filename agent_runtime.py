@@ -32,9 +32,12 @@ class AgentRuntime:
         self.mode = (mode or os.environ.get("II_AGENT_MODE", "workspace")).strip().lower()
         if self.mode not in {"workspace", "trusted"}:
             raise ValueError("II_AGENT_MODE must be 'workspace' or 'trusted'")
-        configured = workspace or os.environ.get("II_AGENT_WORKSPACE", str(ROOT))
+        configured = workspace or os.environ.get("II_AGENT_WORKSPACE")
+        if not configured:
+            data_home = Path(os.environ.get("XDG_DATA_HOME", Path.home() / ".local" / "share"))
+            configured = data_home / "infinite-intelligence" / "workspace"
         self.workspace = Path(configured).expanduser().resolve()
-        self.workspace.mkdir(parents=True, exist_ok=True)
+        self.workspace.mkdir(parents=True, exist_ok=True, mode=0o700)
 
     @property
     def trusted(self) -> bool:

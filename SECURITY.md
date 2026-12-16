@@ -6,6 +6,10 @@ Infinite Intelligence has two runtime modes. Choose deliberately.
 
 Set `II_AGENT_MODE=workspace` and choose `II_AGENT_WORKSPACE`. File tools can read, create, append, and delete files within that directory. Paths resolving outside it are rejected. Arbitrary shell commands and package installation are not exposed in this mode.
 
+## Private runtime state
+
+Task checkpoints, the stop switch, and activity logs are stored under `~/.local/state/infinite-intelligence` (or `$XDG_STATE_HOME/infinite-intelligence`); override this with `II_AGENT_STATE_DIR`. On POSIX systems the directory is set to mode `0700` and files to `0600`. Checkpoints retain recent tool results to support resume, and may include private file excerpts. Keep this directory private. A checkpoint is written after each completed tool step; if the process dies during a tool call, that call may be repeated on resume, so tools that make external changes should be designed to be idempotent.
+
 ## Trusted mode
 
 Set `II_AGENT_MODE=trusted` or pass `--mode trusted` to `agent.py`. Trusted mode exposes `run_command` and `install_package`, and file tools may operate on paths accessible to the current operating-system account.

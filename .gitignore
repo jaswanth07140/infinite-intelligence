@@ -1,0 +1,5 @@
+# Local autonomous-agent state and work products
+/agent_task.json
+/agent_activity.jsonl
+/KILL
+/agent-workspace/

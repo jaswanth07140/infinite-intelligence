@@ -17,7 +17,7 @@ python3 agent.py --list-tools
 python3 agent.py "Build a small Python utility that organizes my project files"
 ```
 
-Workspace mode lets the agent manage files under `II_AGENT_WORKSPACE`. It can read, create, edit, append, and delete files there, create directories, and search the web. It does not expose arbitrary shell commands.
+Workspace mode lets the agent manage files under `II_AGENT_WORKSPACE`. It can read, create, edit, append, and delete files there, create directories, and search the web. It does not expose arbitrary shell commands. When no path is configured, the workspace defaults to `~/.local/share/infinite-intelligence/workspace` (or `$XDG_DATA_HOME/infinite-intelligence/workspace`), outside the source repository.
 
 ### Enable trusted host tools
 
@@ -29,14 +29,17 @@ Trusted mode exposes shell-command execution and Python package installation. Co
 
 The `--workspace` option chooses the working directory. In trusted mode it sets the starting directory for commands; it does **not** confine shell commands to that directory.
 
-### Stop and resume
+### Stop, status, and resume
 
 ```bash
 python3 agent.py --stop
-python3 agent.py --resume
+python3 agent.py --status
+python3 agent.py --resume --steps 40
 ```
 
-The stop switch is checked between reasoning/tool steps. It cannot safely interrupt an arbitrary command until the runtime terminates that command or its process group.
+The agent writes an atomic checkpoint after each completed step. `--resume` restores the saved goal, workspace, mode, and recent tool results; `--steps` specifies how many additional steps to run. A new goal is rejected while a checkpoint is pending unless you explicitly pass `--discard-pending`. The stop switch is checked between tool steps; it does not interrupt a tool call already in progress.
+
+Checkpoints and activity logs are stored outside the repository in `~/.local/state/infinite-intelligence` (or `$XDG_STATE_HOME/infinite-intelligence`). Set `II_AGENT_STATE_DIR` to choose another location. On POSIX systems, the directory is restricted to the current user (`0700`) and state files to the current user (`0600`). Checkpoint history can contain file excerpts and tool output, so protect this directory and review what is sent to the configured AI provider.
 
 ## Runtime tools
 

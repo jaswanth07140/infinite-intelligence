@@ -14,6 +14,6 @@ jobs:
         with:
           python-version: "3.11"
       - name: Compile maintained Python modules
-        run: python -m py_compile agent.py agent_runtime.py spark.py life.py school.py supermemory.py
+        run: python -m py_compile agent.py agent_runtime.py agent_state.py spark.py life.py school.py supermemory.py
       - name: Run tests
         run: python -m unittest discover -s tests -v
