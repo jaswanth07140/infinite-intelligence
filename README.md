@@ -41,7 +41,7 @@ The stop switch is checked between reasoning/tool steps. It cannot safely interr
 ## Runtime tools
 
 - File operations: `read_file`, `write_file`, `append_file`, `delete_file`, `list_files`, `make_directory`.
-- Research: `web_search` using the configured SearchAPI integration.
+- Research: `web_search` using the configured SearchAPI integration and `fetch_url` for public HTTP(S) pages.
 - Trusted host tools: `run_command` and `install_package`.
 
 Tool calls and compact task events are recorded in `agent_activity.jsonl`. Tool outputs are sent back to the selected AI provider so it can reason about the result. Do not ask it to read information you do not want transmitted to that provider.
