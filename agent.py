@@ -24,6 +24,19 @@ def _event(record: dict[str, Any]) -> None:
         handle.write(json.dumps(record, ensure_ascii=False) + "\n")
 
 
+def _memory_context(goal: str) -> dict[str, Any] | None:
+    try:
+        import supermemory
+        memory = supermemory.Supermemory()
+        matches = memory.search(goal, k=6)
+        return {
+            "label": supermemory.LABEL,
+            "profile": memory.profile(),
+            "relevant_memories": [item.get("content", "") for item in matches],
+        }
+    except Exception:
+        return None
+
 def _remember(goal: str, summary: str) -> None:
     try:
         import supermemory
@@ -45,6 +58,7 @@ def run_goal(goal: str, max_steps: int = 40, mode: str | None = None,
     runtime = AgentRuntime(workspace=workspace, mode=mode)
     brain = spark.pick_brain()
     history: list[dict[str, Any]] = []
+    memory_context = _memory_context(goal)
     _event({"event": "task_started", "goal": goal, "mode": runtime.mode,
             "workspace": str(runtime.workspace), "max_steps": max_steps})
     last_summary = "step limit reached"
@@ -58,6 +72,7 @@ def run_goal(goal: str, max_steps: int = 40, mode: str | None = None,
 
         context = {
             "agent_goal": goal,
+            "long_term_memory": memory_context,
             "agent_step": step,
             "agent_step_limit": max_steps,
             "available_tools": runtime.describe_tools(),
@@ -133,6 +148,7 @@ def run_goal(goal: str, max_steps: int = 40, mode: str | None = None,
         _event({"event": "invalid_response", "step": step})
 
     _event({"event": "task_paused", "steps": max_steps, "summary": last_summary})
+    _remember(goal, "Paused after " + str(max_steps) + " steps. Recent actions: " + json.dumps(history[-5:], ensure_ascii=False)[:3000])
     return {"ok": False, "status": "step_limit", "steps": max_steps,
             "summary": last_summary, "note": "Run the same goal again to continue; context is also retained in Supermemory when configured."}
 
