@@ -11,7 +11,7 @@ brain until his 7B is served; key read from teachers-config.php,
 never printed) -> nothing. Offline = no generation, no placeholder.
 Only KILL file / `stop` and the log remain.
 """
-import fcntl, hashlib, json, os, re, subprocess, sys, time, urllib.request, urllib.error
+import fcntl, hashlib, json, os, re, subprocess, sys, time, urllib.request, urllib.error, urllib.parse
 from pathlib import Path
 
 # Generated programs are stored for review and are NOT executed by default.
@@ -79,7 +79,7 @@ def payload(generation, extra=None, budget=14000):
 
 def parse(raw):
     raw = raw.strip()
-    m = re.search(r"```(?:python|py|sh|bash|html|js|json|md)?\n(.*?)```", raw, re.S)
+    m = re.search(r"```(?:python|py|html|js|json|md|text|css)?\n(.*?)```", raw, re.S)
     if m and '"file"' not in raw[:200]:
         code = m.group(1)
         fm = re.search(r"#\s*=+\s*([\w.-]+)\s*=+", code) or re.search(r"([\w-]+\.(?:py|html|js|json|md|txt|css))", raw[:400])
@@ -253,7 +253,7 @@ def web_search(q):
     try:
         cfg = TEACHER_CONFIG.read_text()
         key = re.search(r"'searchapi_key'\s*=>\s*'([^']+)'", cfg).group(1)
-        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.request.quote(q)
+        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.parse.quote(str(q))
         req = urllib.request.Request(url, headers={"Authorization": "Bearer " + key,
                                                    "User-Agent": "Mozilla/5.0"})
         data = json.loads(urllib.request.urlopen(req, timeout=60).read())
@@ -384,7 +384,7 @@ def run(generations=5):
                 break
             target = SELF / idea["file"]
             if target.exists():
-                target = SELF / f"{target.stem}_{gen}.py"
+                target = SELF / f"{target.stem}_{gen}{target.suffix}"
             target.write_text(idea["code"])
             try:
                 if not ALLOW_GENERATED_EXECUTION:
