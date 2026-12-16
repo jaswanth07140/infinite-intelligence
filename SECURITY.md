@@ -28,6 +28,10 @@ Public webpage retrieval rejects private/local IP destinations; trusted shell co
 
 The project has contained persistent memory, life state, learning logs, and other personal data in a public Git repository. Assume committed data may have been copied. Deleting a file in a new commit does not erase historical copies. Move live state to private storage, rotate any credentials that may have been committed, and review Git history before using this repository with real personal data.
 
+## Provider availability
+
+An incomplete optional teacher configuration is skipped so fallback providers can still initialize. Hosted provider responses are capped at 2 MB and parsed as JSON; HTTP errors are surfaced without printing authorization headers. This does not guarantee a provider is online or that its models remain available.
+
 ## Credentials
 
 Use environment variables or a secret manager. Never commit provider keys, private configuration files, passwords, or tokens. Avoid logging authorization headers and raw secret values.
