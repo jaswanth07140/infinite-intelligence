@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import os
+import shlex
 import shutil
 import signal
 import subprocess
@@ -119,7 +120,7 @@ class AgentRuntime:
                 package = args.get("package")
                 if not isinstance(package, str) or not package.strip():
                     raise ValueError("package must be non-empty text")
-                result = self._run_command({"command": f"{os.sys.executable} -m pip install {package}", "timeout_seconds": 900})
+                result = self._run_command({"command": f"{shlex.quote(os.sys.executable)} -m pip install {shlex.quote(package)}", "timeout_seconds": 900})
             else:
                 raise ValueError(f"unknown tool: {name}")
             return {"ok": True, "tool": name, "result": result, "elapsed_seconds": round(time.time() - started, 3)}
