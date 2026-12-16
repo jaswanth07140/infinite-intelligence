@@ -18,6 +18,9 @@ class SparkSafetyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             spark.parse("```bash\necho unsafe\n```")
 
+    def test_generated_execution_is_off_by_default(self):
+        self.assertFalse(spark.ALLOW_GENERATED_EXECUTION)
+
     def test_read_any_allows_project_readme(self):
         result = spark.read_any("README.md")
         self.assertIsInstance(result, str)
