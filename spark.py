@@ -90,34 +90,60 @@ def payload(generation, extra=None, budget=14000):
                   "tool": {"name": None, "args": {}}, "done": None, "thought": None}}
     return json.dumps(d)[:budget]
 
-def parse(raw):
+def _is_agent_request(extra):
+    return isinstance(extra, dict) and bool(extra.get("agent_goal"))
+
+
+def parse(raw, strict=False):
+    """Parse a model response. Agent runs reject unstructured text as executable code."""
+    if not isinstance(raw, str):
+        raise TypeError("brain reply must be text")
     raw = raw.strip()
-    if re.match(r"^```(?:sh|bash)\b", raw, re.I):
+    fence_mark = chr(96) * 3
+    if re.match(r"^" + re.escape(fence_mark) + r"(?:sh|bash)\b", raw, re.I):
         raise ValueError("shell-script output is not accepted; generate a reviewable supported file instead")
-    m = re.search(r"```(?:python|py|html|js|json|md|text|css)?\n(.*?)```", raw, re.S)
-    if m and '"file"' not in raw[:200]:
-        code = m.group(1)
-        fm = re.search(r"#\s*=+\s*([\w.-]+)\s*=+", code) or re.search(r"([\w-]+\.(?:py|html|js|json|md|txt|css))", raw[:400])
-        name = Path(fm.group(1) if fm else "created.py").name
-        if Path(name).suffix.lower() not in ALLOWED_OUTPUT_SUFFIXES:
-            name = "created.py"
-        code = re.sub(r"^#\s*=+.*=+\s*\n", "", code)
-        return {"file": name, "code": code.strip() + "\n"}
-    if raw.startswith("```"):
-        raw = re.sub(r"^```[a-z]*\n|```$", "", raw, flags=re.M).strip()
-    if "{" not in raw:
-        return {"file": "created.py", "code": raw + "\n"}
+
+    fence_pattern = r"\s*" + re.escape(fence_mark) + r"([a-zA-Z0-9_-]*)\s*\n(.*?)\n?" + re.escape(fence_mark) + r"\s*"
+    fence = re.fullmatch(fence_pattern, raw, re.S)
+    if fence:
+        language = fence.group(1).lower()
+        body = fence.group(2)
+        if language == "json":
+            raw = body.strip()
+        elif language in {"", "python", "py", "html", "js", "md", "css"}:
+            filename_match = (
+                re.search(r"^\s*#\s*=+\s*([\w.-]+)\s*=+", body)
+                or re.search(r"([\w-]+\.(?:py|html|js|json|md|txt|css))", raw[:400])
+            )
+            name = Path(filename_match.group(1) if filename_match else "created.py").name
+            if Path(name).suffix.lower() not in ALLOWED_OUTPUT_SUFFIXES:
+                raise ValueError(f"unsupported generated file type: {Path(name).suffix}")
+            code = re.sub(r"^\s*#\s*=+.*=+\s*\n", "", body, count=1)
+            if not code.strip():
+                raise ValueError("generated code block was empty")
+            return {"file": name, "code": code.strip() + "\n"}
+        else:
+            raise ValueError(f"unsupported fenced response language: {language or '(unspecified)'}")
+
     try:
-        obj = json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
-    except Exception:
+        obj = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        if strict:
+            raise ValueError("agent response must be structured JSON or a supported code fence") from exc
         return {"file": "created.py", "code": raw + "\n"}
-    while isinstance(obj, dict) and not (obj.get("file") or obj.get("search") or obj.get("read") or obj.get("tool") or obj.get("done")):
-        nxt = next((v for v in obj.values() if isinstance(v, dict)), None)
-        if nxt is None: break
-        obj = nxt
-    thought = str(obj["thought"]) if isinstance(obj, dict) and obj.get("thought") else None
+
+    while isinstance(obj, dict) and not any(
+        key in obj for key in ("file", "search", "read", "tool", "done")
+    ):
+        nested = next((value for value in obj.values() if isinstance(value, dict)), None)
+        if nested is None:
+            break
+        obj = nested
+
     if not isinstance(obj, dict):
-        raise ValueError(f"brain reply was not an object: {type(obj).__name__}")
+        raise ValueError("brain reply must be a JSON object")
+    thought = str(obj["thought"]) if obj.get("thought") else None
+
     if obj.get("search"):
         return {"search": str(obj["search"]), "thought": thought}
     if obj.get("read"):
@@ -125,16 +151,26 @@ def parse(raw):
     if obj.get("tool"):
         tool = obj["tool"]
         if isinstance(tool, str):
-            return {"tool": tool, "args": obj.get("args") or {}, "thought": thought}
-        if isinstance(tool, dict) and isinstance(tool.get("name"), str):
-            return {"tool": tool["name"], "args": tool.get("args") or {}, "thought": thought}
-        raise ValueError("tool must be a tool name or an object with a name")
-    if obj.get("done") is not None:
-        return {"done": str(obj.get("done") or ""), "thought": thought}
+            name, args = tool, obj.get("args") or {}
+        elif isinstance(tool, dict) and isinstance(tool.get("name"), str):
+            name, args = tool["name"], tool.get("args") or {}
+        else:
+            raise ValueError("tool must be a tool name or an object with a name")
+        if not isinstance(args, dict):
+            raise ValueError("tool args must be a JSON object")
+        if not name.strip():
+            raise ValueError("tool name cannot be empty")
+        return {"tool": name, "args": args, "thought": thought}
+    if "done" in obj:
+        summary = str(obj.get("done") or "").strip()
+        if not summary:
+            raise ValueError("completion summary cannot be empty")
+        return {"done": summary, "thought": thought}
+
     if not obj.get("code"):
-        # e.g. thought-only reply, or the format shell echoed back.
-        # Was a bare KeyError on obj["file"]/obj["code"].
-        raise ValueError(f"brain reply had no file/code (keys: {sorted(obj)})")
+        raise ValueError(f"brain reply had no supported action (keys: {sorted(obj)})")
+    if strict and not isinstance(obj.get("code"), str):
+        raise ValueError("generated code must be text")
     name = Path(str(obj.get("file") or "created.py")).name
     if Path(name).suffix.lower() not in ALLOWED_OUTPUT_SUFFIXES:
         raise ValueError(f"unsupported generated file type: {Path(name).suffix}")
@@ -192,7 +228,7 @@ class TeacherBrain:
                     data = _curl_json(
                         self.base + "/chat/completions", body,
                         headers={"Authorization": "Bearer " + self.key})
-                    return parse(_content(data))
+                    return parse(_content(data), strict=_is_agent_request(extra))
                 except RuntimeError as exc:
                     last = exc
                     break
@@ -224,7 +260,7 @@ class LlamaBrain:
         if "\n> " in out:
             out = out.rsplit("\n> ", 1)[1].split("\n", 1)[-1]
         out = out.split("[ Prompt:")[0]
-        return parse(out)
+        return parse(out, strict=_is_agent_request(extra))
 
 
 
@@ -299,7 +335,7 @@ class VisionBrain:
             {"model": "Vision", "temperature": 1.0, "max_tokens": 1200,
              # Vision ctx is only 1536 tokens: tiny payload or instant 400.
              "messages": [{"role": "user", "content": payload(generation, extra, budget=4200)}]})
-        return parse(_content(data))
+        return parse(_content(data), strict=_is_agent_request(extra))
 
 class PollinationsBrain:
     name = "Pollinations text"
@@ -310,7 +346,7 @@ class PollinationsBrain:
             {"model": "openai-fast", "temperature": 1.0,
              # Pollinations free cap: 16000 chars.
              "messages": [{"role": "user", "content": payload(generation, extra, budget=14000)}]})
-        return parse(_content(data))
+        return parse(_content(data), strict=_is_agent_request(extra))
 
 def web_search(q):
     if not isinstance(q, str) or not q.strip():
