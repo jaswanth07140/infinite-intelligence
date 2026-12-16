@@ -6,7 +6,7 @@ Roles may be served by the same configured provider through the normal router.
 """
 from __future__ import annotations
 
-from typing import Any, Callable
+from typing import Any
 
 import spark
 
