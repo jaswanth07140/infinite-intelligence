@@ -53,7 +53,7 @@ Trusted shell output is streamed into a bounded 50 KB tail buffer rather than ac
 
 ## AI provider routing
 
-The existing router supports local GGUF models and configured hosted providers. Provider availability, model names, rate limits, and API credentials determine which backends work. No API keys are bundled in this repository. Configure credentials locally using environment variables or your own private configuration.
+The router supports local GGUF models plus configured hosted providers. A malformed optional teacher configuration is now reported and skipped rather than preventing other providers from starting. Hosted JSON requests use Python's standard HTTP library, enforce a response-size limit, and surface HTTP/JSON errors. Provider availability, model names, rate limits, and API credentials still determine which backends work. No API keys are bundled in this repository.
 
 ## Memory
 
