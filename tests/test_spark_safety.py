@@ -87,6 +87,24 @@ class ProviderReliabilityTests(unittest.TestCase):
                 spark._curl_json("https://provider.example/v1", {"x": 1})
 
 
+    def test_provider_doctor_never_prints_keys(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            config = Path(tmp) / "teachers-config.php"
+            config.write_text(
+                "<?php return ['key' => 'TOP-SECRET-TEACHER', "
+                "'model' => 'example-model', 'base_url' => 'https://provider.example', "
+                "'searchapi_key' => 'TOP-SECRET-SEARCH'];"
+            )
+            with patch.object(spark, "TEACHER_CONFIG", config):
+                status = spark.provider_status()
+        serialized = json.dumps(status)
+        self.assertNotIn("TOP-SECRET-TEACHER", serialized)
+        self.assertNotIn("TOP-SECRET-SEARCH", serialized)
+        values = {item["name"]: item for item in status["providers"]}
+        self.assertTrue(values["configured_teacher"]["ready_to_start"])
+        self.assertTrue(values["searchapi"]["ready_to_start"])
+        self.assertIsNone(values["vision_fallback"]["ready_to_start"])
+
     def test_provider_post_rejects_invalid_json(self):
         class FakeResponse:
             def __enter__(self): return self
