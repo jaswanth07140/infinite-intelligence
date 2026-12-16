@@ -237,7 +237,6 @@ def main() -> int:
         if saved is None:
             print("No saved task is available to resume.", file=sys.stderr)
             return 2
-        agent_state.clear_stop()
         result = run_goal(saved["goal"], args.steps, args.mode or saved.get("mode"),
                           args.workspace or saved.get("workspace"), resume_state=saved,
                           team=args.team, clear_stop=True)
