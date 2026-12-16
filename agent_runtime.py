@@ -269,6 +269,8 @@ class AgentRuntime:
             except (ProcessLookupError, OSError):
                 pass
             reader.join(timeout=2)
+        if process.stdout is not None:
+            process.stdout.close()
 
         return {
             "returncode": process.returncode,
