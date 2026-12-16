@@ -28,19 +28,26 @@ TEACHER_CONFIG = Path(os.environ.get(
     Path.home() / "workspace/infinite-site/infinite-apps/teachers-config.php"))
 
 def existing_files():
-    # Most recently touched first, so payload shrinking drops the
-    # oldest work and keeps what he just made.
-    paths = [p for p in SELF.glob("*") if p.is_file()
+    """Send only likely source/documentation files to model providers.
+    Never include state, memory, hidden files, or credential-like artifacts."""
+    allowed = {".py", ".md", ".txt", ".html", ".js", ".css"}
+    blocked = re.compile(r"(secret|credential|token|password|private.?key|memory|state|provenance|log)", re.I)
+    paths = [p for p in SELF.iterdir() if p.is_file()
+             and not p.name.startswith(".")
+             and p.suffix.lower() in allowed
+             and not blocked.search(p.name)
              and not p.name.startswith("improvement_")]
     out = {}
     for p in sorted(paths, key=lambda p: p.stat().st_mtime, reverse=True):
-        txt = p.read_text(errors="replace")
-        if p.suffix == ".py":
-            try: compile(txt, p.name, "exec")
-            except SyntaxError: continue
-        out[p.name] = txt[:2500]
+        try:
+            txt = p.read_text(errors="replace")
+            if p.suffix.lower() == ".py":
+                try: compile(txt, p.name, "exec")
+                except SyntaxError: continue
+            out[p.name] = txt[:2500]
+        except OSError:
+            continue
     return out
-
 def _shrink(obj, strcap, listcap):
     if isinstance(obj, str):
         return obj[:strcap]
