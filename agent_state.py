@@ -33,7 +33,12 @@ def append_event(record: dict[str, Any]) -> None:
     data = (json.dumps(payload, ensure_ascii=False, default=str) + "\n").encode("utf-8")
     fd = os.open(ACTIVITY_FILE, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
     try:
-        os.write(fd, data)
+        view = memoryview(data)
+        while view:
+            written = os.write(fd, view)
+            if written <= 0:
+                raise OSError("could not append complete activity event")
+            view = view[written:]
         os.fchmod(fd, 0o600)
     finally: os.close(fd)
 
