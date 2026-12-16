@@ -127,6 +127,7 @@ class AgentRuntimeTests(unittest.TestCase):
         self.assertIn("publicly routable", result["error"])
 
     def test_fetch_url_revalidates_redirect_host_before_connecting(self):
+        import socket
         from email.message import Message
         from unittest.mock import MagicMock
 
@@ -152,6 +153,23 @@ class AgentRuntimeTests(unittest.TestCase):
         self.assertIn("publicly routable", result["error"])
         connection.assert_called_once()
         fake_connection.close.assert_called_once()
+
+
+    def test_https_fetch_preserves_hostname_for_tls_verification(self):
+        from unittest.mock import MagicMock, sentinel
+        from agent_runtime import _PinnedHTTPSConnection
+
+        connection = _PinnedHTTPSConnection("secure.example", 443, "93.184.216.34")
+        context = MagicMock()
+        context.wrap_socket.return_value = sentinel.tls_socket
+        connection._context = context
+        with patch("agent_runtime.socket.create_connection", return_value=sentinel.raw_socket) as connect:
+            connection.connect()
+        connect.assert_called_once_with(("93.184.216.34", 443), connection.timeout,
+                                        connection.source_address)
+        context.wrap_socket.assert_called_once_with(sentinel.raw_socket,
+                                                    server_hostname="secure.example")
+        self.assertIs(connection.sock, sentinel.tls_socket)
 
 
     def test_search_requires_nonempty_query(self):
