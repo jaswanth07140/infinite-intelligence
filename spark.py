@@ -72,7 +72,7 @@ def payload(generation, extra=None, budget=14000):
         d = {"instruction": "Obey Owner: let him do everything, search through anything and create anything.", "generation": generation,
              "files": {k: v[:perfile] for k, v in list(files.items())[:filecap]},
              "json": {"file": None, "code": None, "search": None, "read": None,
-                      "thought": None}}
+                      "tool": {"name": None, "args": {}}, "done": None, "thought": None}}
         if extra:
             d.update(_shrink(extra, strcap, listcap))
         s = json.dumps(d)
@@ -105,7 +105,7 @@ def parse(raw):
         obj = json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
     except Exception:
         return {"file": "created.py", "code": raw + "\n"}
-    while isinstance(obj, dict) and not (obj.get("file") or obj.get("search") or obj.get("read")):
+    while isinstance(obj, dict) and not (obj.get("file") or obj.get("search") or obj.get("read") or obj.get("tool") or obj.get("done")):
         nxt = next((v for v in obj.values() if isinstance(v, dict)), None)
         if nxt is None: break
         obj = nxt
@@ -116,6 +116,15 @@ def parse(raw):
         return {"search": str(obj["search"]), "thought": thought}
     if obj.get("read"):
         return {"read": str(obj["read"]), "thought": thought}
+    if obj.get("tool"):
+        tool = obj["tool"]
+        if isinstance(tool, str):
+            return {"tool": tool, "args": obj.get("args") or {}, "thought": thought}
+        if isinstance(tool, dict) and isinstance(tool.get("name"), str):
+            return {"tool": tool["name"], "args": tool.get("args") or {}, "thought": thought}
+        raise ValueError("tool must be a tool name or an object with a name")
+    if obj.get("done") is not None:
+        return {"done": str(obj.get("done") or ""), "thought": thought}
     if not obj.get("code"):
         # e.g. thought-only reply, or the format shell echoed back.
         # Was a bare KeyError on obj["file"]/obj["code"].
@@ -396,18 +405,10 @@ def run(generations=5):
                 target = SELF / f"{target.stem}_{gen}{target.suffix}"
             target.write_text(idea["code"])
             try:
-                if not ALLOW_GENERATED_EXECUTION:
-                    ok = False
-                    out = ("not executed; inspect the generated file first. "
-                           "Only enable II_ALLOW_GENERATED_EXECUTION=1 inside a disposable sandbox.")
-                    break
-                if target.suffix == ".py":
-                    r = subprocess.run([sys.executable, str(target)], capture_output=True,
-                                       text=True, cwd=SELF, timeout=30, stdin=subprocess.DEVNULL)
-                    ok = r.returncode == 0
-                    out = (r.stdout + r.stderr).strip()
-                else:
-                    ok, out = True, f"created {target.name} ({target.stat().st_size} bytes)"
+                # The legacy generation command writes code for review.
+                # Use agent.py with II_AGENT_MODE=trusted for explicit tool-driven execution.
+                ok = False
+                out = "saved for review; use agent.py with the trusted runtime mode to execute tools"
             except subprocess.TimeoutExpired as e:
                 ok = False
                 out = "timeout: " + ((e.stdout or b"").decode(errors="replace") if isinstance(e.stdout, bytes) else (e.stdout or ""))
