@@ -11,7 +11,7 @@ brain until his 7B is served; key read from teachers-config.php,
 never printed) -> nothing. Offline = no generation, no placeholder.
 Only KILL file / `stop` and the log remain.
 """
-import fcntl, hashlib, json, os, re, subprocess, sys, time, urllib.request, urllib.error, urllib.parse
+import fcntl, hashlib, json, os, re, subprocess, sys, time, shutil, urllib.request, urllib.error, urllib.parse
 from pathlib import Path
 
 ALLOWED_OUTPUT_SUFFIXES = {".py", ".md", ".txt", ".json", ".html", ".js", ".css"}
@@ -361,6 +361,58 @@ def read_any(path):
     except (OSError, ValueError):
         return {"error": "path is outside the project or unavailable"}
 
+def provider_status():
+    """Static diagnostics only: inspect local configuration without making API calls."""
+    ggufs = sorted((ROOT / "models").glob("*.gguf")) + \
+        sorted(Path.home().glob("workspace/zero-jarvis/engine-poc/*.gguf"))
+    llama_path = Path(LLAMA_CLI)
+    llama_available = llama_path.is_file() or shutil.which("llama-cli") is not None
+    providers = [{
+        "name": "local_gguf",
+        "configured": bool(ggufs),
+        "ready_to_start": bool(ggufs and llama_available),
+        "model_count": len(ggufs),
+        "llama_cli_found": llama_available,
+    }]
+
+    if TEACHER_CONFIG.is_file():
+        try:
+            config_text = TEACHER_CONFIG.read_text(encoding="utf-8")
+            _config_value(config_text, "key")
+            _config_value(config_text, "model")
+            base = _config_value(config_text, "base_url")
+            parsed = urllib.parse.urlsplit(base)
+            if parsed.scheme not in {"http", "https"} or not parsed.netloc:
+                raise ValueError("base_url must be an HTTP(S) URL")
+            teacher = {"name": "configured_teacher", "configured": True,
+                       "ready_to_start": True, "detail": "required fields are present"}
+        except Exception as exc:
+            teacher = {"name": "configured_teacher", "configured": True,
+                       "ready_to_start": False,
+                       "detail": f"{type(exc).__name__}: {str(exc)[:160]}"}
+        try:
+            _config_value(config_text, "searchapi_key")
+            search = {"name": "searchapi", "configured": True,
+                      "ready_to_start": True, "detail": "key is present"}
+        except Exception as exc:
+            search = {"name": "searchapi", "configured": False,
+                      "ready_to_start": False, "detail": str(exc)}
+    else:
+        teacher = {"name": "configured_teacher", "configured": False,
+                   "ready_to_start": False, "detail": "teacher configuration file not found"}
+        search = {"name": "searchapi", "configured": False,
+                  "ready_to_start": False, "detail": "teacher configuration file not found"}
+    providers.extend([teacher, search])
+    providers.extend([
+        {"name": "vision_fallback", "configured": True,
+         "ready_to_start": None, "detail": "endpoint configured; network not checked"},
+        {"name": "pollinations_fallback", "configured": True,
+         "ready_to_start": None, "detail": "endpoint configured; network not checked"},
+    ])
+    return {"providers": providers,
+            "note": "Static configuration check only. No keys are printed and no network requests are made."}
+
+
 def pick_brain():
     return RouterBrain()
 
@@ -498,6 +550,8 @@ if __name__ == "__main__":
     if cmd == "run":
         n = int(sys.argv[sys.argv.index("--generations") + 1]) if "--generations" in sys.argv else 5
         print(json.dumps(run(n), indent=2))
+    elif cmd in {"doctor", "providers"}:
+        print(json.dumps(provider_status(), indent=2))
     elif cmd == "status":
         print(STATE.read_text() if STATE.exists() else "blank")
         print("self/:", sorted(p.name for p in SELF.glob("*")) if SELF.exists() else [])
