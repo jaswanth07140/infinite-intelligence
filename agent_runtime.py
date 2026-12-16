@@ -10,6 +10,7 @@ anything the current OS account is permitted to access.
 """
 from __future__ import annotations
 
+import ipaddress
 import json
 import os
 import shlex
@@ -17,6 +18,9 @@ import shutil
 import signal
 import subprocess
 import time
+import socket
+import urllib.request
+from urllib.parse import urlparse
 from pathlib import Path
 from typing import Any
 
@@ -57,6 +61,7 @@ class AgentRuntime:
             {"name": "list_files", "description": "List a directory. Args: path (optional)."},
             {"name": "make_directory", "description": "Create a directory. Args: path."},
             {"name": "web_search", "description": "Search the web. Args: query."},
+            {"name": "fetch_url", "description": "Fetch a public HTTP(S) webpage. Args: url."},
         ]
         if self.trusted:
             tools.extend([
@@ -114,6 +119,8 @@ class AgentRuntime:
                 result = spark.web_search(query)
                 if isinstance(result, dict) and result.get("error"):
                     raise RuntimeError("web search failed: " + str(result["error"]))
+            elif name == "fetch_url":
+                result = self._fetch_url(args.get("url"))
             elif name == "run_command":
                 result = self._run_command(args)
                 if result.get("returncode") != 0 or result.get("timed_out"):
@@ -133,6 +140,41 @@ class AgentRuntime:
         except Exception as exc:
             return {"ok": False, "tool": name, "error": f"{type(exc).__name__}: {exc}", "elapsed_seconds": round(time.time() - started, 3)}
 
+    @staticmethod
+    def _validate_public_url(raw_url: str) -> str:
+        if not isinstance(raw_url, str) or not raw_url.strip():
+            raise ValueError("url must be non-empty text")
+        parsed = urlparse(raw_url)
+        if parsed.scheme not in {"http", "https"} or not parsed.hostname or parsed.username or parsed.password:
+            raise ValueError("only public HTTP(S) URLs are supported")
+        try:
+            addresses = socket.getaddrinfo(parsed.hostname, parsed.port or (443 if parsed.scheme == "https" else 80))
+        except OSError as exc:
+            raise ValueError("URL host could not be resolved") from exc
+        for address in addresses:
+            if not ipaddress.ip_address(address[4][0]).is_global:
+                raise PermissionError("fetch_url only accesses publicly routable hosts")
+        return raw_url
+
+    def _fetch_url(self, raw_url: str) -> dict[str, Any]:
+        runtime = self
+        class PublicRedirectHandler(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, req, fp, code, msg, headers, newurl):
+                runtime._validate_public_url(newurl)
+                return super().redirect_request(req, fp, code, msg, headers, newurl)
+        url = self._validate_public_url(raw_url)
+        request = urllib.request.Request(url, headers={"User-Agent": "InfiniteIntelligence/1.0"})
+        opener = urllib.request.build_opener(PublicRedirectHandler())
+        with opener.open(request, timeout=30) as response:
+            body = response.read(300_001)
+            charset = response.headers.get_content_charset() or "utf-8"
+            return {
+                "url": response.geturl(),
+                "status": response.status,
+                "content_type": response.headers.get("Content-Type"),
+                "content": body[:300_000].decode(charset, errors="replace"),
+                "truncated": len(body) > 300_000,
+            }
     def _run_command(self, args: dict[str, Any]) -> dict[str, Any]:
         if not self.trusted:
             raise PermissionError("run_command requires II_AGENT_MODE=trusted; workspace mode intentionally does not run arbitrary host commands")
