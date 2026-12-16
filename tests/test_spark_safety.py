@@ -81,7 +81,7 @@ class ProviderReliabilityTests(unittest.TestCase):
 
     def test_provider_http_errors_are_descriptive(self):
         from urllib.error import HTTPError
-        error = HTTPError("https://provider.example", 429, "rate limited", {}, None)
+        error = HTTPError("https://provider.example", 429, "rate limited", {}, io.BytesIO(b'{"error":"rate limited"}'))
         with patch("urllib.request.urlopen", side_effect=error):
             with self.assertRaisesRegex(RuntimeError, "HTTP 429"):
                 spark._curl_json("https://provider.example/v1", {"x": 1})
