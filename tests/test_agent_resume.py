@@ -46,6 +46,21 @@ class AgentResumeTests(unittest.TestCase):
         self.assertIsNone(agent_state.load_task())
         self.assertEqual((self.workspace / "self" / "output.txt").read_text(), "persisted")
 
+
+    def test_stop_during_model_request_prevents_tool_execution(self):
+        response = {"tool": "write_file", "args": {
+            "path": "must-not-exist.txt", "content": "blocked"
+        }}
+        with patch.object(spark, "pick_brain", return_value=FakeBrain([response])):
+            with patch.object(agent_state, "stop_requested", side_effect=[False, True]):
+                result = agent.run_goal("stop before execution", 1, "workspace",
+                                        str(self.workspace))
+        self.assertEqual(result["status"], "stopped")
+        self.assertFalse((self.workspace / "must-not-exist.txt").exists())
+        saved = agent_state.load_task()
+        self.assertEqual(saved["status"], "stopped")
+        self.assertEqual(saved["step"], 0)
+
     def test_stop_preserves_checkpoint(self):
         agent_state.request_stop()
         with patch.object(spark, "pick_brain", return_value=FakeBrain([])):
