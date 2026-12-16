@@ -6,7 +6,7 @@ The life and consciousness-like components are simulations; they do not establis
 
 ## Autonomous agent
 
-`agent.py` runs a user-supplied goal through a multi-step reasoning/tool loop. It can plan, call tools, inspect tool results, recover from errors, and save a task summary to Supermemory.
+`agent.py` runs a user-supplied goal through a multi-step reasoning/tool loop. It can plan, call tools, inspect tool results, recover from errors, and save a task summary to Supermemory. Goal-driven model responses must be valid structured JSON or a supported fenced-code block; plain prose, malformed JSON, empty completion messages, and non-object tool arguments are rejected.
 
 ### Start in workspace mode
 
@@ -49,13 +49,13 @@ Checkpoints and activity logs are stored outside the repository in `~/.local/sta
 
 Tool calls and compact task events are recorded in the private state directory. Tool outputs are sent back to the selected AI provider so it can reason about the result. Do not ask it to read information you do not want transmitted to that provider.
 
-Trusted shell output is streamed into a bounded 50 KB tail buffer rather than accumulated without a limit. The runner checks the stop switch while commands are running and terminates the command process group when a stop is requested on POSIX systems.
+Agent file replacement is atomic and calls fsync before rename, helping preserve the previous file if a write is interrupted. Trusted shell output is streamed into a bounded 50 KB tail buffer rather than accumulated without a limit. The runner checks the stop switch while commands are running and terminates the command process group when a stop is requested on POSIX systems.
 
 ## AI provider routing
 
 Run `python3 spark.py doctor` to inspect local model discovery and required hosted-provider configuration without making network requests or printing API keys. A reported provider configuration is not a live connectivity test.
 
-The router supports local GGUF models plus configured hosted providers. A malformed optional teacher configuration is now reported and skipped rather than preventing other providers from starting. Hosted JSON requests use Python's standard HTTP library, enforce a response-size limit, and surface HTTP/JSON errors. Provider availability, model names, rate limits, and API credentials still determine which backends work. No API keys are bundled in this repository.
+The router supports local GGUF models plus configured hosted providers. Each running router instance tracks provider failures and latency, applying exponential cooldowns (up to five minutes) to failing providers while still probing the earliest recovery candidate if all providers are cooling down. A malformed optional teacher configuration is now reported and skipped rather than preventing other providers from starting. Hosted JSON requests use Python's standard HTTP library, enforce a response-size limit, and surface HTTP/JSON errors. Provider availability, model names, rate limits, and API credentials still determine which backends work. No API keys are bundled in this repository.
 
 ## Memory
 
