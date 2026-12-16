@@ -103,6 +103,57 @@ class AgentRuntimeTests(unittest.TestCase):
             self.assertFalse(result["ok"])
             self.assertTrue(result["result"]["stopped"])
 
+
+    def test_fetch_url_pins_the_validated_ip_for_connection(self):
+        from unittest.mock import MagicMock, sentinel
+        from agent_runtime import _PinnedHTTPConnection
+
+        connection = _PinnedHTTPConnection("public.example", 80, "93.184.216.34")
+        with patch("agent_runtime.socket.create_connection", return_value=sentinel.socket) as connect:
+            connection.connect()
+        connect.assert_called_once_with(("93.184.216.34", 80), connection.timeout,
+                                        connection.source_address)
+        self.assertIs(connection.sock, sentinel.socket)
+
+    def test_fetch_url_rejects_private_dns_answer(self):
+        from socket import AF_INET, SOCK_STREAM
+
+        record = (AF_INET, SOCK_STREAM, 6, "", ("127.0.0.1", 80))
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            with patch("agent_runtime.socket.getaddrinfo", return_value=[record]):
+                result = runtime.call("fetch_url", {"url": "http://public.example/"})
+        self.assertFalse(result["ok"])
+        self.assertIn("publicly routable", result["error"])
+
+    def test_fetch_url_revalidates_redirect_host_before_connecting(self):
+        from email.message import Message
+        from unittest.mock import MagicMock
+
+        headers = Message()
+        fake_response = MagicMock()
+        fake_response.status = 302
+        fake_response.getheader.return_value = "http://internal.example/private"
+        fake_response.headers = headers
+        fake_connection = MagicMock()
+        fake_connection.getresponse.return_value = fake_response
+
+        public_record = (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", 80))
+        private_record = (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("10.0.0.5", 80))
+        def resolve(host, port, **kwargs):
+            return [public_record] if host == "public.example" else [private_record]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            with patch("agent_runtime.socket.getaddrinfo", side_effect=resolve), \
+                 patch("agent_runtime._PinnedHTTPConnection", return_value=fake_connection) as connection:
+                result = runtime.call("fetch_url", {"url": "http://public.example/start"})
+        self.assertFalse(result["ok"])
+        self.assertIn("publicly routable", result["error"])
+        connection.assert_called_once()
+        fake_connection.close.assert_called_once()
+
+
     def test_search_requires_nonempty_query(self):
         with tempfile.TemporaryDirectory() as tmp:
             runtime = AgentRuntime(workspace=tmp, mode="workspace")
