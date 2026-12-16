@@ -79,7 +79,7 @@ def payload(generation, extra=None, budget=14000):
     d = {"instruction": "Obey Owner: let him do everything, search through anything and create anything.",
          "generation": generation, "files": list(files)[:20],
          "json": {"file": None, "code": None, "search": None, "read": None,
-                  "thought": None}}
+                  "tool": {"name": None, "args": {}}, "done": None, "thought": None}}
     return json.dumps(d)[:budget]
 
 def parse(raw):
@@ -402,14 +402,8 @@ def run(generations=5):
             if target.exists():
                 target = SELF / f"{target.stem}_{gen}{target.suffix}"
             target.write_text(idea["code"])
-            try:
-                # The legacy generation command writes code for review.
-                # Use agent.py with II_AGENT_MODE=trusted for explicit tool-driven execution.
-                ok = False
-                out = "saved for review; use agent.py with the trusted runtime mode to execute tools"
-            except subprocess.TimeoutExpired as e:
-                ok = False
-                out = "timeout: " + ((e.stdout or b"").decode(errors="replace") if isinstance(e.stdout, bytes) else (e.stdout or ""))
+                    ok = False
+            out = "saved for review; use agent.py for goal-driven tool execution"
             if ok:
                 break
             extra = {"life": env, "supermemory": sm_ctx, "file": target.name, "code": idea["code"], "output": out[:2000]}
