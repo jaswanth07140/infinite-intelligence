@@ -49,10 +49,6 @@ class SparkSafetyTests(unittest.TestCase):
         self.assertEqual(result, {"error": "path is not readable"})
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class ProviderReliabilityTests(unittest.TestCase):
     def test_bad_optional_teacher_config_does_not_block_fallbacks(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -90,6 +86,24 @@ class ProviderReliabilityTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "HTTP 429"):
                 spark._curl_json("https://provider.example/v1", {"x": 1})
 
+
+    def test_provider_post_rejects_invalid_json(self):
+        class FakeResponse:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self, limit): return b"not-json"
+        with patch("urllib.request.urlopen", return_value=FakeResponse()):
+            with self.assertRaisesRegex(RuntimeError, "invalid JSON"):
+                spark._curl_json("https://provider.example/v1", {"x": 1})
+
+    def test_llama_nonzero_exit_surfaces_stderr(self):
+        from types import SimpleNamespace
+        brain = spark.LlamaBrain("model.gguf")
+        failed = SimpleNamespace(returncode=1, stderr="model load failed", stdout="")
+        with patch("spark.subprocess.run", return_value=failed):
+            with self.assertRaisesRegex(RuntimeError, "model load failed"):
+                brain.invent(0)
+
     def test_search_missing_key_is_reported_cleanly(self):
         with tempfile.TemporaryDirectory() as tmp:
             config = Path(tmp) / "teachers-config.php"
@@ -97,3 +111,7 @@ class ProviderReliabilityTests(unittest.TestCase):
             with patch.object(spark, "TEACHER_CONFIG", config):
                 result = spark.web_search("test")
         self.assertIn("searchapi_key", result["error"])
+
+
+if __name__ == "__main__":
+    unittest.main()
