@@ -18,7 +18,7 @@ For broad autonomy without risking your everyday account, run Infinite Intellige
 
 `agent.py` runs a goal for a configurable number of steps (default 40, maximum 500). It checks the shared `KILL` stop switch between tool steps. A long-running shell command is subject to its execution timeout; the stop switch is not an instantaneous kill signal for every child process.
 
-Tool results are returned to the active model provider so it can reason about them. Search queries, file contents read by the agent, command output, and task context may therefore be transmitted to the AI provider configured by the project. Do not grant access to data you do not want sent to that provider. Remote Supermemory is optional; configure it only after reviewing its privacy and retention terms.
+Public webpage retrieval rejects private/local IP destinations; trusted shell commands use the host network permissions. Tool results are returned to the active model provider so it can reason about them. Search queries, file contents read by the agent, command output, and task context may therefore be transmitted to the AI provider configured by the project. Do not grant access to data you do not want sent to that provider. Remote Supermemory is optional; configure it only after reviewing its privacy and retention terms.
 
 ## Public repository data
 
