@@ -26,23 +26,31 @@ TEACHER_CONFIG = Path(os.environ.get(
     Path.home() / "workspace/infinite-site/infinite-apps/teachers-config.php"))
 
 def existing_files():
-    """Send only likely source/documentation files to model providers.
-    Never include state, memory, hidden files, or credential-like artifacts."""
+    """Return a small, conservative set of source files for model context."""
+    if not SELF.is_dir():
+        return {}
     allowed = {".py", ".md", ".txt", ".html", ".js", ".css"}
     blocked = re.compile(r"(secret|credential|token|password|private.?key|memory|state|provenance|log)", re.I)
-    paths = [p for p in SELF.iterdir() if p.is_file()
-             and not p.name.startswith(".")
-             and p.suffix.lower() in allowed
-             and not blocked.search(p.name)
-             and not p.name.startswith("improvement_")]
-    out = {}
-    for p in sorted(paths, key=lambda p: p.stat().st_mtime, reverse=True):
+    paths = []
+    for path in SELF.iterdir():
         try:
-            txt = p.read_text(errors="replace")
-            if p.suffix.lower() == ".py":
-                try: compile(txt, p.name, "exec")
+            if (path.is_symlink() or not path.is_file() or path.name.startswith(".")
+                    or path.suffix.lower() not in allowed
+                    or blocked.search(path.name) or path.name.startswith("improvement_")):
+                continue
+            paths.append(path)
+        except OSError:
+            continue
+    out = {}
+    for path in sorted(paths, key=lambda item: item.stat().st_mtime, reverse=True):
+        try:
+            if path.stat().st_size > 100_000:
+                continue
+            txt = path.read_text(errors="replace")
+            if path.suffix.lower() == ".py":
+                try: compile(txt, path.name, "exec")
                 except SyntaxError: continue
-            out[p.name] = txt[:2500]
+            out[path.name] = txt[:2500]
         except OSError:
             continue
     return out
@@ -145,40 +153,53 @@ def _content(data):
         raise RuntimeError(f"api reply had no content: {str(data)[:200]}")
     return content
 
+def _config_value(config_text: str, name: str) -> str:
+    """Read a quoted PHP array value without ever echoing its contents."""
+    pattern = rf"""['"]{re.escape(name)}['"]\s*=>\s*['"]([^'"]+)['"]"""
+    match = re.search(pattern, config_text)
+    if not match:
+        raise ValueError(f"teacher configuration is missing required field: {name}")
+    value = match.group(1).strip()
+    if not value:
+        raise ValueError(f"teacher configuration field is empty: {name}")
+    return value
+
+
 class TeacherBrain:
-    name = "teacher brain (Groq, labeled - until his 7B is served)"
+    name = "teacher brain (configured OpenAI-compatible endpoint)"
     def __init__(self):
-        cfg = TEACHER_CONFIG.read_text()
-        self.key = re.search(r"'key'\s*=>\s*'([^']+)'", cfg).group(1)
-        self.model = re.search(r"'model'\s*=>\s*'([^']+)'", cfg).group(1)
-        self.base = re.search(r"'base_url'\s*=>\s*'([^']+)'", cfg).group(1)
+        try:
+            config_text = TEACHER_CONFIG.read_text(encoding="utf-8")
+        except OSError as exc:
+            raise RuntimeError("teacher configuration could not be read") from exc
+        self.key = _config_value(config_text, "key")
+        self.model = _config_value(config_text, "model")
+        self.base = _config_value(config_text, "base_url").rstrip("/")
+        parsed = urllib.parse.urlsplit(self.base)
+        if parsed.scheme not in {"http", "https"} or not parsed.netloc:
+            raise ValueError("teacher base_url must be an HTTP(S) URL")
+
     def invent(self, generation, extra=None):
         last = None
         models = list(dict.fromkeys(
             ["openai/gpt-oss-20b", self.model, "qwen/qwen3.8-27b", "allam-2-7b"]))
         for model in models:
-            # ~14k chars ~= 3.8k tokens: under the 8000 TPM limit even
-            # with a fix-up attempt inside the same minute.
-            body = json.dumps({"model": model, "temperature": 1.0,
-                "messages": [{"role": "user",
-                              "content": payload(generation, extra, budget=14000)}]})
-            for i in range(2):
+            body = {"model": model, "temperature": 1.0,
+                    "messages": [{"role": "user",
+                                  "content": payload(generation, extra, budget=14000)}]}
+            for attempt in range(2):
                 try:
-                    r = subprocess.run(["curl", "-s", "--http1.1", "-A", "Mozilla/5.0",
-                        "-H", "Content-Type: application/json",
-                        "-H", "Authorization: Bearer " + self.key,
-                        "-d", body, self.base.rstrip("/") + "/chat/completions"],
-                        capture_output=True, text=True, timeout=180)
-                    return parse(_content(json.loads(r.stdout)))
-                except RuntimeError as e:
-                    # API said no (413/429/...): retrying the same model
-                    # just burns the minute. Next model instead.
-                    last = e
+                    data = _curl_json(
+                        self.base + "/chat/completions", body,
+                        headers={"Authorization": "Bearer " + self.key})
+                    return parse(_content(data))
+                except RuntimeError as exc:
+                    last = exc
                     break
-                except Exception as e:
-                    last = e
-                    time.sleep(3 * (i + 1))
-        raise last
+                except Exception as exc:
+                    last = exc
+                    time.sleep(3 * (attempt + 1))
+        raise last or RuntimeError("teacher provider did not return a usable response")
 
 LLAMA_CLI = next((str(c) for c in [Path.home()/"llama.cpp/current/llama-cli",
     Path.home()/"bin/llama-cli"] if c.exists()), "llama-cli")
@@ -195,6 +216,9 @@ class LlamaBrain:
              "-n", "800", "-c", "4096", "-t", "4", "--single-turn",
              "--no-display-prompt", "--temp", "1.0"],
             capture_output=True, text=True, timeout=1800)
+        if r.returncode != 0:
+            detail = (r.stderr or r.stdout or "llama-cli failed")[-1000:]
+            raise RuntimeError(f"llama-cli exited with status {r.returncode}: {detail}")
         out = r.stdout
         # Strip llama-cli banner + echoed prompt ("> ..."): answer follows.
         if "\n> " in out:
@@ -205,13 +229,29 @@ class LlamaBrain:
 
 
 def _curl_json(url, body, headers=None):
-    args = ["curl", "-s", "--http1.1", "-A", "Mozilla/5.0",
-            "-H", "Content-Type: application/json"]
-    for k, v in (headers or {}).items():
-        args += ["-H", f"{k}: {v}"]
-    args += ["-d", json.dumps(body), url]
-    r = subprocess.run(args, capture_output=True, text=True, timeout=180)
-    return json.loads(r.stdout)
+    """POST JSON with stdlib HTTP; report status and malformed replies clearly."""
+    request_headers = {"Content-Type": "application/json", "User-Agent": "InfiniteIntelligence/1.0"}
+    request_headers.update(headers or {})
+    request = urllib.request.Request(
+        url, data=json.dumps(body).encode("utf-8"),
+        headers=request_headers, method="POST")
+    try:
+        with urllib.request.urlopen(request, timeout=180) as response:
+            raw = response.read(2_000_001)
+            if len(raw) > 2_000_000:
+                raise RuntimeError("provider response exceeded the 2 MB limit")
+    except urllib.error.HTTPError as exc:
+        detail = exc.read(1000).decode("utf-8", errors="replace")
+        raise RuntimeError(f"provider returned HTTP {exc.code}: {detail[:500]}") from exc
+    except urllib.error.URLError as exc:
+        raise RuntimeError(f"provider connection failed: {exc.reason}") from exc
+    try:
+        data = json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise RuntimeError("provider returned invalid JSON") from exc
+    if not isinstance(data, dict):
+        raise RuntimeError("provider response must be a JSON object")
+    return data
 
 class RouterBrain:
     """Every reachable AI. Tries all, labels source. No instruction
@@ -224,8 +264,15 @@ class RouterBrain:
         if ggufs and (Path(LLAMA_CLI).exists() or subprocess.run(["which", "llama-cli"], capture_output=True).returncode == 0):
             for g in ggufs:
                 self.sources.append((f"local GGUF {g.name}", LlamaBrain(g)))
-        if TEACHER_CONFIG.exists():
-            self.sources.append(("Groq teacher", TeacherBrain()))
+        if TEACHER_CONFIG.is_file():
+            try:
+                teacher = TeacherBrain()
+            except Exception as exc:
+                # A broken optional provider must never prevent fallback providers from starting.
+                log({"event": "provider_unavailable", "brain": "teacher",
+                     "error": type(exc).__name__, "detail": str(exc)[:200]})
+            else:
+                self.sources.append(("configured teacher", teacher))
         self.sources.append(("Vision engine", VisionBrain()))
         self.sources.append(("Pollinations text", PollinationsBrain()))
     def invent(self, generation, extra=None):
@@ -243,7 +290,7 @@ class RouterBrain:
                 log({"event": "brain_skip", "generation": generation,
                      "brain": label, "error": type(e).__name__,
                      "detail": str(e)[:300]})
-        raise last
+        raise last or RuntimeError("no AI provider is configured")
 
 class VisionBrain:
     name = "Vision engine (vision.hostless.app)"
@@ -266,17 +313,27 @@ class PollinationsBrain:
         return parse(_content(data))
 
 def web_search(q):
+    if not isinstance(q, str) or not q.strip():
+        return {"error": "query must be non-empty text"}
     try:
-        cfg = TEACHER_CONFIG.read_text()
-        key = re.search(r"'searchapi_key'\s*=>\s*'([^']+)'", cfg).group(1)
-        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.parse.quote(str(q))
-        req = urllib.request.Request(url, headers={"Authorization": "Bearer " + key,
-                                                   "User-Agent": "Mozilla/5.0"})
-        data = json.loads(urllib.request.urlopen(req, timeout=60).read())
+        config_text = TEACHER_CONFIG.read_text(encoding="utf-8")
+        key = _config_value(config_text, "searchapi_key")
+        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.parse.quote(q.strip())
+        req = urllib.request.Request(url, headers={
+            "Authorization": "Bearer " + key, "User-Agent": "InfiniteIntelligence/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as response:
+            data = json.loads(response.read(1_000_001).decode("utf-8"))
+        if not isinstance(data, dict):
+            raise RuntimeError("search provider returned an invalid response")
+        results = data.get("organic_results", [])
+        if not isinstance(results, list):
+            raise RuntimeError("search provider returned an invalid result list")
         return [{"title": r.get("title"), "link": r.get("link"),
-                 "snippet": r.get("snippet")} for r in data.get("organic_results", [])[:8]]
-    except Exception as e:
-        return {"error": type(e).__name__}
+                 "snippet": r.get("snippet")} for r in results[:8] if isinstance(r, dict)]
+    except urllib.error.HTTPError as exc:
+        return {"error": f"SearchAPI HTTP {exc.code}"}
+    except Exception as exc:
+        return {"error": f"{type(exc).__name__}: {str(exc)[:180]}"}
 
 def read_any(path):
     """Read only ordinary project files; model-generated paths are untrusted."""
