@@ -290,43 +290,82 @@ def _curl_json(url, body, headers=None):
     return data
 
 class RouterBrain:
-    """Every reachable AI. Tries all, labels source. No instruction
-    beyond the owner's line inside payload()."""
+    """Provider router with per-run circuit breakers and timing metrics."""
     name = "router (all AIs)"
+
     def __init__(self):
         self.sources = []
-        ggufs = sorted((ROOT / "models").glob("*.gguf")) + \
-            sorted(Path.home().glob("workspace/zero-jarvis/engine-poc/*.gguf"))
-        if ggufs and (Path(LLAMA_CLI).exists() or subprocess.run(["which", "llama-cli"], capture_output=True).returncode == 0):
-            for g in ggufs:
-                self.sources.append((f"local GGUF {g.name}", LlamaBrain(g)))
+        self._provider_failures = {}
+        self._provider_retry_at = {}
+        self._provider_latency = {}
+        ggufs = sorted((ROOT / "models").glob("*.gguf")) + sorted(
+            Path.home().glob("workspace/zero-jarvis/engine-poc/*.gguf")
+        )
+        if ggufs and (Path(LLAMA_CLI).exists() or shutil.which("llama-cli")):
+            for model_path in ggufs:
+                self.sources.append((f"local GGUF {model_path.name}", LlamaBrain(model_path)))
         if TEACHER_CONFIG.is_file():
             try:
                 teacher = TeacherBrain()
             except Exception as exc:
-                # A broken optional provider must never prevent fallback providers from starting.
                 log({"event": "provider_unavailable", "brain": "teacher",
                      "error": type(exc).__name__, "detail": str(exc)[:200]})
             else:
                 self.sources.append(("configured teacher", teacher))
         self.sources.append(("Vision engine", VisionBrain()))
         self.sources.append(("Pollinations text", PollinationsBrain()))
+
+    def health_snapshot(self):
+        now = time.monotonic()
+        return [{
+            "provider": label,
+            "consecutive_failures": self._provider_failures.get(label, 0),
+            "cooldown_seconds": round(max(0.0, self._provider_retry_at.get(label, 0.0) - now), 2),
+            "last_success_latency_seconds": self._provider_latency.get(label),
+        } for label, _ in self.sources]
+
     def invent(self, generation, extra=None):
+        if not self.sources:
+            raise RuntimeError("no AI provider is configured")
+        now = time.monotonic()
+        eligible = [
+            (label, brain) for label, brain in self.sources
+            if self._provider_retry_at.get(label, 0.0) <= now
+        ]
+        if not eligible:
+            # Probe the provider whose cooldown expires first; never deadlock a task.
+            eligible = [min(
+                self.sources,
+                key=lambda pair: self._provider_retry_at.get(pair[0], 0.0)
+            )]
+
         last = None
-        # His own GGUF first, always; other AIs are fallback only.
-        order = self.sources
-        for label, brain in order:
+        for label, brain in eligible:
+            started = time.monotonic()
             try:
                 idea = brain.invent(generation, extra)
+                if not isinstance(idea, dict):
+                    raise ValueError("provider returned an unsupported response type")
+                latency = time.monotonic() - started
+                self._provider_failures[label] = 0
+                self._provider_retry_at[label] = 0.0
+                self._provider_latency[label] = round(latency, 3)
                 idea["_brain"] = label
                 self.name = label
+                log({"event": "provider_success", "brain": label,
+                     "generation": generation, "latency_seconds": round(latency, 3)})
                 return idea
-            except Exception as e:
-                last = e
-                log({"event": "brain_skip", "generation": generation,
-                     "brain": label, "error": type(e).__name__,
-                     "detail": str(e)[:300]})
-        raise last or RuntimeError("no AI provider is configured")
+            except Exception as exc:
+                last = exc
+                failures = self._provider_failures.get(label, 0) + 1
+                self._provider_failures[label] = failures
+                cooldown = min(300, 5 * (2 ** min(failures - 1, 6)))
+                self._provider_retry_at[label] = time.monotonic() + cooldown
+                log({"event": "provider_failure", "brain": label,
+                     "generation": generation, "failures": failures,
+                     "cooldown_seconds": cooldown, "error": type(exc).__name__,
+                     "detail": str(exc)[:250]})
+        raise last or RuntimeError("no AI provider is currently available")
 
 class VisionBrain:
     name = "Vision engine (vision.hostless.app)"
