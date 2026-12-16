@@ -7,6 +7,7 @@ from typing import Any
 import spark
 import agent_state
 from agent_runtime import AgentRuntime
+from agent_team import TeamBrain
 
 ROOT = Path(__file__).resolve().parent
 KILL = agent_state.STOP_FILE
@@ -47,6 +48,7 @@ def _checkpoint(goal: str, runtime: AgentRuntime, step: int,
                 history: list[dict[str, Any]], status: str, summary: str = "") -> None:
     agent_state.save_task({
         "version": 1, "goal": goal, "mode": runtime.mode,
+        "team": bool(getattr(runtime, "team_mode", False)),
         "workspace": str(runtime.workspace), "step": step,
         "history": _compact(history[-12:]), "status": status,
         "summary": summary[:2_000], "updated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
@@ -54,17 +56,21 @@ def _checkpoint(goal: str, runtime: AgentRuntime, step: int,
 
 def run_goal(goal: str, max_steps: int = 40, mode: str | None = None,
              workspace: str | None = None,
-             resume_state: dict[str, Any] | None = None) -> dict[str, Any]:
+             resume_state: dict[str, Any] | None = None,
+             team: bool | None = None) -> dict[str, Any]:
     if not isinstance(goal, str) or not goal.strip(): raise ValueError("a goal is required")
     if max_steps < 1 or max_steps > 500: raise ValueError("max_steps must be between 1 and 500")
     runtime = AgentRuntime(workspace=workspace, mode=mode)
+    team = bool((resume_state or {}).get("team", False)) if team is None else bool(team)
+    runtime.team_mode = team
     start_step = int((resume_state or {}).get("step", 0))
     history = list((resume_state or {}).get("history", []))[-12:]
-    brain = spark.pick_brain()
+    brain = TeamBrain(goal) if team else spark.pick_brain()
     memory_context = _memory_context(goal)
     _event({"event": "task_resumed" if resume_state else "task_started",
             "goal": goal, "mode": runtime.mode, "workspace": str(runtime.workspace),
-            "start_step": start_step, "additional_steps": max_steps})
+            "start_step": start_step, "additional_steps": max_steps,
+            "engine": "team" if team else "single"})
     last_summary = "step limit reached"
     final_step = start_step + max_steps
     _checkpoint(goal, runtime, start_step, history, "running")
@@ -168,6 +174,8 @@ def main() -> int:
                         help="trusted grants the current OS account's permissions to tool commands.")
     parser.add_argument("--workspace", default=None, help="Agent workspace directory.")
     parser.add_argument("--list-tools", action="store_true")
+    parser.add_argument("--team", action="store_true", default=None,
+                        help="Use strategist, specialist, quality, coordinator, and reviewer roles.")
     parser.add_argument("--stop", action="store_true", help="Request a stop at the next tool boundary.")
     parser.add_argument("--resume", action="store_true", help="Continue the last paused/stopped task.")
     parser.add_argument("--status", action="store_true", help="Show the pending task and stop-switch state.")
@@ -193,7 +201,8 @@ def main() -> int:
             return 2
         agent_state.clear_stop()
         result = run_goal(saved["goal"], args.steps, args.mode or saved.get("mode"),
-                          args.workspace or saved.get("workspace"), resume_state=saved)
+                          args.workspace or saved.get("workspace"), resume_state=saved,
+                          team=args.team)
         print(json.dumps(result, indent=2, ensure_ascii=False))
         return 0 if result["ok"] else 1
 
@@ -207,7 +216,7 @@ def main() -> int:
     elif agent_state.load_task() is not None:
         parser.error("a task is already pending; use --resume or --discard-pending")
     agent_state.clear_stop()
-    result = run_goal(args.goal, args.steps, args.mode, args.workspace)
+    result = run_goal(args.goal, args.steps, args.mode, args.workspace, team=args.team)
     print(json.dumps(result, indent=2, ensure_ascii=False))
     return 0 if result["ok"] else 1
 

@@ -8,6 +8,17 @@ The life and consciousness-like components are simulations; they do not establis
 
 `agent.py` runs a user-supplied goal through a multi-step reasoning/tool loop. It can plan, call tools, inspect tool results, recover from errors, and save a task summary to Supermemory. Goal-driven model responses must be valid structured JSON or a supported fenced-code block; plain prose, malformed JSON, empty completion messages, and non-object tool arguments are rejected.
 
+
+### Multi-role team mode
+
+Add `--team` to run the goal through role-specialized passes: a strategist creates the sequence, a domain specialist identifies research and technical issues, a quality engineer defines verification criteria, the coordinator performs one action at a time, and an independent reviewer checks each proposed action. A proposed completion must also pass a completion audit.
+
+```bash
+python3 agent.py --team "Review this project, improve reliability, and run its tests" --steps 40
+```
+
+Team mode uses additional model calls, so it can take longer and consume more provider quota than the single-agent mode. The roles are separate prompts and review passes routed through the configured provider router; they are not guaranteed to be different models or run in parallel. Review is an additional quality check, not a security sandbox or a substitute for runtime permissions. Workspace mode remains the safer default. The selected team mode is saved in task checkpoints and restored by `--resume`.
+
 ### Start in workspace mode
 
 ```bash

@@ -45,3 +45,7 @@ Workspace file replacement uses a temporary file, flushes and fsyncs it, and ato
 ## Intended use
 
 Use trusted mode only on systems and accounts you own or are authorized to administer. Do not use the agent to access third-party systems, accounts, or data without permission.
+
+## Multi-role review
+
+Optional team mode adds strategist, domain-specialist, quality-engineering, coordinator, action-review, and completion-audit passes. These are model-generated reviews, not hard authorization controls. A reviewer can be mistaken or manipulated by untrusted content. Workspace path restrictions and the operating-system permissions of the running account remain the actual access boundaries. Team mode does not make trusted mode safe to run against an everyday account.
