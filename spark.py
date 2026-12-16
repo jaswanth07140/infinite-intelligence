@@ -375,6 +375,7 @@ def provider_status():
         "llama_cli_found": llama_available,
     }]
 
+    config_text = ""
     if TEACHER_CONFIG.is_file():
         try:
             config_text = TEACHER_CONFIG.read_text(encoding="utf-8")
