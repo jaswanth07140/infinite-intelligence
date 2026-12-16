@@ -52,7 +52,7 @@ class TeamBrainTests(unittest.TestCase):
         result = TeamBrain("Safely inspect this file", brain=fake).invent(1, {})
 
         self.assertEqual(result, second)
-        self.assertIn("REJECT:", fake.calls[5][1]["agent_team_context"]["previous_reviewer_feedback"])
+        self.assertIn("REJECT:", fake.calls[5][1]["agent_team_reviewer_feedback"])
 
     def test_completion_must_pass_completion_audit(self):
         first_action = role_done("Everything is complete.")
