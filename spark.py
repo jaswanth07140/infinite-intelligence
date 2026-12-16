@@ -79,6 +79,8 @@ def payload(generation, extra=None, budget=14000):
 
 def parse(raw):
     raw = raw.strip()
+    if re.match(r"^```(?:sh|bash)\\b", raw, re.I):
+        raise ValueError("shell-script output is not accepted; generate a reviewable supported file instead")
     m = re.search(r"```(?:python|py|html|js|json|md|text|css)?\n(.*?)```", raw, re.S)
     if m and '"file"' not in raw[:200]:
         code = m.group(1)
