@@ -44,6 +44,37 @@ class AgentRuntimeTests(unittest.TestCase):
             self.assertEqual(result["result"]["returncode"], 0)
             self.assertIn("trusted-ok", result["result"]["output"])
 
+
+    def test_workspace_rejects_symlink_escape(self):
+        with tempfile.TemporaryDirectory() as tmp, tempfile.TemporaryDirectory() as outside:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            target = Path(outside) / "secret.txt"
+            target.write_text("not allowed")
+            (Path(tmp) / "linked").symlink_to(outside, target_is_directory=True)
+            result = runtime.call("write_file", {"path": "linked/new.txt", "content": "blocked"})
+            self.assertFalse(result["ok"])
+            self.assertFalse((Path(outside) / "new.txt").exists())
+
+    def test_write_file_replaces_existing_content_atomically(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            target = Path(tmp) / "note.txt"
+            target.write_text("old")
+            result = runtime.call("write_file", {"path": "note.txt", "content": "new complete content"})
+            self.assertTrue(result["ok"])
+            self.assertEqual(target.read_text(), "new complete content")
+            self.assertFalse(list(Path(tmp).glob(".ii-write-*.tmp")))
+
+    def test_failed_atomic_replace_preserves_original_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            target = Path(tmp) / "note.txt"
+            target.write_text("original")
+            with patch("agent_runtime.os.replace", side_effect=OSError("simulated replace failure")):
+                result = runtime.call("write_file", {"path": "note.txt", "content": "partial"})
+            self.assertFalse(result["ok"])
+            self.assertEqual(target.read_text(), "original")
+            self.assertFalse(list(Path(tmp).glob(".ii-write-*.tmp")))
     def test_fetch_url_rejects_local_addresses(self):
         with tempfile.TemporaryDirectory() as tmp:
             runtime = AgentRuntime(workspace=tmp, mode="workspace")
