@@ -37,7 +37,7 @@ python3 agent.py --status
 python3 agent.py --resume --steps 40
 ```
 
-The agent writes an atomic checkpoint after each completed step. `--resume` restores the saved goal, workspace, mode, and recent tool results; `--steps` specifies how many additional steps to run. A new goal is rejected while a checkpoint is pending unless you explicitly pass `--discard-pending`. The stop switch is checked between tool steps; it does not interrupt a tool call already in progress.
+The agent writes an atomic checkpoint after each completed step. `--resume` restores the saved goal, workspace, mode, and recent tool results; `--steps` specifies how many additional steps to run. A new goal is rejected while a checkpoint is pending unless you explicitly pass `--discard-pending`; starting a new goal clears a stale stop request. The stop switch is checked between tool steps; it does not interrupt a tool call already in progress.
 
 Checkpoints and activity logs are stored outside the repository in `~/.local/state/infinite-intelligence` (or `$XDG_STATE_HOME/infinite-intelligence`). Set `II_AGENT_STATE_DIR` to choose another location. On POSIX systems, the directory is restricted to the current user (`0700`) and state files to the current user (`0600`). Checkpoint history can contain file excerpts and tool output, so protect this directory and review what is sent to the configured AI provider.
 
