@@ -29,4 +29,6 @@ jobs:
       - name: Run unit and regression tests
         run: python -m unittest discover -s tests -v
       - name: Validate evaluation scorer
-        run: python eval_battery.py --dry-run
+        run: |
+          python eval_battery.py --dry-run
+          python eval_battery.py --dry-run --questions eval_questions_extended.json
