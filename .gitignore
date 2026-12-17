@@ -35,3 +35,22 @@ gemini-key.txt
 /brain_index.json
 /wiki_cache/
 /self/
+
+# New mastery / teacher / experience / jobs runtime outputs
+/code_expert_state.json
+/code_expert_log.jsonl
+/code_expert/
+/experience_state.json
+/experience_log.jsonl
+/experience/
+/experience_report.md
+/jobs_experience_log.jsonl
+/jobs_report.md
+/jobs/
+/task_inbox.json
+/mastery_state.json
+/mastery_log.jsonl
+/luna_teacher_log.jsonl
+/luna-server.log
+/nova-teacher-server.log
+/CODE_EXPERT.md
