@@ -1,0 +1,15 @@
+Assigned by Owner (task #63, job: Marketer):
+"Quick one: as my marketer, can you do my books for the last 6 months and tell me the profit and margin?"
+Done by Infinite Intelligence on his own computer. Kind: real bookkeeping.
+---
+Marketer shift 63 ledger
+month1: revenue=3247 expenses=595 net=2652
+month2: revenue=2241 expenses=315 net=1926
+month3: revenue=2658 expenses=1958 net=700
+month4: revenue=3349 expenses=1519 net=1830
+month5: revenue=3941 expenses=1860 net=2081
+month6: revenue=1805 expenses=384 net=1421
+total_revenue=17241
+total_expenses=6631
+profit=10610
+margin_pct=61.5

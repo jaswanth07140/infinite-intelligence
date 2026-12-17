@@ -1,0 +1,9 @@
+Judge shift 2 case file (simulated case)
+facts:
+- no motive found
+- alibi verified
+- camera footage clear
+- weapon recovered
+strong_evidence=2
+decision=investigate more
+chain_of_custody: logged, sealed, signed

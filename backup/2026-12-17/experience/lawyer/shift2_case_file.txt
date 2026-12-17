@@ -1,0 +1,9 @@
+Lawyer shift 2 case file (simulated case)
+facts:
+- weapon recovered
+- fingerprints match
+- camera footage clear
+- no motive found
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

@@ -1,0 +1,15 @@
+Assigned by Owner (task #64, job: Entrepreneur (Business Owner)):
+"Please, as my entrepreneur (business owner), can you do my books for the last 6 months and tell me the profit and margin?"
+Done by Infinite Intelligence on his own computer. Kind: real bookkeeping.
+---
+Entrepreneur (Business Owner) shift 64 ledger
+month1: revenue=3810 expenses=1310 net=2500
+month2: revenue=1760 expenses=410 net=1350
+month3: revenue=1182 expenses=1785 net=-603
+month4: revenue=3462 expenses=1063 net=2399
+month5: revenue=3329 expenses=885 net=2444
+month6: revenue=3483 expenses=697 net=2786
+total_revenue=17026
+total_expenses=6150
+profit=10876
+margin_pct=63.9

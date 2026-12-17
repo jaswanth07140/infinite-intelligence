@@ -1,0 +1,9 @@
+Assigned by Owner (task #11, job: Radiologist):
+"Hey, as my radiologist, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan."
+Done by Infinite Intelligence on his own computer. Kind: simulated clinical work.
+---
+Radiologist shift 11 -- SIMULATED case on his computer (no real patient)
+weight_kg=62 dose_per_kg=5 calculated_dose_mg=310 given_mg=310 max_mg=1000
+vitals={'hr': 68, 'bp_sys': 149, 'temp_c': 37.1, 'spo2': 94}
+flags=['hypertension', 'low oxygen']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

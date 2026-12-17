@@ -1,0 +1,9 @@
+Judge shift 3 case file (simulated case)
+facts:
+- fingerprints match
+- camera footage clear
+- no motive found
+- weapon recovered
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

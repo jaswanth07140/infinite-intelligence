@@ -1,0 +1,1 @@
+def solve(intervals): intervals.sort() merged = [] for interval in intervals: if not merged or interval[0] > merged[-1][1]: merged.append(interval) else: merged[-1][1] = max(merged[-1][1], interval[1]) return merged

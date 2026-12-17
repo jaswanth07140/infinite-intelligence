@@ -1,0 +1,13 @@
+Assigned by Owner (task #13, job: Lawyer):
+"Quick one: as my lawyer, i need you on this case — go through the evidence and tell me if we proceed or investigate more."
+Done by Infinite Intelligence on his own computer. Kind: simulated case work.
+---
+Lawyer shift 13 case file (simulated case)
+facts:
+- fingerprints match
+- alibi verified
+- camera footage clear
+- weapon recovered
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

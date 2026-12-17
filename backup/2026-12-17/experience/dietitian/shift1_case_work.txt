@@ -1,0 +1,5 @@
+Dietitian shift 1 -- SIMULATED case on his computer (no real patient)
+weight_kg=85 dose_per_kg=15 calculated_dose_mg=1275 given_mg=1000 max_mg=1000
+vitals={'hr': 94, 'bp_sys': 144, 'temp_c': 39.0, 'spo2': 99}
+flags=['hypertension', 'fever']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

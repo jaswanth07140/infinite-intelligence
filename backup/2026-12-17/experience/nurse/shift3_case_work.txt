@@ -1,0 +1,5 @@
+Nurse shift 3 -- SIMULATED case on his computer (no real patient)
+weight_kg=85 dose_per_kg=10 calculated_dose_mg=850 given_mg=850 max_mg=1000
+vitals={'hr': 71, 'bp_sys': 136, 'temp_c': 39.4, 'spo2': 100}
+flags=['fever']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

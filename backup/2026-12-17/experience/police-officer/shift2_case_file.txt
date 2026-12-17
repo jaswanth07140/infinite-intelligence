@@ -1,0 +1,9 @@
+Police Officer shift 2 case file (simulated case)
+facts:
+- fingerprints match
+- witness saw suspect
+- alibi verified
+- weapon recovered
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

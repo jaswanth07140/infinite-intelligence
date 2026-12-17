@@ -1,0 +1,9 @@
+Assigned by Owner (task #45, job: Farmer):
+"as my farmer, can you run this simulation/plan for me and check the physics/numbers yourself?"
+Done by Infinite Intelligence on his own computer. Kind: real farm planning simulation.
+---
+Farmer shift 45 irrigation plan
+rain_mm=[35, 34, 7, 21, 36, 10, 14, 14, 36, 10, 14, 26]
+need_mm/week=25
+irrigation_mm=[0, 0, 18, 4, 0, 15, 11, 11, 0, 15, 11, 0]
+total_irrigation=85

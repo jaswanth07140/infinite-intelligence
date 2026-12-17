@@ -1,0 +1,9 @@
+Firefighter shift 3 case file (simulated case)
+facts:
+- fingerprints match
+- witness saw suspect
+- camera footage clear
+- weapon recovered
+strong_evidence=4
+decision=proceed
+chain_of_custody: logged, sealed, signed

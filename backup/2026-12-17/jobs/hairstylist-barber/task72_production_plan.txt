@@ -1,0 +1,13 @@
+Assigned by Owner (task #72, job: Hairstylist / Barber):
+"Hi — as my hairstylist / barber, plan this production run for me — quantities scaled, totals checked, hygiene covered."
+Done by Infinite Intelligence on his own computer. Kind: real production planning.
+---
+Hairstylist / Barber shift 72 production plan
+servings=8
+flour_g=480
+sugar_g=120
+eggs=4
+milk_ml=400
+total_kcal=2728
+kcal_per_serving=341
+hygiene: hands washed, surfaces sanitised, allergens labeled

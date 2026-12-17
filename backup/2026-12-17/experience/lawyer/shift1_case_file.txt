@@ -1,0 +1,9 @@
+Lawyer shift 1 case file (simulated case)
+facts:
+- weapon recovered
+- fingerprints match
+- camera footage clear
+- witness saw suspect
+strong_evidence=4
+decision=proceed
+chain_of_custody: logged, sealed, signed

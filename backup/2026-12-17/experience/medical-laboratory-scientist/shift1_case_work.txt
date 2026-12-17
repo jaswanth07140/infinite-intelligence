@@ -1,0 +1,5 @@
+Medical Laboratory Scientist shift 1 -- SIMULATED case on his computer (no real patient)
+weight_kg=62 dose_per_kg=10 calculated_dose_mg=620 given_mg=620 max_mg=1000
+vitals={'hr': 109, 'bp_sys': 149, 'temp_c': 39.2, 'spo2': 95}
+flags=['tachycardia', 'hypertension', 'fever']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

@@ -1,0 +1,9 @@
+Assigned by Owner (task #6, job: Veterinarian):
+"Hey, as my veterinarian, hey, I have a patient case for you — can you work through the dosing and vitals and write up the plan?"
+Done by Infinite Intelligence on his own computer. Kind: simulated clinical work.
+---
+Veterinarian shift 6 -- SIMULATED case on his computer (no real patient)
+weight_kg=78 dose_per_kg=10 calculated_dose_mg=780 given_mg=780 max_mg=1000
+vitals={'hr': 61, 'bp_sys': 115, 'temp_c': 38.0, 'spo2': 96}
+flags=['fever']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

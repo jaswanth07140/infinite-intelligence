@@ -1,0 +1,57 @@
+{
+ "total_indexed": 49704,
+ "by_subject": {
+  "Math": 416,
+  "ELA": 1090,
+  "Science": 651,
+  "Social Studies": 933,
+  "Art": 1151,
+  "Music": 25,
+  "Health/PE": 170,
+  "Computer Science": 1982
+ },
+ "samples": {
+  "Math": [
+   "In mathematics, more specifically algebra, abstract algebra or modern algebra is the study of algebraic structures, which are sets with specific operations acti",
+   "Algebra is a branch of mathematics that deals with abstract systems, known as algebraic structures, and the manipulation of expressions within those systems. It",
+   "Calculus is the branch of mathematics that studies continuous change, and is the principal precursor of modern mathematical analysis. Originally called infinite"
+  ],
+  "ELA": [
+   "Owner is a developer working on a Chromebook / Linux setup with very tight storage, so he prefers small, low-footprint tools and keeps knowledge in GitHub in",
+   "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant inden",
+   "A book is a written work of substantial length created by one or more authors. The work is typically printed on many sheets of paper as pages bound together int"
+  ],
+  "Science": [
+   "Earth is the third planet from the Sun and the only astronomical object known to harbor life. This is made possible by Earth being an ocean world, the only one ",
+   "Mercury is the first planet from the Sun and the smallest in the Solar System. It is a rocky planet with a trace atmosphere and a surface gravity slightly lower",
+   "An exoplanet or extrasolar planet is a planet outside the Solar System. The first confirmed detection of an exoplanet was in 1992 around a pulsar, and the first"
+  ],
+  "Social Studies": [
+   "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the de",
+   "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were in",
+   "A continent is any of several large terrestrial geographical regions. Continents are generally identified by convention rather than any strict criteria."
+  ],
+  "Art": [
+   "The heart is a muscular organ found in humans and other animals. This organ pumps blood through the blood vessels.",
+   "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoni",
+   "A smartphone is a mobile device that combines the functionality of a traditional mobile phone with advanced computing capabilities. It typically has a touchscre"
+  ],
+  "Music": [
+   "Rhythm generally means a \"movement marked by the regulated succession of strong and weak elements, or of opposite or different conditions\". It most commonly ref",
+   "A brass instrument is a musical instrument that produces sound by sympathetic vibration of air in a tubular resonator in sympathy with the vibration of the play",
+   "A horn is any of a family of musical instruments made of a tube, usually made of metal and often curved in various ways, with one narrow end into which the musi"
+  ],
+  "Health/PE": [
+   "Doctor most often refers to:Medical doctor, a person who is qualified to practice medicine\nDoctor (title), an academic title granted to holders of a doctorate",
+   "Cardiovascular disease (CVD) is any disease involving the heart or blood vessels. CVDs include coronary artery diseases, heart failure, hypertensive heart disea",
+   "A disease is a particular abnormal condition that adversely affects the structure or function of all or part of an organism and is not immediately due to any ex"
+  ],
+  "Computer Science": [
+   "Zero AI is Owner's AI website, live at zero.page.gd. He is continuing its development from where he left off, not starting over.",
+   "The Vision brain is Owner's portable knowledge base behind Vision, kept in the zero-ai GitHub repo so it survives across sessions and machines. It was report",
+   "The Amazon rainforest, also called the Amazon jungle, Amazonia, or simply the Amazon, is a moist broadleaf tropical rainforest in the Amazon biome that covers m"
+  ]
+ },
+ "indexed_at": "2026-12-16T20:36:34",
+ "note": "coverage denominator = this curriculum + brain index; literal everything is not claimable"
+}

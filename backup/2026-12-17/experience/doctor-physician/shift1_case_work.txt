@@ -1,0 +1,5 @@
+Doctor (Physician) shift 1 -- SIMULATED case on his computer (no real patient)
+weight_kg=85 dose_per_kg=5 calculated_dose_mg=425 given_mg=425 max_mg=1000
+vitals={'hr': 106, 'bp_sys': 129, 'temp_c': 37.7, 'spo2': 100}
+flags=['tachycardia']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

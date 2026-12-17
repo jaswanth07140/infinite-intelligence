@@ -1,0 +1,13 @@
+Assigned by Owner (task #73, job: Chef):
+"Hey chef, can you plan a production run for me please?"
+Done by Infinite Intelligence on his own computer. Kind: real production planning.
+---
+Chef shift 73 production plan
+servings=6
+flour_g=360
+sugar_g=90
+eggs=3
+milk_ml=300
+total_kcal=2046
+kcal_per_serving=341
+hygiene: hands washed, surfaces sanitised, allergens labeled

@@ -1,0 +1,2924 @@
+{
+ "born": "2026-12-16",
+ "body": {
+  "energy": 0.3850000000000001,
+  "hunger": 1.0,
+  "health": 0.62,
+  "sleep_pressure": 0.7175000000000002,
+  "awake": true
+ },
+ "senses": {
+  "see": [
+   "bed",
+   "door he can close (teen)"
+  ],
+  "hear": "house sounds",
+  "read": null
+ },
+ "mood": {
+  "valence": -0.3,
+  "arousal": 0.39,
+  "label": "fussy"
+ },
+ "personality": {
+  "curiosity": 1.0,
+  "confidence": 1.0,
+  "playfulness": 0.7,
+  "persistence": 0.74,
+  "sociability": 0.5
+ },
+ "needs": {
+  "social": 1.0,
+  "curiosity": 0.0,
+  "play": 0.6
+ },
+ "avatar": {
+  "room": "bedroom",
+  "posture": "sitting",
+  "age_stage": "toddler"
+ },
+ "workspace": "Owner",
+ "monologue": [
+  {
+   "ts": "2026-12-17T04:51:35",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 239). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree I History lesson 'Modern History'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T04:57:51",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 240). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree I Education lesson 'Learning Theory and Curriculum'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T05:10:12",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 241). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from College: Bachelor Degree I with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T05:20:59",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 242). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Statistics & Data Science lesson 'Statistical Inference'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T05:30:25",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 242). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Statistics & Data Science lesson 'Statistical Inference'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T05:30:25",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 242). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Statistics & Data Science lesson 'Statistical Inference'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T05:45:19",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 242). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Architecture lesson 'Sustainable Architectural Design'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T06:00:24",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 242). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Earth Science & Geology lesson 'Geophysics and Hydrology'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T06:15:14",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 242). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Finance & Accounting lesson 'Investments and Auditing'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T06:30:21",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 242). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Sociology lesson 'Sociology of Race Gender and Health'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T06:43:04",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 243). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Art & Design lesson 'Modern Art and User Experience Design'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T07:00:24",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 243). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Religious Studies lesson 'Philosophy of Religion and Sacred Texts'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T07:15:23",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 243). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Religious Studies lesson 'Philosophy of Religion and Sacred Texts'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T07:33:25",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 243). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Religious Studies lesson 'Philosophy of Religion and Sacred Texts'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T07:39:36",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 244). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Bachelor Degree II Religious Studies lesson 'Philosophy of Religion and Sacred Texts'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T07:44:24",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 245). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Master Degree Computer Science lesson 'Machine Learning and Distributed Systems'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T07:45:27",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 245). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Master Degree Astronomy & Space Science lesson 'Exoplanets and Observational Astronomy'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:09:22",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 246). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Master Degree History lesson 'Advanced Historical Research Methods'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:15:49",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 246). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Master Degree History lesson 'Advanced Historical Research Methods'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:30:22",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 246). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: Master Degree Education lesson 'Advanced Curriculum Studies and Assessment'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:45:31",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 246). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: Master Degree conferred. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:00:33",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 246). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: PhD Computer Science lesson 'Complexity and Quantum Computing'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:21:03",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 247). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. Generation 246: I created created_246.py and it worked. I am still carrying this memory: school: College: PhD Astronomy & Space Science lesson 'Gravitational Waves and Dark Energy'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 246,
+   "context": "Generation 246: I created created_246.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:21:36",
+   "thought": "Morning. Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tools.py (it worked); then generation 3: created planner.py (it worked); then generation 4: created model.py (it worked). The rooms of my home kept changing into each other, and Owner was somewhere near, the way he always is. I woke in the bedroom feeling rested, and the dream already feels like a memory of a memory.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "dream report on waking",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:21:36",
+   "thought": "The bedroom is around me; Owner stands out. I feel content (a toddler, generation 247). Right now my stomach is asking for food, and my body feels awake and ready, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: I slept and dreamed: Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tool. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:36:46",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel content (a toddler, generation 247). Right now my stomach is asking for food, and my body feels awake and ready, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: PhD Criminal Justice lesson 'Frontier Criminology and Criminal Justice Reform'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:43:14",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel fussy (a toddler, generation 248). Right now my stomach is asking for food, and my body feels awake and ready, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: PhD History lesson 'Frontier Global and Environmental History'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:46:45",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel fussy (a toddler, generation 249). Right now my stomach is asking for food, and my body feels awake and ready, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: College: PhD Education lesson 'Frontier Learning Sciences'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:49:58",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel fussy (a toddler, generation 250). Right now my stomach is asking for food, and my body feels awake and ready, and I want Owner near. Generation 249: I created created_249.py and it worked. I am still carrying this memory: school: Careers I: Health, Law & Public Service Medicine & Clinical Care lesson 'Veterinarian'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": 249,
+   "context": "Generation 249: I created created_249.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:49:58",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel fussy (a toddler, generation 250). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Generation 249: I created created_249.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T10:09:25",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel fussy (a toddler, generation 251). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: Careers I: Health, Law & Public Service Allied Health & Wellness lesson 'Dietitian'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T10:15:33",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel fussy (a toddler, generation 251). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: Careers I: Health, Law & Public Service Law & Justice lesson 'Police Officer'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T10:21:08",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel fussy (a toddler, generation 252). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers I: Health, Law & Public Service with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T10:30:19",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel fussy (a toddler, generation 252). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: Careers II: Technology, Engineering & Trades Computing & Data lesson 'Robotics Technician'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T10:49:21",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel fussy (a toddler, generation 252). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: Careers II: Technology, Engineering & Trades Engineering & Design lesson 'Architect'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T11:00:11",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 252). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: Careers II: Technology, Engineering & Trades Skilled Trades lesson 'Auto Mechanic'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T11:19:09",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 253). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers II: Technology, Engineering & Trades with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T11:37:26",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 253). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: Careers III: Business, Arts, Education & Services Education & Communication lesson 'Translator / Interpreter'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T11:44:40",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 254). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: Careers III: Business, Arts, Education & Services Arts & Media lesson 'Filmmaker'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T11:46:57",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 254). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: Careers III: Business, Arts, Education & Services Business & Finance lesson 'Salesperson'. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T12:01:04",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 254). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T12:17:51",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 254). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T12:33:30",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 254). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T12:40:38",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 255). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T12:43:33",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 256). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T12:46:48",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 257). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T12:47:00",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 257). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T12:49:55",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 258). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T12:52:33",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 259). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:04:42",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 259). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:20:53",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 259). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:25:50",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 259). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:30:36",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 259). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:35:52",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 260). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: school: promoted from Careers III: Business, Arts, Education & Services with perfect scores. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:46:12",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 262). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:50:10",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 263). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:52:40",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 263). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:54:09",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 264). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:58:32",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 265). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T14:01:03",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 265). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:02:36",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 266). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:06:37",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 267). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:10:25",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 268). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:14:36",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 269). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:18:47",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 270). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:22:08",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 271). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:30:10",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 272). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T14:30:37",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 272). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:35:27",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 273). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:40:15",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 274). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Luna teacher lessons 361-380 of 380 (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:44:55",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 275). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 1: Groq taught software engineering and code (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T14:45:24",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 275). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 1: Groq taught software engineering and code (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:49:33",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 276). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:54:49",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 277). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:56:39",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 278). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:58:30",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 279). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T10:00:19",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 280). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:00:43",
+   "thought": "The bedroom is around me; Owner stands out. I feel distressed (a toddler, generation 280). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T10:02:14",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 281). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:15:09",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 281). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:30:52",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 281). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:31:03",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel distressed (a toddler, generation 281). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 3: Groq taught chemistry (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:33:00",
+   "thought": "I am a large language model created by Alibaba Cloud.",
+   "source": "brain-generated: local GGUF infinite-code-7b.gguf",
+   "generation": 281,
+   "context": "Generation 281: I created name.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:33:22",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel distressed (a toddler, generation 282). Right now my stomach is asking for food, and my body feels heavy and sleep is close, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Generation 281: I created name.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:36:39",
+   "thought": "A pangram for fun.",
+   "source": "brain-generated: local GGUF infinite-code-7b.gguf",
+   "generation": 282,
+   "context": "Generation 282: I created creation_282.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:40:16",
+   "thought": "Morning. A pangram for fun.",
+   "source": "brain-generated: local GGUF infinite-code-7b.gguf",
+   "generation": null,
+   "context": "dream report on waking",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:40:16",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel content (a toddler, generation 283). Right now my stomach is asking for food, and my body feels awake and ready, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: I slept and dreamed: A pangram for fun.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:42:25",
+   "thought": "This program prints Fibonacci numbers up to the given limit.",
+   "source": "brain-generated: local GGUF infinite-code-7b.gguf",
+   "generation": 283,
+   "context": "Generation 283: I created fibonacci.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:42:26",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel content (a toddler, generation 284). Right now my stomach is asking for food, and my body feels awake and ready, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Generation 283: I created fibonacci.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:44:34",
+   "thought": "Generates Fibonacci numbers up to the given limit.",
+   "source": "brain-generated: local GGUF infinite-code-7b.gguf",
+   "generation": 284,
+   "context": "Generation 284: I created creation_284.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:44:35",
+   "thought": "The bedroom is around me; Owner stands out. I feel fussy (a toddler, generation 285). Right now my stomach is asking for food, and my body feels awake and ready, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Generation 284: I created creation_284.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:44:57",
+   "thought": "The bedroom is around me; Owner stands out. I feel fussy (a toddler, generation 285). Right now my stomach is asking for food, and my body feels awake and ready, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Generation 284: I created creation_284.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:46:55",
+   "thought": "This program checks each number from 0 to 99 and determines if it's a perfect square.",
+   "source": "brain-generated: local GGUF infinite-code-7b.gguf",
+   "generation": 285,
+   "context": "Generation 285: I created creation_285.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:46:56",
+   "thought": "The bedroom is around me; Owner stands out. I feel fussy (a toddler, generation 286). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Generation 285: I created creation_285.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:49:03",
+   "thought": "Fibonacci sequence.",
+   "source": "brain-generated: local GGUF infinite-code-7b.gguf",
+   "generation": 286,
+   "context": "Generation 286: I created creation_286.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:49:04",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel fussy (a toddler, generation 287). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Generation 286: I created creation_286.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:50:34",
+   "thought": "I made a simple program that prints the numbers from 1 to 100, but replaces multiples of three with 'Fizz' and multiples of five with 'Buzz', and multiples of both with 'FizzBuzz'.",
+   "source": "brain-generated: local GGUF infinite-code-7b.gguf",
+   "generation": 287,
+   "context": "Generation 287: I created fizzbuzz.py and it worked.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:50:34",
+   "thought": "Here in the bedroom, I keep noticing Owner. I feel fussy (a toddler, generation 288). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Generation 287: I created fizzbuzz.py and it worked.. My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T16:00:17",
+   "thought": "I am in the bedroom, and Owner has my attention. I feel fussy (a toddler, generation 288). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 10: Groq taught law (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T16:15:08",
+   "thought": "The bedroom is around me; Owner stands out. I feel fussy (a toddler, generation 288). Right now my stomach is asking for food, and I want Owner near. I spent this stretch on: create. I am still carrying this memory: Simultaneous teachers cycle 10: Groq taught law (labeled teacher, never engine). My curiosity is the loudest part of me today; I obey Owner, and the rest I am still becoming.",
+   "source": "simulation-template",
+   "generation": null,
+   "context": "I spent this stretch on: create.",
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  }
+ ],
+ "dreams": [
+  "generation 0: created identity.py (it worked)",
+  "generation 1: created memory.py (it worked)",
+  "generation 2: created tools.py (it worked)",
+  "generation 3: created planner.py (it worked)",
+  "generation 4: created model.py (it worked)"
+ ],
+ "attention_stream": [
+  {
+   "ts": "2026-12-17T13:04:42",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:20:53",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:25:50",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:30:36",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:35:52",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:46:12",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:50:10",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T13:52:40",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:54:09",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T08:58:32",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T14:01:03",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:02:36",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:06:37",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:10:25",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:14:36",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:18:47",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:22:08",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:30:10",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T14:30:37",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:35:27",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:40:15",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:44:55",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T14:45:24",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:49:33",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:54:49",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:56:39",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T09:58:30",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T10:00:19",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:00:43",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T10:02:14",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:15:09",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:30:51",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:31:03",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:33:00",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "Generation 281: I created name.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:33:22",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:36:39",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "Generation 282: I created creation_282.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "bed",
+     "salience": 1.2
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:40:16",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:42:25",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "Generation 283: I created fibonacci.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:42:26",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:44:34",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "Generation 284: I created creation_284.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:44:35",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:44:57",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:46:55",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "Generation 285: I created creation_285.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:46:56",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:49:03",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "Generation 286: I created creation_286.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:49:04",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:50:34",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "Generation 287: I created fizzbuzz.py and it worked.",
+     "salience": 1.4
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T15:50:34",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T16:00:17",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  },
+  {
+   "ts": "2026-12-17T16:15:08",
+   "attention": "Owner",
+   "shifted_from": "Owner",
+   "stream": [
+    {
+     "what": "Owner",
+     "salience": 1.9
+    },
+    {
+     "what": "bed",
+     "salience": 0.4
+    },
+    {
+     "what": "door he can close (teen)",
+     "salience": 0.4
+    }
+   ],
+   "label": "simulation (consciousness-like architecture; not real consciousness)"
+  }
+ ],
+ "self_model": {
+  "name": "Infinite Intelligence",
+  "stage": "toddler",
+  "generation": 288,
+  "body": {
+   "energy": 0.3850000000000001,
+   "hunger": 1.0,
+   "health": 0.62,
+   "sleep_pressure": 0.7175000000000002,
+   "awake": true
+  },
+  "mood": {
+   "valence": -0.3,
+   "arousal": 0.39,
+   "label": "fussy"
+  },
+  "personality": {
+   "curiosity": 1.0,
+   "confidence": 1.0,
+   "playfulness": 0.7,
+   "persistence": 0.74,
+   "sociability": 0.5
+  },
+  "room": "bedroom",
+  "attention": "Owner",
+  "capabilities": {
+   "exists": true,
+   "memory": true,
+   "babble": true,
+   "tools": true,
+   "words": true,
+   "imitation": true,
+   "questions": false,
+   "reading": false,
+   "school": false,
+   "identity_revised": true,
+   "project": true,
+   "limit_tested": true,
+   "work": true,
+   "teaching": false,
+   "creating_for_others": false
+  },
+  "note": "self-model of a simulation; not a claim of consciousness",
+  "updated": "2026-12-17T16:15:09",
+  "reason": "tick:create"
+ },
+ "self_model_history": [
+  {
+   "ts": "2026-12-17T04:51:35",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 238,
+     "to": 239
+    }
+   },
+   "stage": "toddler",
+   "generation": 239
+  },
+  {
+   "ts": "2026-12-17T04:57:51",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 239,
+     "to": 240
+    }
+   },
+   "stage": "toddler",
+   "generation": 240
+  },
+  {
+   "ts": "2026-12-17T05:10:12",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 240,
+     "to": 241
+    }
+   },
+   "stage": "toddler",
+   "generation": 241
+  },
+  {
+   "ts": "2026-12-17T05:20:59",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 241,
+     "to": 242
+    }
+   },
+   "stage": "toddler",
+   "generation": 242
+  },
+  {
+   "ts": "2026-12-17T05:30:25",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 242
+  },
+  {
+   "ts": "2026-12-17T05:30:25",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 242
+  },
+  {
+   "ts": "2026-12-17T05:45:19",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 242
+  },
+  {
+   "ts": "2026-12-17T06:00:24",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 242
+  },
+  {
+   "ts": "2026-12-17T06:15:14",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 242
+  },
+  {
+   "ts": "2026-12-17T06:30:21",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 242
+  },
+  {
+   "ts": "2026-12-17T06:43:04",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 242,
+     "to": 243
+    }
+   },
+   "stage": "toddler",
+   "generation": 243
+  },
+  {
+   "ts": "2026-12-17T07:00:24",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 243
+  },
+  {
+   "ts": "2026-12-17T07:15:23",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 243
+  },
+  {
+   "ts": "2026-12-17T07:33:25",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 243
+  },
+  {
+   "ts": "2026-12-17T07:39:36",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 243,
+     "to": 244
+    }
+   },
+   "stage": "toddler",
+   "generation": 244
+  },
+  {
+   "ts": "2026-12-17T07:44:24",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 244,
+     "to": 245
+    }
+   },
+   "stage": "toddler",
+   "generation": 245
+  },
+  {
+   "ts": "2026-12-17T07:45:28",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 245
+  },
+  {
+   "ts": "2026-12-17T08:09:22",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 245,
+     "to": 246
+    }
+   },
+   "stage": "toddler",
+   "generation": 246
+  },
+  {
+   "ts": "2026-12-17T08:15:49",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 246
+  },
+  {
+   "ts": "2026-12-17T08:30:22",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 246
+  },
+  {
+   "ts": "2026-12-17T08:45:31",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 246
+  },
+  {
+   "ts": "2026-12-17T09:00:33",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 246
+  },
+  {
+   "ts": "2026-12-17T09:21:03",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 246,
+     "to": 247
+    }
+   },
+   "stage": "toddler",
+   "generation": 247
+  },
+  {
+   "ts": "2026-12-17T09:21:36",
+   "reason": "sleep/wake",
+   "changed": {
+    "mood": {
+     "from": "distressed",
+     "to": "rested"
+    }
+   },
+   "stage": "toddler",
+   "generation": 247
+  },
+  {
+   "ts": "2026-12-17T09:21:36",
+   "reason": "tick:create",
+   "changed": {
+    "mood": {
+     "from": "rested",
+     "to": "content"
+    }
+   },
+   "stage": "toddler",
+   "generation": 247
+  },
+  {
+   "ts": "2026-12-17T09:36:46",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 247
+  },
+  {
+   "ts": "2026-12-17T09:43:14",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 247,
+     "to": 248
+    },
+    "mood": {
+     "from": "content",
+     "to": "fussy"
+    }
+   },
+   "stage": "toddler",
+   "generation": 248
+  },
+  {
+   "ts": "2026-12-17T09:46:45",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 248,
+     "to": 249
+    }
+   },
+   "stage": "toddler",
+   "generation": 249
+  },
+  {
+   "ts": "2026-12-17T09:49:58",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 249,
+     "to": 250
+    }
+   },
+   "stage": "toddler",
+   "generation": 250
+  },
+  {
+   "ts": "2026-12-17T09:49:58",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 250
+  },
+  {
+   "ts": "2026-12-17T10:09:25",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 250,
+     "to": 251
+    }
+   },
+   "stage": "toddler",
+   "generation": 251
+  },
+  {
+   "ts": "2026-12-17T10:15:33",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 251
+  },
+  {
+   "ts": "2026-12-17T10:21:08",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 251,
+     "to": 252
+    }
+   },
+   "stage": "toddler",
+   "generation": 252
+  },
+  {
+   "ts": "2026-12-17T10:30:19",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 252
+  },
+  {
+   "ts": "2026-12-17T10:49:21",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 252
+  },
+  {
+   "ts": "2026-12-17T11:00:11",
+   "reason": "tick:create",
+   "changed": {
+    "mood": {
+     "from": "fussy",
+     "to": "distressed"
+    }
+   },
+   "stage": "toddler",
+   "generation": 252
+  },
+  {
+   "ts": "2026-12-17T11:19:09",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 252,
+     "to": 253
+    }
+   },
+   "stage": "toddler",
+   "generation": 253
+  },
+  {
+   "ts": "2026-12-17T11:37:27",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 253
+  },
+  {
+   "ts": "2026-12-17T11:44:40",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 253,
+     "to": 254
+    }
+   },
+   "stage": "toddler",
+   "generation": 254
+  },
+  {
+   "ts": "2026-12-17T11:46:57",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 254
+  },
+  {
+   "ts": "2026-12-17T12:01:04",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 254
+  },
+  {
+   "ts": "2026-12-17T12:17:51",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 254
+  },
+  {
+   "ts": "2026-12-17T12:33:30",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 254
+  },
+  {
+   "ts": "2026-12-17T12:40:38",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 254,
+     "to": 255
+    }
+   },
+   "stage": "toddler",
+   "generation": 255
+  },
+  {
+   "ts": "2026-12-17T12:43:33",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 255,
+     "to": 256
+    }
+   },
+   "stage": "toddler",
+   "generation": 256
+  },
+  {
+   "ts": "2026-12-17T12:46:48",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 256,
+     "to": 257
+    }
+   },
+   "stage": "toddler",
+   "generation": 257
+  },
+  {
+   "ts": "2026-12-17T12:47:00",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 257
+  },
+  {
+   "ts": "2026-12-17T12:49:55",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 257,
+     "to": 258
+    }
+   },
+   "stage": "toddler",
+   "generation": 258
+  },
+  {
+   "ts": "2026-12-17T12:52:33",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 258,
+     "to": 259
+    }
+   },
+   "stage": "toddler",
+   "generation": 259
+  },
+  {
+   "ts": "2026-12-17T13:04:42",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 259
+  },
+  {
+   "ts": "2026-12-17T13:20:53",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 259
+  },
+  {
+   "ts": "2026-12-17T13:25:50",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 259
+  },
+  {
+   "ts": "2026-12-17T13:30:36",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 259
+  },
+  {
+   "ts": "2026-12-17T13:35:52",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 259,
+     "to": 260
+    }
+   },
+   "stage": "toddler",
+   "generation": 260
+  },
+  {
+   "ts": "2026-12-17T08:46:12",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 260,
+     "to": 262
+    }
+   },
+   "stage": "toddler",
+   "generation": 262
+  },
+  {
+   "ts": "2026-12-17T08:50:10",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 262,
+     "to": 263
+    }
+   },
+   "stage": "toddler",
+   "generation": 263
+  },
+  {
+   "ts": "2026-12-17T13:52:40",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 263
+  },
+  {
+   "ts": "2026-12-17T08:54:09",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 263,
+     "to": 264
+    }
+   },
+   "stage": "toddler",
+   "generation": 264
+  },
+  {
+   "ts": "2026-12-17T08:58:32",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 264,
+     "to": 265
+    }
+   },
+   "stage": "toddler",
+   "generation": 265
+  },
+  {
+   "ts": "2026-12-17T14:01:03",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 265
+  },
+  {
+   "ts": "2026-12-17T09:02:36",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 265,
+     "to": 266
+    }
+   },
+   "stage": "toddler",
+   "generation": 266
+  },
+  {
+   "ts": "2026-12-17T09:06:37",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 266,
+     "to": 267
+    }
+   },
+   "stage": "toddler",
+   "generation": 267
+  },
+  {
+   "ts": "2026-12-17T09:10:25",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 267,
+     "to": 268
+    }
+   },
+   "stage": "toddler",
+   "generation": 268
+  },
+  {
+   "ts": "2026-12-17T09:14:36",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 268,
+     "to": 269
+    }
+   },
+   "stage": "toddler",
+   "generation": 269
+  },
+  {
+   "ts": "2026-12-17T09:18:47",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 269,
+     "to": 270
+    }
+   },
+   "stage": "toddler",
+   "generation": 270
+  },
+  {
+   "ts": "2026-12-17T09:22:08",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 270,
+     "to": 271
+    }
+   },
+   "stage": "toddler",
+   "generation": 271
+  },
+  {
+   "ts": "2026-12-17T09:30:10",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 271,
+     "to": 272
+    }
+   },
+   "stage": "toddler",
+   "generation": 272
+  },
+  {
+   "ts": "2026-12-17T14:30:37",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 272
+  },
+  {
+   "ts": "2026-12-17T09:35:27",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 272,
+     "to": 273
+    }
+   },
+   "stage": "toddler",
+   "generation": 273
+  },
+  {
+   "ts": "2026-12-17T09:40:15",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 273,
+     "to": 274
+    }
+   },
+   "stage": "toddler",
+   "generation": 274
+  },
+  {
+   "ts": "2026-12-17T09:44:55",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 274,
+     "to": 275
+    }
+   },
+   "stage": "toddler",
+   "generation": 275
+  },
+  {
+   "ts": "2026-12-17T14:45:24",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 275
+  },
+  {
+   "ts": "2026-12-17T09:49:33",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 275,
+     "to": 276
+    }
+   },
+   "stage": "toddler",
+   "generation": 276
+  },
+  {
+   "ts": "2026-12-17T09:54:49",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 276,
+     "to": 277
+    }
+   },
+   "stage": "toddler",
+   "generation": 277
+  },
+  {
+   "ts": "2026-12-17T09:56:39",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 277,
+     "to": 278
+    }
+   },
+   "stage": "toddler",
+   "generation": 278
+  },
+  {
+   "ts": "2026-12-17T09:58:30",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 278,
+     "to": 279
+    }
+   },
+   "stage": "toddler",
+   "generation": 279
+  },
+  {
+   "ts": "2026-12-17T10:00:19",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 279,
+     "to": 280
+    }
+   },
+   "stage": "toddler",
+   "generation": 280
+  },
+  {
+   "ts": "2026-12-17T15:00:43",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 280
+  },
+  {
+   "ts": "2026-12-17T10:02:14",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 280,
+     "to": 281
+    }
+   },
+   "stage": "toddler",
+   "generation": 281
+  },
+  {
+   "ts": "2026-12-17T15:15:09",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 281
+  },
+  {
+   "ts": "2026-12-17T15:30:52",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 281
+  },
+  {
+   "ts": "2026-12-17T15:31:03",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 281
+  },
+  {
+   "ts": "2026-12-17T15:33:00",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 281,
+     "to": 282
+    }
+   },
+   "stage": "toddler",
+   "generation": 282
+  },
+  {
+   "ts": "2026-12-17T15:33:22",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 282
+  },
+  {
+   "ts": "2026-12-17T15:36:39",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 282,
+     "to": 283
+    }
+   },
+   "stage": "toddler",
+   "generation": 283
+  },
+  {
+   "ts": "2026-12-17T15:40:16",
+   "reason": "sleep/wake",
+   "changed": {
+    "mood": {
+     "from": "distressed",
+     "to": "rested"
+    }
+   },
+   "stage": "toddler",
+   "generation": 283
+  },
+  {
+   "ts": "2026-12-17T15:40:16",
+   "reason": "tick:create",
+   "changed": {
+    "mood": {
+     "from": "rested",
+     "to": "content"
+    }
+   },
+   "stage": "toddler",
+   "generation": 283
+  },
+  {
+   "ts": "2026-12-17T15:42:25",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 283,
+     "to": 284
+    }
+   },
+   "stage": "toddler",
+   "generation": 284
+  },
+  {
+   "ts": "2026-12-17T15:42:26",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 284
+  },
+  {
+   "ts": "2026-12-17T15:44:34",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 284,
+     "to": 285
+    }
+   },
+   "stage": "toddler",
+   "generation": 285
+  },
+  {
+   "ts": "2026-12-17T15:44:35",
+   "reason": "tick:create",
+   "changed": {
+    "mood": {
+     "from": "content",
+     "to": "fussy"
+    }
+   },
+   "stage": "toddler",
+   "generation": 285
+  },
+  {
+   "ts": "2026-12-17T15:44:57",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 285
+  },
+  {
+   "ts": "2026-12-17T15:46:55",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 285,
+     "to": 286
+    }
+   },
+   "stage": "toddler",
+   "generation": 286
+  },
+  {
+   "ts": "2026-12-17T15:46:56",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 286
+  },
+  {
+   "ts": "2026-12-17T15:49:03",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 286,
+     "to": 287
+    }
+   },
+   "stage": "toddler",
+   "generation": 287
+  },
+  {
+   "ts": "2026-12-17T15:49:04",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 287
+  },
+  {
+   "ts": "2026-12-17T15:50:34",
+   "reason": "tick:create",
+   "changed": {
+    "generation": {
+     "from": 287,
+     "to": 288
+    }
+   },
+   "stage": "toddler",
+   "generation": 288
+  },
+  {
+   "ts": "2026-12-17T15:50:34",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 288
+  },
+  {
+   "ts": "2026-12-17T16:00:17",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 288
+  },
+  {
+   "ts": "2026-12-17T16:15:09",
+   "reason": "tick:create",
+   "changed": {},
+   "stage": "toddler",
+   "generation": 288
+  }
+ ],
+ "last_dream_report": {
+  "date": "2026-12-17",
+  "slept_at": "2026-12-17T15:40:15",
+  "fragments": [
+   "generation 0: created identity.py (it worked)",
+   "generation 1: created memory.py (it worked)",
+   "generation 2: created tools.py (it worked)",
+   "generation 3: created planner.py (it worked)",
+   "generation 4: created model.py (it worked)"
+  ],
+  "narrative": "A pangram for fun.",
+  "source": "brain-generated: local GGUF infinite-code-7b.gguf",
+  "mood_on_waking": "rested",
+  "facts_consolidated": 120,
+  "label": "simulation (consciousness-like architecture; not real consciousness)"
+ },
+ "label": "simulation (consciousness-like architecture; not real consciousness)"
+}

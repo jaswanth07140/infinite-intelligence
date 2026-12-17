@@ -1,0 +1,7 @@
+Assigned by Owner (task #43, job: Pilot):
+"Quick one: as my pilot, can you run this simulation/plan for me and check the physics/numbers yourself?"
+Done by Infinite Intelligence on his own computer. Kind: real simulation.
+---
+Pilot shift 43 simulation (on his computer)
+v0=60 angle=45
+flight_time_s=8.65 distance_m=367.0 peak_height_m=91.7

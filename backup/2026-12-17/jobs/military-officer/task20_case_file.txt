@@ -1,0 +1,13 @@
+Assigned by Owner (task #20, job: Military Officer):
+"as my military officer, urgent one for you: work this incident file, log everything properly, and give me your decision."
+Done by Infinite Intelligence on his own computer. Kind: simulated case work.
+---
+Military Officer shift 20 case file (simulated case)
+facts:
+- no motive found
+- witness saw suspect
+- fingerprints match
+- camera footage clear
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

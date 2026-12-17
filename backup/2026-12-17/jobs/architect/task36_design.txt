@@ -1,0 +1,10 @@
+Assigned by Owner (task #36, job: Architect):
+"Hey, as my architect, please design this for me — dimensions, loads, safety check, and a drawing."
+Done by Infinite Intelligence on his own computer. Kind: real design + calculation.
+---
+Architect shift 36 design
+length=5 width=3 height=3
+area_m2=15 volume_m3=45 design_load_kg=2250 beams=4
+safety: load per beam=562.5 kg, within 600 kg rating: True
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect x="20" y="20" width="250" height="150" fill="none" stroke="black"/><text x="20" y="290">Architect: 5m x 3m, area 15 m2</text></svg>

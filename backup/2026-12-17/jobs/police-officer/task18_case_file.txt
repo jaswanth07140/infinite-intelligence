@@ -1,0 +1,13 @@
+Assigned by Owner (task #18, job: Police Officer):
+"Quick one: as my police officer, i need you on this case — go through the evidence and tell me if we proceed or investigate more."
+Done by Infinite Intelligence on his own computer. Kind: simulated case work.
+---
+Police Officer shift 18 case file (simulated case)
+facts:
+- alibi verified
+- no motive found
+- camera footage clear
+- weapon recovered
+strong_evidence=2
+decision=investigate more
+chain_of_custody: logged, sealed, signed

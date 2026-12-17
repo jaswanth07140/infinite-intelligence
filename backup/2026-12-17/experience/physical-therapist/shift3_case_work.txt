@@ -1,0 +1,5 @@
+Physical Therapist shift 3 -- SIMULATED case on his computer (no real patient)
+weight_kg=85 dose_per_kg=15 calculated_dose_mg=1275 given_mg=1000 max_mg=1000
+vitals={'hr': 65, 'bp_sys': 110, 'temp_c': 37.6, 'spo2': 96}
+flags=[]
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

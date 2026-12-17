@@ -1,0 +1,173 @@
+{
+ "tasks": {
+  "sort": {
+   "category": "algorithms",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "fib": {
+   "category": "algorithms",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "palindrome": {
+   "category": "strings",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "gcd": {
+   "category": "math",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "wordcount": {
+   "category": "strings",
+   "attempts": 5,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "primes": {
+   "category": "math",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "binary_search": {
+   "category": "algorithms",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "roman": {
+   "category": "strings",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "two_sum": {
+   "category": "algorithms",
+   "attempts": 2,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "merge_intervals": {
+   "category": "algorithms",
+   "attempts": 4,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "balanced_parens": {
+   "category": "strings",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "flatten": {
+   "category": "data-structures",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "dedupe": {
+   "category": "data-structures",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "anagram_groups": {
+   "category": "strings",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "stack_class": {
+   "category": "oop",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "lru_cache": {
+   "category": "oop",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "bfs_graph": {
+   "category": "graphs",
+   "attempts": 5,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "dijkstra": {
+   "category": "graphs",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "edit_distance": {
+   "category": "algorithms",
+   "attempts": 4,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "longest_unique": {
+   "category": "strings",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "matrix_transpose": {
+   "category": "data",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "rle": {
+   "category": "strings",
+   "attempts": 2,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "fix_mutable_default": {
+   "category": "debugging",
+   "attempts": 2,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "parse_log": {
+   "category": "data",
+   "attempts": 2,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  }
+ },
+ "started": "2026-12-17T14:20:52"
+}

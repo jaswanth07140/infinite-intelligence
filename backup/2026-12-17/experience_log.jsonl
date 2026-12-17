@@ -1,0 +1,57 @@
+{"event": "shift", "career": "Doctor (Physician)", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/doctor-physician/shift1_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Doctor (Physician)", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/doctor-physician/shift2_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Doctor (Physician)", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/doctor-physician/shift3_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Surgeon", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/surgeon/shift1_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Surgeon", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/surgeon/shift2_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Surgeon", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/surgeon/shift3_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Nurse", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/nurse/shift1_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Nurse", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/nurse/shift2_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Nurse", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/nurse/shift3_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Dentist", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/dentist/shift1_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Dentist", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/dentist/shift2_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Dentist", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/dentist/shift3_case_work.txt", "ts": "2026-12-17T13:44:06"}
+{"event": "shift", "career": "Pharmacist", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/pharmacist/shift1_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Pharmacist", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/pharmacist/shift2_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Pharmacist", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/pharmacist/shift3_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Veterinarian", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/veterinarian/shift1_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Veterinarian", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/veterinarian/shift2_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Veterinarian", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/veterinarian/shift3_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Paramedic", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/paramedic/shift1_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Paramedic", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/paramedic/shift2_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Paramedic", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/paramedic/shift3_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Physical Therapist", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/physical-therapist/shift1_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Physical Therapist", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/physical-therapist/shift2_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Physical Therapist", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/physical-therapist/shift3_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Psychologist", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/psychologist/shift1_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Psychologist", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/psychologist/shift2_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Psychologist", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/psychologist/shift3_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Medical Laboratory Scientist", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/medical-laboratory-scientist/shift1_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Medical Laboratory Scientist", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/medical-laboratory-scientist/shift2_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Medical Laboratory Scientist", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/medical-laboratory-scientist/shift3_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Radiologist", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/radiologist/shift1_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Radiologist", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/radiologist/shift2_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Radiologist", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/radiologist/shift3_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Dietitian", "shift": 1, "score": 100, "kind": "simulated clinical work", "artifact": "experience/dietitian/shift1_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Dietitian", "shift": 2, "score": 100, "kind": "simulated clinical work", "artifact": "experience/dietitian/shift2_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Dietitian", "shift": 3, "score": 100, "kind": "simulated clinical work", "artifact": "experience/dietitian/shift3_case_work.txt", "ts": "2026-12-17T13:44:23"}
+{"event": "shift", "career": "Lawyer", "shift": 1, "score": 100, "kind": "simulated case work", "artifact": "experience/lawyer/shift1_case_file.txt", "ts": "2026-12-17T15:31:04"}
+{"event": "shift", "career": "Lawyer", "shift": 2, "score": 100, "kind": "simulated case work", "artifact": "experience/lawyer/shift2_case_file.txt", "ts": "2026-12-17T15:31:04"}
+{"event": "shift", "career": "Lawyer", "shift": 3, "score": 100, "kind": "simulated case work", "artifact": "experience/lawyer/shift3_case_file.txt", "ts": "2026-12-17T15:31:04"}
+{"event": "shift", "career": "Judge", "shift": 1, "score": 100, "kind": "simulated case work", "artifact": "experience/judge/shift1_case_file.txt", "ts": "2026-12-17T15:40:16"}
+{"event": "shift", "career": "Judge", "shift": 2, "score": 100, "kind": "simulated case work", "artifact": "experience/judge/shift2_case_file.txt", "ts": "2026-12-17T15:40:16"}
+{"event": "shift", "career": "Judge", "shift": 3, "score": 100, "kind": "simulated case work", "artifact": "experience/judge/shift3_case_file.txt", "ts": "2026-12-17T15:40:16"}
+{"event": "shift", "career": "Paralegal", "shift": 1, "score": 100, "kind": "simulated case work", "artifact": "experience/paralegal/shift1_case_file.txt", "ts": "2026-12-17T15:42:26"}
+{"event": "shift", "career": "Paralegal", "shift": 2, "score": 100, "kind": "simulated case work", "artifact": "experience/paralegal/shift2_case_file.txt", "ts": "2026-12-17T15:42:26"}
+{"event": "shift", "career": "Paralegal", "shift": 3, "score": 100, "kind": "simulated case work", "artifact": "experience/paralegal/shift3_case_file.txt", "ts": "2026-12-17T15:42:26"}
+{"event": "shift", "career": "Probation Officer", "shift": 1, "score": 100, "kind": "simulated case work", "artifact": "experience/probation-officer/shift1_case_file.txt", "ts": "2026-12-17T15:44:35"}
+{"event": "shift", "career": "Probation Officer", "shift": 2, "score": 100, "kind": "simulated case work", "artifact": "experience/probation-officer/shift2_case_file.txt", "ts": "2026-12-17T15:44:35"}
+{"event": "shift", "career": "Probation Officer", "shift": 3, "score": 100, "kind": "simulated case work", "artifact": "experience/probation-officer/shift3_case_file.txt", "ts": "2026-12-17T15:44:35"}
+{"event": "shift", "career": "Detective", "shift": 1, "score": 100, "kind": "simulated case work", "artifact": "experience/detective/shift1_case_file.txt", "ts": "2026-12-17T15:46:56"}
+{"event": "shift", "career": "Detective", "shift": 2, "score": 100, "kind": "simulated case work", "artifact": "experience/detective/shift2_case_file.txt", "ts": "2026-12-17T15:46:56"}
+{"event": "shift", "career": "Detective", "shift": 3, "score": 100, "kind": "simulated case work", "artifact": "experience/detective/shift3_case_file.txt", "ts": "2026-12-17T15:46:56"}
+{"event": "shift", "career": "Police Officer", "shift": 1, "score": 100, "kind": "simulated case work", "artifact": "experience/police-officer/shift1_case_file.txt", "ts": "2026-12-17T15:49:04"}
+{"event": "shift", "career": "Police Officer", "shift": 2, "score": 100, "kind": "simulated case work", "artifact": "experience/police-officer/shift2_case_file.txt", "ts": "2026-12-17T15:49:04"}
+{"event": "shift", "career": "Police Officer", "shift": 3, "score": 100, "kind": "simulated case work", "artifact": "experience/police-officer/shift3_case_file.txt", "ts": "2026-12-17T15:49:04"}
+{"event": "shift", "career": "Firefighter", "shift": 1, "score": 100, "kind": "simulated case work", "artifact": "experience/firefighter/shift1_case_file.txt", "ts": "2026-12-17T15:50:35"}
+{"event": "shift", "career": "Firefighter", "shift": 2, "score": 100, "kind": "simulated case work", "artifact": "experience/firefighter/shift2_case_file.txt", "ts": "2026-12-17T15:50:35"}
+{"event": "shift", "career": "Firefighter", "shift": 3, "score": 100, "kind": "simulated case work", "artifact": "experience/firefighter/shift3_case_file.txt", "ts": "2026-12-17T15:50:35"}

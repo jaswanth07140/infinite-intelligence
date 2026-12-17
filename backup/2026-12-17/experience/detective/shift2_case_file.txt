@@ -1,0 +1,9 @@
+Detective shift 2 case file (simulated case)
+facts:
+- camera footage clear
+- no motive found
+- witness saw suspect
+- fingerprints match
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

@@ -1,0 +1,9 @@
+Probation Officer shift 3 case file (simulated case)
+facts:
+- weapon recovered
+- fingerprints match
+- no motive found
+- camera footage clear
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

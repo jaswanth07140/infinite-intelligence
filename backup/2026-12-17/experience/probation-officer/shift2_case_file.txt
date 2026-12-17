@@ -1,0 +1,9 @@
+Probation Officer shift 2 case file (simulated case)
+facts:
+- fingerprints match
+- camera footage clear
+- witness saw suspect
+- no motive found
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

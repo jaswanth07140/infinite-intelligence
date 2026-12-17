@@ -1,0 +1,17 @@
+{
+  "jobs": [
+    {
+      "name": "school-check",
+      "every_minutes": 15,
+      "command": "python3 -c \"print('automation ok')\"",
+      "last_run": 1797456846.6722465,
+      "runs": [
+        {
+          "ts": "2026-12-16T21:34:06",
+          "ok": true,
+          "output": "automation ok"
+        }
+      ]
+    }
+  ]
+}

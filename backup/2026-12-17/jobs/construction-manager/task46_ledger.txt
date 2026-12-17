@@ -1,0 +1,15 @@
+Assigned by Owner (task #46, job: Construction Manager):
+"Hey, as my construction manager, can you run this simulation/plan for me and check the physics/numbers yourself?"
+Done by Infinite Intelligence on his own computer. Kind: real bookkeeping.
+---
+Construction Manager shift 46 ledger
+month1: revenue=1412 expenses=1513 net=-101
+month2: revenue=2659 expenses=1338 net=1321
+month3: revenue=3568 expenses=367 net=3201
+month4: revenue=3772 expenses=866 net=2906
+month5: revenue=2117 expenses=1030 net=1087
+month6: revenue=1432 expenses=472 net=960
+total_revenue=14960
+total_expenses=5586
+profit=9374
+margin_pct=62.7

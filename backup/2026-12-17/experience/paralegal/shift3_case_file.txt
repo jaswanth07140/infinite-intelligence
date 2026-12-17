@@ -1,0 +1,9 @@
+Paralegal shift 3 case file (simulated case)
+facts:
+- witness saw suspect
+- camera footage clear
+- alibi verified
+- no motive found
+strong_evidence=2
+decision=investigate more
+chain_of_custody: logged, sealed, signed
