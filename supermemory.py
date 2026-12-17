@@ -511,7 +511,9 @@ class Supermemory:
 
 def backfill():
     """Ingest his existing lifetime memory (semantic + episodic). Idempotent."""
-    src = ROOT / "lifetime_memory.json"
+    src = ii_storage.private_file(
+        "lifetime_memory.json", area="state", legacy=ROOT / "lifetime_memory.json"
+    )
     if not src.exists():
         return {"backfilled": 0, "note": "no lifetime_memory.json"}
     data = json.loads(src.read_text())
