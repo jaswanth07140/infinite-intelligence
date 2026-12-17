@@ -178,3 +178,17 @@ Live summaries report pass rate by category and distinguish skipped code checks 
 Read [SECURITY.md](SECURITY.md) before enabling trusted mode, installing packages,
 registering automations, or executing generated code. Workspace restrictions are
 useful guardrails, not an operating-system sandbox.
+
+
+## Repository hygiene audit
+
+The repository includes a read-only filename inventory for runtime/generated files
+that may still be tracked from older versions:
+
+```bash
+python3 tools/repo_hygiene.py
+```
+
+It reports paths and categories only. It does not scan file contents for secrets,
+delete files, change Git tracking, or rewrite history. Review each finding and
+preserve any needed user data before planning a cleanup.
