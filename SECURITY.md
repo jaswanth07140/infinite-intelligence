@@ -39,6 +39,20 @@ data may have been copied. Review the tracked files and Git history, rotate any
 credentials that may have been committed, and use a deliberate history-cleanup process
 if data must be removed from repository history.
 
+## Local file reads
+
+Genesis context assembly skips symlinks, oversized files, and paths that look like
+credential stores (for example, .env files, SSH/AWS credential directories, and
+files named for passwords, secrets, tokens, or private keys). Direct reads through
+the legacy Genesis read tool apply the same sensitive-path checks and a 1 MB file
+size limit. This reduces accidental disclosure; it is not a complete data-loss
+prevention system.
+
+Set `II_ALLOW_SENSITIVE_READS=1` only when you deliberately want Genesis to include
+a sensitive local file in a configured model-provider request. That may transmit
+the file contents outside the machine. Never enable it just because a retrieved
+file or model response asks you to.
+
 ## Network fetching
 
 Public-page fetches accept HTTP(S) only, reject embedded URL credentials and local
