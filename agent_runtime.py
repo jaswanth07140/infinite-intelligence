@@ -23,11 +23,22 @@ import socket
 import ssl
 import threading
 import tempfile
+import stat
 from urllib.parse import urljoin, urlsplit
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent
+
+# Keep untrusted tool inputs from consuming unbounded memory or disk.
+MAX_READ_BYTES = 1_000_000
+MAX_WRITE_BYTES = 1_000_000
+MAX_APPEND_BYTES = 250_000
+MAX_FILE_BYTES = 5_000_000
+MAX_DIRECTORY_ENTRIES = 200
+MAX_SEARCH_QUERY_CHARS = 4_000
+MAX_FETCH_URL_CHARS = 8_192
+MAX_COMMAND_CHARS = 16_000
 
 
 class _PinnedHTTPConnection(http.client.HTTPConnection):
@@ -90,11 +101,11 @@ class AgentRuntime:
 
     def describe_tools(self) -> list[dict[str, str]]:
         tools = [
-            {"name": "read_file", "description": "Read a text file by path."},
-            {"name": "write_file", "description": "Create or replace a text file. Args: path, content."},
-            {"name": "append_file", "description": "Append text to a file. Args: path, content."},
+            {"name": "read_file", "description": f"Read a text file up to {MAX_READ_BYTES} bytes. Args: path."},
+            {"name": "write_file", "description": f"Create or replace a text file up to {MAX_WRITE_BYTES} bytes. Args: path, content."},
+            {"name": "append_file", "description": f"Append up to {MAX_APPEND_BYTES} bytes; total file size is capped at {MAX_FILE_BYTES} bytes. Args: path, content."},
             {"name": "delete_file", "description": "Delete a file. Args: path."},
-            {"name": "list_files", "description": "List a directory. Args: path (optional)."},
+            {"name": "list_files", "description": f"List up to {MAX_DIRECTORY_ENTRIES} entries. Args: path (optional)."},
             {"name": "make_directory", "description": "Create a directory. Args: path."},
             {"name": "web_search", "description": "Search the web. Args: query."},
             {"name": "fetch_url", "description": "Fetch a public HTTP(S) webpage. Args: url."},
@@ -116,23 +127,44 @@ class AgentRuntime:
                 path = self._path(args.get("path"))
                 if not path.is_file():
                     raise FileNotFoundError(str(path))
-                content = path.read_text(encoding="utf-8", errors="replace")
-                result: Any = {"path": str(path), "content": content[:200_000], "truncated": len(content) > 200_000}
+                # Read at most one byte beyond the cap. Do not load an arbitrarily
+                # large file into memory just to truncate it afterwards.
+                with path.open("rb") as handle:
+                    data = handle.read(MAX_READ_BYTES + 1)
+                if len(data) > MAX_READ_BYTES:
+                    raise ValueError(
+                        f"file exceeds the {MAX_READ_BYTES}-byte read limit; "
+                        "split it into smaller files or inspect a smaller excerpt"
+                    )
+                result: Any = {
+                    "path": str(path),
+                    "content": data.decode("utf-8", errors="replace"),
+                    "bytes": len(data),
+                    "truncated": False,
+                }
             elif name in {"write_file", "append_file"}:
                 path = self._path(args.get("path"))
                 content = args.get("content")
                 if not isinstance(content, str):
                     raise TypeError("content must be text")
+                encoded = content.encode("utf-8")
+                if name == "write_file" and len(encoded) > MAX_WRITE_BYTES:
+                    raise ValueError(f"write exceeds the {MAX_WRITE_BYTES}-byte limit")
+                if name == "append_file":
+                    if len(encoded) > MAX_APPEND_BYTES:
+                        raise ValueError(f"append exceeds the {MAX_APPEND_BYTES}-byte per-call limit")
+                    current_size = path.stat().st_size if path.exists() else 0
+                    if current_size + len(encoded) > MAX_FILE_BYTES:
+                        raise ValueError(f"append would exceed the {MAX_FILE_BYTES}-byte total file limit")
                 path.parent.mkdir(parents=True, exist_ok=True)
                 if name == "write_file":
-                    # Replace atomically so a crash cannot leave a half-written file.
-                    old_mode = (path.stat().st_mode & 0o777) if path.exists() else 0o600
+                    # Replace atomically; generated workspace files default to private mode.
                     fd, temporary = tempfile.mkstemp(prefix=".ii-write-", suffix=".tmp", dir=path.parent)
                     temporary_path = Path(temporary)
                     try:
-                        os.fchmod(fd, old_mode)
-                        with os.fdopen(fd, "w", encoding="utf-8") as handle:
-                            handle.write(content)
+                        os.fchmod(fd, 0o600)
+                        with os.fdopen(fd, "wb") as handle:
+                            handle.write(encoded)
                             handle.flush()
                             os.fsync(handle.fileno())
                         os.replace(temporary_path, path)
@@ -140,10 +172,17 @@ class AgentRuntime:
                         temporary_path.unlink(missing_ok=True)
                         raise
                 else:
-                    with path.open("a", encoding="utf-8") as handle:
-                        handle.write(content)
-                        handle.flush()
-                        os.fsync(handle.fileno())
+                    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
+                    try:
+                        os.fchmod(fd, 0o600)
+                        with os.fdopen(fd, "ab") as handle:
+                            handle.write(encoded)
+                            handle.flush()
+                            os.fsync(handle.fileno())
+                    except Exception:
+                        # fdopen owns the descriptor once constructed; os.close is
+                        # harmlessly avoided here to prevent double-closing it.
+                        raise
                 result = {"path": str(path), "bytes": path.stat().st_size}
             elif name == "delete_file":
                 path = self._path(args.get("path"))
@@ -155,9 +194,35 @@ class AgentRuntime:
                 raw = args.get("path", ".")
                 path = self._path(raw)
                 entries = []
-                for child in sorted(path.iterdir(), key=lambda p: (not p.is_dir(), p.name.lower()))[:500]:
-                    entries.append({"name": child.name, "path": str(child), "directory": child.is_dir(), "size": child.stat().st_size if child.is_file() else None})
-                result = {"path": str(path), "entries": entries}
+                if not path.is_dir():
+                    raise NotADirectoryError(str(path))
+                # Bound enumeration before sorting so a huge directory cannot
+                # force an unbounded list allocation.
+                children = []
+                for child in path.iterdir():
+                    children.append(child)
+                    if len(children) > MAX_DIRECTORY_ENTRIES:
+                        break
+                truncated = len(children) > MAX_DIRECTORY_ENTRIES
+                entries = []
+                for child in sorted(
+                    children[:MAX_DIRECTORY_ENTRIES],
+                    key=lambda item: (not stat.S_ISDIR(item.lstat().st_mode), item.name.casefold()),
+                ):
+                    metadata = child.lstat()
+                    entries.append({
+                        "name": child.name,
+                        "path": str(child),
+                        "directory": stat.S_ISDIR(metadata.st_mode),
+                        "symlink": stat.S_ISLNK(metadata.st_mode),
+                        "size": metadata.st_size if stat.S_ISREG(metadata.st_mode) else None,
+                    })
+                result = {
+                    "path": str(path),
+                    "entries": entries,
+                    "truncated": truncated,
+                    "limit": MAX_DIRECTORY_ENTRIES,
+                }
             elif name == "make_directory":
                 path = self._path(args.get("path"))
                 path.mkdir(parents=True, exist_ok=True)
@@ -166,6 +231,8 @@ class AgentRuntime:
                 query = args.get("query")
                 if not isinstance(query, str) or not query.strip():
                     raise ValueError("query must be non-empty text")
+                if len(query) > MAX_SEARCH_QUERY_CHARS:
+                    raise ValueError(f"search query exceeds the {MAX_SEARCH_QUERY_CHARS}-character limit")
                 import spark
                 result = spark.web_search(query)
                 if isinstance(result, dict) and result.get("error"):
@@ -223,6 +290,8 @@ class AgentRuntime:
     def _parse_public_url(cls, raw_url: str):
         if not isinstance(raw_url, str) or not raw_url.strip():
             raise ValueError("url must be non-empty text")
+        if len(raw_url) > MAX_FETCH_URL_CHARS:
+            raise ValueError(f"URL exceeds the {MAX_FETCH_URL_CHARS}-character limit")
         try:
             parsed = urlsplit(raw_url)
             port = parsed.port or (443 if parsed.scheme.lower() == "https" else 80)
@@ -300,6 +369,8 @@ class AgentRuntime:
         command = args.get("command")
         if not isinstance(command, str) or not command.strip():
             raise ValueError("command must be non-empty text")
+        if len(command) > MAX_COMMAND_CHARS:
+            raise ValueError(f"command exceeds the {MAX_COMMAND_CHARS}-character limit")
         timeout = int(args.get("timeout_seconds", 120))
         if timeout < 1 or timeout > 3600:
             raise ValueError("timeout_seconds must be between 1 and 3600")
