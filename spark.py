@@ -573,7 +573,7 @@ def web_search(q):
         if len(q) > 4000:
             raise ValueError("query exceeds 4000 characters")
         cfg = TEACHER_CONFIG.read_text()
-        match = re.search(r"'searchapi_key'\\s*=>\\s*'([^']+)'", cfg)
+        match = re.search(r"'searchapi_key'\s*=>\s*'([^']+)'", cfg)
         if not match:
             raise RuntimeError("search provider credential is not configured")
         key = match.group(1)
