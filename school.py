@@ -222,10 +222,11 @@ def load_state():
     return {"grade_index": 0, "units": {}, "finals": {}, "graduated": False,
             "started": time.strftime("%Y-%m-%dT%H:%M:%S"), "lessons_done": 0,
             "quizzes_taken": 0, "retakes": 0}
-def save_state(s): STATE.write_text(json.dumps(s, indent=1))
+def save_state(s):
+    ii_storage.atomic_write_text(STATE, json.dumps(s, indent=1))
 def log(entry):
     entry["t"] = time.strftime("%Y-%m-%dT%H:%M:%S")
-    with open(LOG, "a") as f: f.write(json.dumps(entry) + "\n")
+    ii_storage.append_jsonl(LOG, entry)
 
 def life():
     sys.path.insert(0, str(ROOT))
@@ -276,7 +277,7 @@ def wiki_summary(topic):
                "url": d.get("content_urls", {}).get("desktop", {}).get("page", "")}
     except Exception as e:
         out = {"title": topic, "extract": "", "url": "", "error": type(e).__name__}
-    cache.write_text(json.dumps(out))
+    ii_storage.atomic_write_text(cache, json.dumps(out))
     return out
 
 SUBJECT_KEYWORDS = {
@@ -305,7 +306,7 @@ def index_brain():
     out = {"total_indexed": len(facts), "by_subject": counts, "samples": samples,
            "indexed_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
            "note": "coverage denominator = this curriculum + brain index; literal everything is not claimable"}
-    BRAIN_INDEX.write_text(json.dumps(out, indent=1))
+    ii_storage.atomic_write_text(BRAIN_INDEX, json.dumps(out, indent=1))
     return out
 
 # ---------------------------------------------------------------- school
@@ -504,7 +505,7 @@ def write_report(state=None):
                     lines.append(f"- {subject} · {u['unit']}: not yet taken")
         lines.append("")
     lines.append(p["honest_note"])
-    REPORT_MD.write_text("\n".join(lines))
+    ii_storage.atomic_write_text(REPORT_MD, "\n".join(lines))
     return str(REPORT_MD)
 
 DAILY_SCHEDULE = [
