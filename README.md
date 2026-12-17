@@ -143,6 +143,20 @@ python3 antigravity.py artifacts
 python3 antigravity.py automations list
 ```
 
+## Research sources and evidence
+
+The web-search adapter returns a bounded list of normalized HTTP(S) source leads.
+Each result has a stable `SRC-...` identifier, canonical URL, host, title, and
+an explicit `search_snippet_unverified` evidence status. Unsafe URL schemes,
+credential-bearing URLs, local hostnames, and non-public IP literals are rejected.
+Duplicate URLs are removed, and query/response sizes are bounded.
+
+The autonomous agent carries source IDs and URLs into its completion result.
+A search snippet is not proof that a claim is true: inspect the linked page with
+the public URL fetcher, verify the relevant passage, and cite only source IDs
+actually returned by the tool. Source IDs are provenance labels, not a guarantee
+of source credibility or factual correctness.
+
 ## Evaluation
 
 The standard battery has 12 short deterministic smoke questions. The extended public suite adds 32 items across coding, math, reasoning, knowledge, science, and instruction-following. Both are regression/smoke suites, not hidden held-out tests; neither can establish superiority over commercial systems.
