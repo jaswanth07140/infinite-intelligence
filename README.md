@@ -143,6 +143,20 @@ python3 antigravity.py artifacts
 python3 antigravity.py automations list
 ```
 
+## Research sources and evidence
+
+The web-search adapter returns a bounded list of normalized HTTP(S) source leads.
+Each result has a stable `SRC-...` identifier, canonical URL, host, title, and
+an explicit `search_snippet_unverified` evidence status. Unsafe URL schemes,
+credential-bearing URLs, local hostnames, and non-public IP literals are rejected.
+Duplicate URLs are removed, and query/response sizes are bounded.
+
+The autonomous agent carries source IDs and URLs into its completion result.
+A search snippet is not proof that a claim is true: inspect the linked page with
+the public URL fetcher, verify the relevant passage, and cite only source IDs
+actually returned by the tool. Source IDs are provenance labels, not a guarantee
+of source credibility or factual correctness.
+
 ## Evaluation
 
 The standard battery has 12 short deterministic smoke questions. The extended public suite adds 32 items across coding, math, reasoning, knowledge, science, and instruction-following. Both are regression/smoke suites, not hidden held-out tests; neither can establish superiority over commercial systems.
@@ -164,3 +178,17 @@ Live summaries report pass rate by category and distinguish skipped code checks 
 Read [SECURITY.md](SECURITY.md) before enabling trusted mode, installing packages,
 registering automations, or executing generated code. Workspace restrictions are
 useful guardrails, not an operating-system sandbox.
+
+
+## Repository hygiene audit
+
+The repository includes a read-only filename inventory for runtime/generated files
+that may still be tracked from older versions:
+
+```bash
+python3 tools/repo_hygiene.py
+```
+
+It reports paths and categories only. It does not scan file contents for secrets,
+delete files, change Git tracking, or rewrite history. Review each finding and
+preserve any needed user data before planning a cleanup.
