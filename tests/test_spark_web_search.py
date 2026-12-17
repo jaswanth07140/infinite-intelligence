@@ -31,7 +31,7 @@ class WebSearchTests(unittest.TestCase):
             self.assertIn("C%2B%2B%20%26%20Unicode%20caf%C3%A9", request.full_url)
             self.assertEqual(request.get_header("Authorization"), "Bearer " + secret)
             self.assertEqual(result[0]["title"], "C++ guide")
-            self.assertEqual(result[0]["source_id"], "S1")
+            self.assertTrue(result[0]["source_id"].startswith("SRC-"))
             self.assertEqual(result[0]["evidence_status"], "search_snippet_unverified")
             self.assertNotIn(secret, str(result))
 
@@ -40,12 +40,14 @@ class WebSearchTests(unittest.TestCase):
             {"title": "good", "link": "https://Example.com/path#fragment", "snippet": "ok"},
             {"title": "duplicate", "link": "https://example.com/path#other"},
             {"title": "local", "link": "http://127.0.0.1/private"},
+            {"title": "ipv6 local", "link": "http://[::1]/private"},
             {"title": "credentials", "link": "https://user:pass@example.com/"},
             {"title": "scheme", "link": "javascript:alert(1)"},
             {"title": "local name", "link": "http://service.internal/"},
             {"title": "second", "link": "https://other.example.org/"},
         ])
-        self.assertEqual([item["source_id"] for item in results], ["S1", "S2"])
+        self.assertEqual(len({item["source_id"] for item in results}), 2)
+        self.assertTrue(all(item["source_id"].startswith("SRC-") for item in results))
         self.assertEqual(results[0]["link"], "https://example.com/path")
         self.assertEqual(results[0]["host"], "example.com")
 
