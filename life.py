@@ -14,26 +14,27 @@ him what to create; it only presents a stage-appropriate world as data
 import fcntl, hashlib, json, math, re, time
 from contextlib import contextmanager
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
-SELF = ROOT / "self"
-STATE = ROOT / "state.json"
-PROV = ROOT / "provenance.jsonl"
-LIFE_STATE = ROOT / "life_state.json"
-MEMORY = ROOT / "lifetime_memory.json"
-DEV_LOG = ROOT / "developmental_log.jsonl"
-DAY_LOG = ROOT / "day_log.jsonl"
-MONOLOGUE_LOG = ROOT / "monologue.jsonl"
-DREAM_LOG = ROOT / "dreams.jsonl"
-ATTENTION_LOG = ROOT / "attention.jsonl"
-SELF_MODEL_LOG = ROOT / "self_model.jsonl"
-KILL = ROOT / "KILL"
+SELF = ii_storage.private_directory("self", area="data", legacy=ROOT / "self")
+STATE = ii_storage.private_file("state.json", area="state", legacy=ROOT / "state.json")
+PROV = ii_storage.private_file("provenance.jsonl", area="state", legacy=ROOT / "provenance.jsonl")
+LIFE_STATE = ii_storage.private_file("life_state.json", area="state", legacy=ROOT / "life_state.json")
+MEMORY = ii_storage.private_file("lifetime_memory.json", area="state", legacy=ROOT / "lifetime_memory.json")
+DEV_LOG = ii_storage.private_file("developmental_log.jsonl", area="state", legacy=ROOT / "developmental_log.jsonl")
+DAY_LOG = ii_storage.private_file("day_log.jsonl", area="state", legacy=ROOT / "day_log.jsonl")
+MONOLOGUE_LOG = ii_storage.private_file("monologue.jsonl", area="state", legacy=ROOT / "monologue.jsonl")
+DREAM_LOG = ii_storage.private_file("dreams.jsonl", area="state", legacy=ROOT / "dreams.jsonl")
+ATTENTION_LOG = ii_storage.private_file("attention.jsonl", area="state", legacy=ROOT / "attention.jsonl")
+SELF_MODEL_LOG = ii_storage.private_file("self_model.jsonl", area="state", legacy=ROOT / "self_model.jsonl")
+KILL = ii_storage.private_file("KILL", area="state", legacy=ROOT / "KILL")
 SIM_LABEL = "simulation (consciousness-like architecture; not real consciousness)"
 
 @contextmanager
 def _life_lock():
     """Serialize life-state writers (spark hook, watchdog tick, CLI)."""
-    with open(ROOT / ".life.lock", "w") as f:
+    with open(ii_storage.state_dir() / ".life.lock", "w") as f:
         fcntl.flock(f, fcntl.LOCK_EX)
         yield
 
@@ -142,7 +143,8 @@ class LifetimeMemory:
     def __init__(self):
         self.data = json.loads(MEMORY.read_text()) if MEMORY.exists() else {
             "episodic": [], "semantic": [], "procedural": [], "working": []}
-    def save(self): MEMORY.write_text(json.dumps(self.data, indent=1))
+    def save(self):
+        ii_storage.atomic_write_text(MEMORY, json.dumps(self.data, indent=1))
     def episode(self, event, emotion=0.0, generation=None):
         self.data["episodic"].append({"t": time.strftime("%Y-%m-%dT%H:%M:%S"),
             "generation": generation, "event": event, "emotion": emotion, "strength": 1.0})
@@ -402,11 +404,12 @@ def load_life():
         life.update(json.loads(LIFE_STATE.read_text()))
     life["label"] = SIM_LABEL
     return life
-def save_life(life): LIFE_STATE.write_text(json.dumps(life, indent=1))
+def save_life(life):
+    ii_storage.atomic_write_text(LIFE_STATE, json.dumps(life, indent=1))
 
 def _log(path, entry):
     entry["ts"] = time.strftime("%Y-%m-%dT%H:%M:%S")
-    with path.open("a") as f: f.write(json.dumps(entry) + "\n")
+    ii_storage.append_jsonl(path, entry)
 
 def tick(hours=1.0, activity="create", generation=None, event=None,
          brain_thought=None, brain_source=None):

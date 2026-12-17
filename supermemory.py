@@ -23,9 +23,13 @@ it tells him nothing.
 import fcntl, hashlib, json, math, os, re, time, urllib.request, urllib.error
 from contextlib import contextmanager
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
-STORE = Path(os.environ.get("SUPERMEMORY_STORE", ROOT / "supermemory_store.json"))
+STORE = (Path(os.environ["SUPERMEMORY_STORE"]).expanduser()
+         if os.environ.get("SUPERMEMORY_STORE")
+         else ii_storage.private_file("supermemory_store.json", area="state",
+                                      legacy=ROOT / "supermemory_store.json"))
 API_KEY = os.environ.get("SUPERMEMORY_API_KEY")
 API_BASE = os.environ.get("SUPERMEMORY_API_BASE", "https://api.supermemory.ai")
 DEFAULT_TAG = "infinite-intelligence"
@@ -40,7 +44,7 @@ STOP = set("the a an and or of to in is are was were be been it its this that "
 
 @contextmanager
 def _lock():
-    with open(ROOT / ".supermemory.lock", "w") as f:
+    with open(ii_storage.state_dir() / ".supermemory.lock", "w") as f:
         fcntl.flock(f, fcntl.LOCK_EX)
         yield
 
@@ -94,9 +98,7 @@ class Supermemory:
         self.data.setdefault("profiles", {})
 
     def save(self):
-        tmp = STORE.with_suffix(".tmp")
-        tmp.write_text(json.dumps(self.data, indent=1))
-        tmp.replace(STORE)
+        ii_storage.atomic_write_text(STORE, json.dumps(self.data, indent=1))
 
     # ------------------------------------------------------------ remote
     def _api(self, path, payload):

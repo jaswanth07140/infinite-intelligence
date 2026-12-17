@@ -46,13 +46,19 @@ CLI:
   antigravity.py artifacts [n]
   antigravity.py automations list|add <name> <every-minutes> <command...>|run-due
 """
-import concurrent.futures, json, os, re, subprocess, sys, time, urllib.request
+import concurrent.futures, json, os, re, shlex, subprocess, sys, time, urllib.request
 from pathlib import Path
+import ii_storage
+from ii_security import fetch_public_url
 
 ROOT = Path(__file__).resolve().parent
-ARTIFACTS = ROOT / "antigravity_artifacts.jsonl"
-AUTOMATIONS = ROOT / "antigravity_automations.json"
-GEMINI_KEY_FILE = ROOT / "gemini-key.txt"
+SELF = ii_storage.private_directory("self", area="data", legacy=ROOT / "self")
+ARTIFACTS = ii_storage.private_file("antigravity_artifacts.jsonl", area="state",
+                                    legacy=ROOT / "antigravity_artifacts.jsonl")
+AUTOMATIONS = ii_storage.private_file("antigravity_automations.json", area="state",
+                                      legacy=ROOT / "antigravity_automations.json")
+GEMINI_KEY_FILE = ii_storage.private_file("gemini-key.txt", area="data",
+                                          legacy=ROOT / "gemini-key.txt")
 AGY = next((str(c) for c in [Path.home() / ".local/bin/agy",
                              Path.home() / "bin/agy"] if c.exists()), None)
 
@@ -86,14 +92,20 @@ class GeminiTeacherBrain:
         for model in self.models:
             url = ("https://generativelanguage.googleapis.com/v1beta/models/"
                    f"{model}:generateContent")
-            r = subprocess.run(["curl", "-s", "--http1.1", "-A", "Mozilla/5.0",
-                "-H", "Content-Type: application/json",
-                "-H", "x-goog-api-key: " + self.key,
-                "-d", body, url], capture_output=True, text=True, timeout=180)
+            request = urllib.request.Request(
+                url, data=body.encode("utf-8"),
+                headers={"Content-Type": "application/json",
+                         "x-goog-api-key": self.key,
+                         "User-Agent": "InfiniteIntelligence/1.0"},
+                method="POST")
             try:
-                data = json.loads(r.stdout)
+                with urllib.request.urlopen(request, timeout=180) as response:
+                    raw = response.read(2_000_001)
+                if len(raw) > 2_000_000:
+                    raise RuntimeError("Gemini response exceeded 2 MB")
+                data = json.loads(raw.decode("utf-8"))
                 text = data["candidates"][0]["content"]["parts"][0]["text"]
-                idea = spark.parse(text)
+                idea = spark.parse(text, strict=spark._is_agent_request(extra))
                 idea["_brain"] = f"Gemini teacher {model} (Antigravity free route, labeled)"
                 return idea
             except Exception as e:
@@ -112,13 +124,13 @@ class AgyBrain:
         import spark
         r = subprocess.run(
             [AGY, "-p", spark.payload(generation, extra, budget=14000),
-             "--dangerously-skip-permissions", "--print-timeout", "240s"],
+             "--print-timeout", "240s"],
             capture_output=True, text=True, timeout=300, cwd=ROOT)
         out = (r.stdout or "").strip()
         if "authentication required" in (out + r.stderr).lower() or not out:
             raise RuntimeError("agy sign-in needed: run `agy` once and "
                                "sign in with Google (owner step)")
-        idea = spark.parse(out)
+        idea = spark.parse(out, strict=spark._is_agent_request(extra))
         idea["_brain"] = self.name
         return idea
 
@@ -136,8 +148,7 @@ def record_artifact(kind, title, detail, ok=True, project="genesis"):
     entry = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "kind": kind,
              "title": title, "detail": str(detail)[:1000], "ok": bool(ok),
              "project": project}
-    with ARTIFACTS.open("a") as f:
-        f.write(json.dumps(entry) + "\n")
+    ii_storage.append_jsonl(ARTIFACTS, entry)
     return entry
 
 def artifacts(n=10):
@@ -189,15 +200,17 @@ def browser_check(url, expect=None):
     """Check his own work: fetch, assert status/title/expected text.
     Text-level, honest -- not a rendered screenshot."""
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            html = resp.read(200000).decode(errors="replace")
-            status = resp.status
+        status, headers, body, final_url = fetch_public_url(
+            url, timeout=30, max_bytes=200_000, max_redirects=5
+        )
+        html = body.decode(headers.get("content-type", "").split("charset=")[-1]
+                           if "charset=" in headers.get("content-type", "") else "utf-8",
+                           errors="replace")
         m = re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I)
         title = re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
         ok = status == 200 and (expect is None or expect.lower() in html.lower())
-        verdict = {"url": url, "status": status, "title": title,
-                   "expect": expect, "ok": ok}
+        verdict = {"url": url, "final_url": final_url, "status": status,
+                   "title": title, "expect": expect, "ok": ok}
     except Exception as e:
         verdict = {"url": url, "status": None, "title": "",
                    "expect": expect, "ok": False,
@@ -211,12 +224,31 @@ def _load_automations():
         return json.loads(AUTOMATIONS.read_text())
     return {"jobs": []}
 
+def _command_argv(command):
+    """Parse a simple argv command; never accept shell syntax."""
+    if isinstance(command, list):
+        argv = [str(part) for part in command]
+    elif isinstance(command, str):
+        if any(token in command for token in (";", "|", "&", ">", "<", "`", "$(", "\n", "\r")):
+            raise ValueError("automation commands must not contain shell operators")
+        argv = shlex.split(command)
+    else:
+        raise TypeError("automation command must be a string or argument list")
+    if not argv or not argv[0].strip():
+        raise ValueError("automation command cannot be empty")
+    return argv
+
+
 def automation_add(name, every_minutes, command):
+    interval = int(every_minutes)
+    if interval < 1:
+        raise ValueError("every_minutes must be at least 1")
+    argv = _command_argv(command)
     data = _load_automations()
     data["jobs"] = [j for j in data["jobs"] if j["name"] != name]
-    data["jobs"].append({"name": name, "every_minutes": int(every_minutes),
-                         "command": command, "last_run": None, "runs": []})
-    AUTOMATIONS.write_text(json.dumps(data, indent=2))
+    data["jobs"].append({"name": name, "every_minutes": interval,
+                         "argv": argv, "last_run": None, "runs": []})
+    ii_storage.atomic_write_text(AUTOMATIONS, json.dumps(data, indent=2))
     return data["jobs"][-1]
 
 def automations_run_due(now=None):
@@ -228,17 +260,23 @@ def automations_run_due(now=None):
             now - job["last_run"] >= job["every_minutes"] * 60
         if not due:
             continue
-        r = subprocess.run(job["command"], shell=True, capture_output=True,
-                           text=True, timeout=600, cwd=ROOT)
+        try:
+            # Accept legacy simple command strings, but reject shell operators.
+            argv = _command_argv(job.get("argv", job.get("command")))
+            r = subprocess.run(argv, shell=False, capture_output=True,
+                               text=True, timeout=600, cwd=ROOT)
+            rec = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
+                   "ok": r.returncode == 0,
+                   "output": (r.stdout + r.stderr).strip()[-500:]}
+        except Exception as exc:
+            rec = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "ok": False,
+                   "output": f"{type(exc).__name__}: {exc}"[:500]}
         job["last_run"] = now
-        rec = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"),
-               "ok": r.returncode == 0,
-               "output": (r.stdout + r.stderr).strip()[-500:]}
         job["runs"] = (job["runs"] + [rec])[-20:]
         record_artifact("automation", job["name"], rec["output"],
                         ok=rec["ok"], project="automations")
         ran.append({"name": job["name"], **rec})
-    AUTOMATIONS.write_text(json.dumps(data, indent=2))
+    ii_storage.atomic_write_text(AUTOMATIONS, json.dumps(data, indent=2))
     return ran
 
 def status():
@@ -264,9 +302,10 @@ def status():
 def demo():
     mgr = AgentManager(max_parallel=3)
     mgr.submit("count his creations",
-               lambda: f"{len(list((ROOT/'self').glob('*.py')))} python files in self/")
+               lambda: f"{len(list(SELF.glob('*.py')))} python files in self/")
     mgr.submit("read report card",
-               lambda: [l for l in (ROOT / "report_card.md").read_text().splitlines()
+               lambda: [l for l in ii_storage.private_file("report_card.md", area="data",
+                                                    legacy=ROOT / "report_card.md").read_text().splitlines()
                         if "coverage" in l][0])
     mgr.submit("browser-check example",
                lambda: browser_check("https://example.com", "Example Domain"))

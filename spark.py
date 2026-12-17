@@ -11,14 +11,15 @@ brain until his 7B is served; key read from teachers-config.php,
 never printed) -> nothing. Offline = no generation, no placeholder.
 Only KILL file / `stop` and the log remain.
 """
-import fcntl, hashlib, json, os, re, subprocess, sys, time, urllib.request, urllib.error
+import fcntl, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.request, urllib.error
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
-SELF = ROOT / "self"
-LOG = ROOT / "provenance.jsonl"
-STATE = ROOT / "state.json"
-KILL = ROOT / "KILL"
+SELF = ii_storage.private_directory("self", area="data", legacy=ROOT / "self")
+LOG = ii_storage.private_file("provenance.jsonl", area="state", legacy=ROOT / "provenance.jsonl")
+STATE = ii_storage.private_file("state.json", area="state", legacy=ROOT / "state.json")
+KILL = ii_storage.private_file("KILL", area="state", legacy=ROOT / "KILL")
 TEACHER_CONFIG = Path(os.environ.get(
     "INFINITE_TEACHERS_CONFIG",
     Path.home() / "workspace/infinite-site/infinite-apps/teachers-config.php"))
@@ -63,7 +64,7 @@ def payload(generation, extra=None, budget=14000):
         d = {"instruction": "Obey Owner: let him do everything, search through anything and create anything.", "generation": generation,
              "files": {k: v[:perfile] for k, v in list(files.items())[:filecap]},
              "json": {"file": None, "code": None, "search": None, "read": None,
-                      "thought": None}}
+                      "tool": {"name": None, "args": {}}, "done": None, "thought": None}}
         if extra:
             d.update(_shrink(extra, strcap, listcap))
         s = json.dumps(d)
@@ -72,7 +73,7 @@ def payload(generation, extra=None, budget=14000):
     d = {"instruction": "Obey Owner: let him do everything, search through anything and create anything.",
          "generation": generation, "files": list(files)[:20],
          "json": {"file": None, "code": None, "search": None, "read": None,
-                  "thought": None}}
+                  "tool": {"name": None, "args": {}}, "done": None, "thought": None}}
     return json.dumps(d)[:budget]
 
 def _checked(name, code, thought=None):
@@ -93,42 +94,91 @@ def _checked(name, code, thought=None):
                 f"non-python reply ({e.msg}): {str(code)[:240]!r}") from e
     return {"file": Path(name).name, "code": str(code), "thought": thought}
 
-def parse(raw):
-    raw = (raw or "").strip()
-    if len(raw) < 10:
-        raise ValueError("brain reply was empty/trivial, not a creation")
-    m = re.search(r"```(?:python|py|sh|bash|html|js|json|md)?\n(.*?)```", raw, re.S)
-    if m and '"file"' not in raw[:200]:
-        code = m.group(1)
-        fm = re.search(r"#\s*=+\s*([\w.-]+)\s*=+", code) or re.search(r"([\w-]+\.(?:py|sh|html|js|json|md|txt))", raw[:400])
-        name = fm.group(1) if fm else "created.py"
-        code = re.sub(r"^#\s*=+.*=+\s*\n", "", code)
-        return _checked(name, code.strip() + "\n")
-    if raw.startswith("```"):
-        raw = re.sub(r"^```[a-z]*\n|```$", "", raw, flags=re.M).strip()
-    if "{" not in raw:
-        return _checked("created.py", raw + "\n")
+def _is_agent_request(extra):
+    return isinstance(extra, dict) and bool(extra.get("agent_goal"))
+
+
+def parse(raw, strict=False):
+    """Parse model output; goal-driven agent calls require structured actions."""
+    if not isinstance(raw, str):
+        raise TypeError("brain reply must be text")
+    raw = raw.strip()
+    fence_mark = chr(96) * 3
+    if re.match(r"^" + re.escape(fence_mark) + r"(?:sh|bash)\b", raw, re.I):
+        raise ValueError("shell-script output is not accepted; generate a reviewable supported file instead")
+
+    fence_pattern = r"\s*" + re.escape(fence_mark) + r"([a-zA-Z0-9_-]*)\s*\n(.*?)\n?" + re.escape(fence_mark) + r"\s*"
+    fence = re.fullmatch(fence_pattern, raw, re.S)
+    if fence:
+        language = fence.group(1).lower()
+        body = fence.group(2)
+        if language == "json":
+            raw = body.strip()
+        elif language in {"", "python", "py", "html", "js", "md", "css"}:
+            filename_match = (
+                re.search(r"^\s*#\s*=+\s*([\w.-]+)\s*=+", body)
+                or re.search(r"([\w-]+\.(?:py|html|js|json|md|txt|css))", raw[:400])
+            )
+            name = Path(filename_match.group(1) if filename_match else "created.py").name
+            if Path(name).suffix.lower() not in ALLOWED_OUTPUT_SUFFIXES:
+                raise ValueError(f"unsupported generated file type: {Path(name).suffix}")
+            code = re.sub(r"^\s*#\s*=+.*=+\s*\n", "", body, count=1)
+            if not code.strip():
+                raise ValueError("generated code block was empty")
+            return {"file": name, "code": code.strip() + "\n"}
+        else:
+            raise ValueError(f"unsupported fenced response language: {language or '(unspecified)'}")
+
     try:
-        obj = json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
-    except Exception:
-        return _checked("created.py", raw + "\n")
-    while isinstance(obj, dict) and not (obj.get("file") or obj.get("search") or obj.get("read")):
-        nxt = next((v for v in obj.values() if isinstance(v, dict)), None)
-        if nxt is None: break
-        obj = nxt
-    thought = str(obj["thought"]) if isinstance(obj, dict) and obj.get("thought") else None
+        obj = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        if strict:
+            raise ValueError("agent response must be structured JSON or a supported code fence") from exc
+        return {"file": "created.py", "code": raw + "\n"}
+
+    while isinstance(obj, dict) and not any(
+        key in obj for key in ("file", "search", "read", "tool", "done")
+    ):
+        nested = next((value for value in obj.values() if isinstance(value, dict)), None)
+        if nested is None:
+            break
+        obj = nested
+
     if not isinstance(obj, dict):
-        raise ValueError(f"brain reply was not an object: {type(obj).__name__}")
+        raise ValueError("brain reply must be a JSON object")
+    thought = str(obj["thought"]) if obj.get("thought") else None
+
     if obj.get("search"):
         return {"search": str(obj["search"]), "thought": thought}
     if obj.get("read"):
         return {"read": str(obj["read"]), "thought": thought}
+    if obj.get("tool"):
+        tool = obj["tool"]
+        if isinstance(tool, str):
+            name, args = tool, obj.get("args") or {}
+        elif isinstance(tool, dict) and isinstance(tool.get("name"), str):
+            name, args = tool["name"], tool.get("args") or {}
+        else:
+            raise ValueError("tool must be a tool name or an object with a name")
+        if not isinstance(args, dict):
+            raise ValueError("tool args must be a JSON object")
+        if not name.strip():
+            raise ValueError("tool name cannot be empty")
+        return {"tool": name, "args": args, "thought": thought}
+    if "done" in obj:
+        summary = str(obj.get("done") or "").strip()
+        if not summary:
+            raise ValueError("completion summary cannot be empty")
+        return {"done": summary, "thought": thought}
+
     if not obj.get("code"):
-        # e.g. thought-only reply, or the format shell echoed back.
-        # Was a bare KeyError on obj["file"]/obj["code"].
-        raise ValueError(f"brain reply had no file/code (keys: {sorted(obj)})")
+        raise ValueError(f"brain reply had no supported action (keys: {sorted(obj)})")
+    if strict and not isinstance(obj.get("code"), str):
+        raise ValueError("generated code must be text")
     name = Path(str(obj.get("file") or "created.py")).name
-    return _checked(name, str(obj["code"]), thought)
+    if Path(name).suffix.lower() not in ALLOWED_OUTPUT_SUFFIXES:
+        raise ValueError(f"unsupported generated file type: {Path(name).suffix}")
+    return {"file": name, "code": str(obj["code"]), "thought": thought}
 
 def _content(data):
     """Message text from an OpenAI-shaped reply. Error replies have
@@ -166,12 +216,10 @@ class TeacherBrain:
                               "content": payload(generation, extra, budget=2200)}]})
             for i in range(2):
                 try:
-                    r = subprocess.run(["curl", "-s", "--http1.1", "-A", "Mozilla/5.0",
-                        "-H", "Content-Type: application/json",
-                        "-H", "Authorization: Bearer " + self.key,
-                        "-d", body, self.base.rstrip("/") + "/chat/completions"],
-                        capture_output=True, text=True, timeout=180)
-                    return parse(_content(json.loads(r.stdout)))
+                    data = _curl_json(
+                        self.base.rstrip("/") + "/chat/completions", json.loads(body),
+                        headers={"Authorization": "Bearer " + self.key})
+                    return parse(_content(data), strict=_is_agent_request(extra))
                 except (RuntimeError, ValueError, SyntaxError) as e:
                     # API said no, or reply was empty/non-code:
                     # retrying the same model just burns the
@@ -228,7 +276,7 @@ def _ensure_llama_server(gguf):
     if not server.exists():
         return False
     try:
-        with open(ROOT / "llama-server.log", "ab") as lf:
+        with open(ii_storage.state_dir() / "llama-server.log", "ab") as lf:
             subprocess.Popen([str(server), "-m", str(gguf),
                 "--host", "127.0.0.1", "--port", "8091", "-c", "2048",
                 "-t", "3", "-tb", "3", "-fa", "on", "--no-webui"],
@@ -262,7 +310,7 @@ class LlamaBrain:
                 LLAMA_SERVER + "/v1/chat/completions",
                 body, {"Content-Type": "application/json"})
             with urllib.request.urlopen(req, timeout=900) as r:
-                return parse(_content(json.loads(r.read())))
+                return parse(_content(json.loads(r.read())), strict=_is_agent_request(extra))
         r = subprocess.run(
             [LLAMA_CLI, "-m", str(self.gguf), "-p", prompt,
              "-n", "384", "-c", "2048", "-t", "3", "--single-turn",
@@ -272,59 +320,119 @@ class LlamaBrain:
         if "\n> " in out:
             out = out.rsplit("\n> ", 1)[1].split("\n", 1)[-1]
         out = out.split("[ Prompt:")[0]
-        return parse(out)
+        return parse(out, strict=_is_agent_request(extra))
 
 
 
 def _curl_json(url, body, headers=None):
-    args = ["curl", "-s", "--http1.1", "-A", "Mozilla/5.0",
-            "-H", "Content-Type: application/json"]
-    for k, v in (headers or {}).items():
-        args += ["-H", f"{k}: {v}"]
-    args += ["-d", json.dumps(body), url]
-    r = subprocess.run(args, capture_output=True, text=True, timeout=180)
-    return json.loads(r.stdout)
+    """POST JSON without exposing authorization headers in process arguments."""
+    request_headers = {"Content-Type": "application/json",
+                       "User-Agent": "InfiniteIntelligence/1.0"}
+    request_headers.update(headers or {})
+    req = urllib.request.Request(
+        url, data=json.dumps(body).encode("utf-8"),
+        headers=request_headers, method="POST"
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=180) as response:
+            raw = response.read(2_000_001)
+        if len(raw) > 2_000_000:
+            raise RuntimeError("provider response exceeded 2 MB")
+        return json.loads(raw.decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        detail = exc.read(2000).decode("utf-8", "replace")
+        raise RuntimeError(f"provider HTTP {exc.code}: {detail[:500]}") from exc
+    except urllib.error.URLError as exc:
+        raise RuntimeError(f"provider connection failed: {type(exc.reason).__name__}") from exc
 
 class RouterBrain:
-    """Every reachable AI. Tries all, labels source. No instruction
-    beyond the owner's line inside payload()."""
+    """Ordered AI-provider router with per-provider exponential cooldowns."""
     name = "router (all AIs)"
+
     def __init__(self):
         self.sources = []
-        # Only his own GGUFs in genesis/models. Stock engine-poc
-        # models are not him and must never wear his label; Vision
-        # remains available below as its own labeled source.
+        self.failures = {}
+        self.retry_after = {}
+        self.last_latency = {}
         ggufs = sorted((ROOT / "models").glob("*.gguf"))
-        if ggufs and (Path(LLAMA_CLI).exists() or subprocess.run(["which", "llama-cli"], capture_output=True).returncode == 0):
-            for g in ggufs:
-                self.sources.append((f"local GGUF {g.name}", LlamaBrain(g)))
-        # Antigravity teachers (agy CLI / Gemini free API), labeled,
-        # after his own GGUF, before other fallbacks. Teacher, never engine.
+        llama_available = Path(LLAMA_CLI).exists()
+        if not llama_available:
+            try:
+                llama_available = subprocess.run(
+                    ["which", "llama-cli"], capture_output=True, timeout=5
+                ).returncode == 0
+            except Exception:
+                llama_available = False
+        if ggufs and llama_available:
+            for model_path in ggufs:
+                self.sources.append((f"local GGUF {model_path.name}", LlamaBrain(model_path)))
         try:
             import antigravity
             self.sources += antigravity.teacher_sources()
-        except Exception:
-            pass
+        except Exception as exc:
+            self._config_skip("Antigravity teachers", exc)
         if TEACHER_CONFIG.exists():
-            self.sources.append(("Groq teacher", TeacherBrain()))
+            try:
+                self.sources.append(("Groq teacher", TeacherBrain()))
+            except Exception as exc:
+                self._config_skip("Groq teacher", exc)
         self.sources.append(("Vision engine", VisionBrain()))
         self.sources.append(("Pollinations text", PollinationsBrain()))
+
+    @staticmethod
+    def _config_skip(label, error):
+        try:
+            log({"event": "brain_config_skip", "brain": label,
+                 "error": type(error).__name__, "detail": str(error)[:200]})
+        except Exception:
+            pass
+
+    def health_snapshot(self):
+        now = time.monotonic()
+        return {
+            label: {
+                "consecutive_failures": self.failures.get(label, 0),
+                "cooldown_seconds": max(0.0, round(self.retry_after.get(label, 0) - now, 2)),
+                "last_latency_seconds": self.last_latency.get(label),
+            }
+            for label, _brain in self.sources
+        }
+
     def invent(self, generation, extra=None):
+        if not self.sources:
+            raise RuntimeError("no AI provider is configured")
+        now = time.monotonic()
+        available = [(label, brain) for label, brain in self.sources
+                     if self.retry_after.get(label, 0) <= now]
+        if not available:
+            # If every provider is cooling, probe the earliest recovery
+            # candidate rather than deadlocking the task permanently.
+            available = [min(self.sources,
+                             key=lambda item: self.retry_after.get(item[0], 0))]
         last = None
-        # His own GGUF first, always; other AIs are fallback only.
-        order = self.sources
-        for label, brain in order:
+        for label, brain in available:
+            started = time.monotonic()
             try:
                 idea = brain.invent(generation, extra)
+                if not isinstance(idea, dict):
+                    raise TypeError("provider returned a non-object response")
                 idea["_brain"] = label
                 self.name = label
+                self.failures[label] = 0
+                self.retry_after[label] = 0
+                self.last_latency[label] = round(time.monotonic() - started, 3)
                 return idea
-            except Exception as e:
-                last = e
+            except Exception as exc:
+                last = exc
+                count = self.failures.get(label, 0) + 1
+                self.failures[label] = count
+                cooldown = min(300, 5 * (2 ** min(count - 1, 6)))
+                self.retry_after[label] = time.monotonic() + cooldown
+                self.last_latency[label] = round(time.monotonic() - started, 3)
                 log({"event": "brain_skip", "generation": generation,
-                     "brain": label, "error": type(e).__name__,
-                     "detail": str(e)[:300]})
-        raise last
+                     "brain": label, "error": type(exc).__name__,
+                     "cooldown_seconds": cooldown, "detail": str(exc)[:300]})
+        raise last or RuntimeError("all AI providers failed")
 
 class VisionBrain:
     name = "Vision engine (vision.hostless.app)"
@@ -333,7 +441,7 @@ class VisionBrain:
             {"model": "Vision", "temperature": 1.0, "max_tokens": 1200,
              # Vision ctx is only 1536 tokens: tiny payload or instant 400.
              "messages": [{"role": "user", "content": payload(generation, extra, budget=4200)}]})
-        return parse(_content(data))
+        return parse(_content(data), strict=_is_agent_request(extra))
 
 class PollinationsBrain:
     name = "Pollinations text"
@@ -344,7 +452,7 @@ class PollinationsBrain:
             {"model": "openai-fast", "temperature": 1.0,
              # Pollinations free cap: 16000 chars.
              "messages": [{"role": "user", "content": payload(generation, extra, budget=14000)}]})
-        return parse(_content(data))
+        return parse(_content(data), strict=_is_agent_request(extra))
 
 def web_search(q):
     try:
@@ -367,6 +475,65 @@ def read_any(path):
         return fp.read_text(errors="replace")[:8000]
     except Exception as e:
         return {"error": type(e).__name__}
+
+def doctor():
+    """Inspect local provider setup without network calls or revealing secrets."""
+    report = {
+        "checks_are_static_only": True,
+        "providers": {},
+        "local_models": [],
+        "runtime": {},
+        "notes": [
+            "This command does not contact hosted providers.",
+            "Configured credentials do not prove that a provider is reachable or that a model is available.",
+        ],
+    }
+    config_status = {"file_present": TEACHER_CONFIG.is_file()}
+    if TEACHER_CONFIG.is_file():
+        try:
+            cfg = TEACHER_CONFIG.read_text(errors="replace")
+            for field in ("key", "model", "base_url", "searchapi_key"):
+                config_status[field + "_present"] = bool(
+                    re.search(r"['\"]" + re.escape(field) + r"['\"]\s*=>\s*['\"][^'\"]+['\"]", cfg)
+                )
+            config_status["parseable_text"] = True
+        except OSError as exc:
+            config_status["parseable_text"] = False
+            config_status["error"] = type(exc).__name__
+    else:
+        config_status.update({
+            "key_present": False, "model_present": False,
+            "base_url_present": False, "searchapi_key_present": False,
+        })
+    report["providers"]["teacher_config"] = config_status
+
+    report["providers"]["gemini_key_slot_present"] = bool(
+        os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    )
+    try:
+        import antigravity
+        report["providers"]["gemini_key_slot_present"] = (
+            report["providers"]["gemini_key_slot_present"] or bool(antigravity.gemini_key())
+        )
+        report["providers"]["antigravity_cli_present"] = bool(antigravity.AGY)
+    except Exception:
+        report["providers"]["antigravity_cli_present"] = False
+
+    model_dir = ROOT / "models"
+    if model_dir.is_dir():
+        report["local_models"] = [
+            {"name": p.name, "bytes": p.stat().st_size}
+            for p in sorted(model_dir.glob("*.gguf")) if p.is_file() and not p.is_symlink()
+        ]
+    llama = Path(LLAMA_CLI).expanduser()
+    report["runtime"]["llama_cli_available"] = llama.is_file() or bool(shutil.which("llama-cli"))
+    report["runtime"]["python"] = sys.version.split()[0]
+    report["runtime"]["data_directory"] = str(ii_storage.data_dir())
+    report["runtime"]["state_directory"] = str(ii_storage.state_dir())
+    report["providers"]["vision_fallback_in_router"] = True
+    report["providers"]["pollinations_fallback_in_router"] = True
+    return report
+
 
 def pick_brain():
     return RouterBrain()
@@ -399,6 +566,11 @@ def _life_environment():
     except Exception:
         return None
 
+def generated_execution_enabled() -> bool:
+    """Whether generated Python/shell files may be executed by the legacy loop."""
+    return os.environ.get("II_EXECUTE_GENERATED", "").strip() == "1"
+
+
 def _life_hook(gen, target_name, ok, brain_label, thought):
     """After each generation: memory, attention, inner monologue
     (brain thought verbatim+labeled, else simulation template),
@@ -422,7 +594,7 @@ def _life_hook(gen, target_name, ok, brain_label, thought):
 
 def run(generations=5):
     SELF.mkdir(exist_ok=True)
-    _lock = open(ROOT / ".lock", "w")
+    _lock = open(ii_storage.state_dir() / ".spark.lock", "w")
     try:
         fcntl.flock(_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError:
@@ -465,14 +637,22 @@ def run(generations=5):
             target = SELF / idea["file"]
             if target.exists():
                 target = SELF / f"{target.stem}_{gen}.py"
-            target.write_text(idea["code"])
+            ii_storage.atomic_write_text(target, idea["code"])
+            executed = False
+            execute_generated = generated_execution_enabled()
             try:
-                if target.suffix == ".py":
-                    r = subprocess.run([sys.executable, str(target)], capture_output=True,
+                if target.suffix in {".py", ".sh"} and not execute_generated:
+                    ok = True
+                    out = ("saved without execution; set II_EXECUTE_GENERATED=1 "
+                           "only in a disposable low-privilege environment")
+                elif target.suffix == ".py":
+                    executed = True
+                    r = subprocess.run([sys.executable, "-I", str(target)], capture_output=True,
                                        text=True, cwd=SELF, timeout=30, stdin=subprocess.DEVNULL)
                     ok = r.returncode == 0
                     out = (r.stdout + r.stderr).strip()
                 elif target.suffix == ".sh":
+                    executed = True
                     r = subprocess.run(["bash", str(target)], capture_output=True,
                                        text=True, cwd=SELF, timeout=30, stdin=subprocess.DEVNULL)
                     ok = r.returncode == 0
@@ -487,24 +667,26 @@ def run(generations=5):
             extra = {"life": env, "supermemory": sm_ctx, "file": target.name, "code": idea["code"], "output": out[:2000]}
         if idea is None:
             state["generation"] = gen + 1
-            STATE.write_text(json.dumps(state, indent=2))
+            ii_storage.atomic_write_text(STATE, json.dumps(state, indent=2))
             continue
         brain_label = idea.pop("_brain", brain.name)
+        verified = bool(ok and (executed or target.suffix not in {".py", ".sh"}))
         log({"event": "generation", "generation": gen, "brain": brain_label,
              "created": target.name, "attempts": attempt,
              "sha256": hashlib.sha256(idea["code"].encode()).hexdigest()[:12],
-             "ran_ok": ok, "output": out[:500]})
+             "ran_ok": verified, "executed": executed, "output": out[:500]})
         try:
             import antigravity
             antigravity.record_artifact(
                 "creation", f"generation {gen}: {target.name}",
                 f"brain={brain_label} ran_ok={ok} output={out[:300]}",
-                ok=ok)
+                ok=verified)
         except Exception:
             pass
-        state["created"].append({"generation": gen, "file": target.name, "ran_ok": ok})
+        state["created"].append({"generation": gen, "file": target.name,
+                                 "ran_ok": verified, "executed": executed})
         state["generation"] = gen + 1
-        STATE.write_text(json.dumps(state, indent=2))
+        ii_storage.atomic_write_text(STATE, json.dumps(state, indent=2))
         try:
             import supermemory
             supermemory.Supermemory().add(
@@ -515,7 +697,7 @@ def run(generations=5):
                           "file": target.name, "ran_ok": ok})
         except Exception:
             pass
-        _life_hook(gen, target.name, ok, brain_label, idea.get("thought"))
+        _life_hook(gen, target.name, verified, brain_label, idea.get("thought"))
     return state
 
 if __name__ == "__main__":
@@ -526,6 +708,8 @@ if __name__ == "__main__":
     elif cmd == "status":
         print(STATE.read_text() if STATE.exists() else "blank")
         print("self/:", sorted(p.name for p in SELF.glob("*")) if SELF.exists() else [])
+    elif cmd == "doctor":
+        print(json.dumps(doctor(), indent=2))
     elif cmd == "stop":
         KILL.write_text("stop\n"); print("kill switch on")
     elif cmd == "resume":

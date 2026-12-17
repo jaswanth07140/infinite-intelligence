@@ -1,1 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local models and credentials
+/models/
 gemini-key.txt
+.env
+.env.*
+!.env.example
+
+# Private runtime state (migrated to ~/.local/share and ~/.local/state)
+/KILL
+/*.lock
+/state.json
+/provenance.jsonl
+/life_state.json
+/lifetime_memory.json
+/developmental_log.jsonl
+/day_log.jsonl
+/monologue.jsonl
+/dreams.jsonl
+/attention.jsonl
+/self_model.jsonl
+/school_state.json
+/learning_log.jsonl
+/supermemory_store.json
+/antigravity_artifacts.jsonl
+/antigravity_automations.json
+/eval_results.jsonl
+/report_card.md
+/brain_index.json
+/wiki_cache/
+/self/

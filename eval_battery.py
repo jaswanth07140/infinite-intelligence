@@ -43,10 +43,13 @@ import urllib.request
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
 QUESTIONS_PATH = ROOT / "eval_questions.json"
-RESULTS_PATH = ROOT / "eval_results.jsonl"
+RESULTS_PATH = ii_storage.private_file(
+    "eval_results.jsonl", area="state", legacy=ROOT / "eval_results.jsonl"
+)
 GGUF_PATH = ROOT / "models" / "infinite-code-7b.gguf"
 LLAMA_CLI = next((str(c) for c in [Path.home() / "llama.cpp/current/llama-cli",
                                    Path.home() / "bin/llama-cli"] if c.exists()),
@@ -76,7 +79,10 @@ def extract_code(answer):
     return answer.strip()
 
 
-def score_code_test(answer, check):
+def score_code_test(answer, check, allow_execution=False):
+    if not allow_execution:
+        return False, ("skipped: model code execution is disabled; use "
+                       "--allow-code-execution only in a disposable low-privilege environment")
     code = extract_code(answer)
     if not code:
         return False, "no code in answer"
@@ -95,11 +101,11 @@ def score_code_test(answer, check):
     return False, "code failed: " + (tail[-1][:200] if tail else f"exit {r.returncode}")
 
 
-def score(answer, check):
-    """Return (passed, detail). answer is already clean_answer()-ed."""
+def score(answer, check, allow_code_execution=False):
+    """Return (passed, detail). Code execution is opt-in and isolated by the caller."""
     kind = check["type"]
     if kind == "code_test":
-        return score_code_test(answer, check)
+        return score_code_test(answer, check, allow_execution=allow_code_execution)
     if kind == "numeric":
         nums = re.findall(r"-?\d+(?:\.\d+)?", answer.replace(",", ""))
         if not nums:
@@ -289,7 +295,10 @@ def run_brain(brain, questions, args, run_id, out_fh):
         if error:
             ok, detail = False, error
         else:
-            ok, detail = score(answer, q["check"])
+            ok, detail = score(
+                answer, q["check"],
+                allow_code_execution=getattr(args, "allow_code_execution", False),
+            )
         passed += ok
         print(f"{'PASS' if ok else 'FAIL'}  {q['id']:<26} {latency:6.1f}s  {detail}")
         if not ok and answer:
@@ -313,8 +322,11 @@ def dry_run(questions):
     nonsense answer must fail. No brain is called."""
     failures = 0
     for q in questions:
-        ok, detail = score(clean_answer(q["dry_run_answer"]), q["check"])
-        bad_ok, _ = score("zzz", q["check"])
+        # The fixed in-repository scorer fixture is trusted test code; it is
+        # the only path that automatically executes the code question examples.
+        ok, detail = score(clean_answer(q["dry_run_answer"]), q["check"],
+                           allow_code_execution=True)
+        bad_ok, _ = score("zzz", q["check"], allow_code_execution=True)
         status = "OK  " if ok and not bad_ok else "BAD "
         failures += not (ok and not bad_ok)
         print(f"{status} {q['id']:<26} correct->{ok} nonsense->{bad_ok}  {detail}")
@@ -328,6 +340,8 @@ def main():
                     help="which brain to evaluate (required unless --dry-run)")
     ap.add_argument("--dry-run", action="store_true",
                     help="scorer unit check only; calls no brain")
+    ap.add_argument("--allow-code-execution", action="store_true",
+                    help="execute model-generated code checks; use only inside a disposable low-privilege VM/container")
     ap.add_argument("--questions", default=str(QUESTIONS_PATH))
     ap.add_argument("--out", default=str(RESULTS_PATH),
                     help="results JSONL (appended to; see --overwrite)")
