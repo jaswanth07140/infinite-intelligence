@@ -316,7 +316,7 @@ def judge(code, tests, banned, allow_execution=None):
     for t in tests:
         runner = code + "\n" + t + "\nprint('PASS')\n"
         try:
-            r = subprocess.run([sys.executable, "-c", runner],
+            r = subprocess.run([sys.executable, "-I", "-c", runner],
                                capture_output=True, text=True, timeout=20)
             if r.returncode == 0 and "PASS" in r.stdout:
                 passed += 1
