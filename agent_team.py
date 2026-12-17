@@ -149,7 +149,11 @@ class TeamBrain:
 
     @staticmethod
     def _approved(verdict: str) -> bool:
-        return verdict.lstrip().casefold().startswith("approve:")
+        # Provider attribution is prepended to findings for auditability.
+        clean = verdict.strip()
+        if clean.startswith("[provider:") and "]" in clean:
+            clean = clean.split("]", 1)[1].lstrip()
+        return clean.casefold().startswith("approve:")
 
     def invent(self, generation: int, extra: dict[str, Any] | None = None) -> dict[str, Any]:
         context = dict(extra or {})
