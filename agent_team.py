@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Role-specialized planning and review around the Infinite Intelligence agent.
 
-This is a multi-pass workflow, not a claim that each role is a separate model.
-Roles may be served by the same configured provider through the normal router.
+Roles use different configured provider starting points when multiple providers are
+available, with normal fallback. If only one provider is configured, roles are
+separate reasoning passes from that same model.
 """
 from __future__ import annotations
 
@@ -26,6 +27,7 @@ class TeamBrain:
             raise RuntimeError("no AI provider is configured")
         self.max_revision_attempts = max_revision_attempts
         self.findings: dict[str, str] = {}
+        self.role_sources: dict[str, str] = {}
         self._prepared = False
         self.last_review = ""
 
@@ -44,13 +46,17 @@ class TeamBrain:
             return value
         return str(value)[:limit]
 
+    def _provider_count(self) -> int:
+        return max(1, int(getattr(self.brain, "provider_count", 1) or 1))
+
     def _ask_text(self, role: str, instructions: str, context: dict[str, Any],
-                  generation: int) -> str:
+                  generation: int, provider_slot: int = 0) -> str:
         """Ask a role for a text-only finding; never execute its proposed tools."""
         payload = {
             "agent_goal": self.goal,
             "agent_team_mode": True,
             "agent_team_role": role,
+            "agent_provider_index": provider_slot % self._provider_count(),
             "agent_role_instructions": instructions,
             "agent_team_context": self._compact(context),
             "agent_response_format": {
@@ -69,7 +75,9 @@ class TeamBrain:
         finding = response["done"].strip()
         if not finding:
             raise RuntimeError(f"{role} role returned an empty finding")
-        return finding[:5000]
+        source = str(response.get("_brain") or getattr(self.brain, "name", "configured provider"))
+        self.role_sources[role] = source
+        return f"[provider: {source}] {finding[:4800]}"
 
     def _prepare(self, context: dict[str, Any], generation: int) -> None:
         roles = [
@@ -92,7 +100,8 @@ class TeamBrain:
         ]
         for offset, (role, instructions) in enumerate(roles):
             self.findings[role] = self._ask_text(
-                role, instructions, context, generation + offset
+                role, instructions, context, generation + offset,
+                provider_slot=offset,
             )
         self._prepared = True
 
@@ -135,6 +144,7 @@ class TeamBrain:
             instructions + " Begin the finding with exactly APPROVE: or REJECT:.",
             review_context,
             generation,
+            provider_slot=3 if not is_completion else 4,
         )
 
     @staticmethod
@@ -153,6 +163,7 @@ class TeamBrain:
             coordinator_context = dict(context)
             coordinator_context.update({
                 "agent_team_findings": self.findings,
+                "agent_provider_index": 0,
                 "agent_team_reviewer_feedback": feedback,
                 "agent_team_instructions": (
                     "You are the execution coordinator. Use the strategist, domain "
