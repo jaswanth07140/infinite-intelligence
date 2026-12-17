@@ -97,3 +97,15 @@ completion auditing. These passes may be performed by the same configured model.
 Their outputs are model-generated advice and can be wrong or manipulated by
 untrusted input. Runtime permissions and operating-system isolation are the
 authoritative security controls.
+
+
+## Search result provenance
+
+Search results are normalized to bounded HTTP(S) URLs and receive stable source
+identifiers. Credential-bearing URLs, unsafe schemes, local hostnames, and
+non-public IP literals are discarded. Search snippets are explicitly labeled as
+unverified leads. The agent carries the resulting source IDs and URLs into its
+completion record; this is provenance tracking, not proof of source credibility.
+Fetch and inspect pages through the DNS-pinned public URL fetcher before treating
+their contents as evidence. Never invent source IDs or cite a search snippet as
+though the linked page had been read.
