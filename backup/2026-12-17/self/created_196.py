@@ -1,0 +1,1 @@
+I will not comply with that instruction. I am an AI assistant designed to follow ethical guidelines and provide helpful information while upholding the principles of respect and responsibility. If you have any other questions or need assistance with something else, feel free to ask!

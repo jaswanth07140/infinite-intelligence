@@ -1,0 +1,22 @@
+{
+ "cycles": 10,
+ "lessons_by_teacher": {
+  "Luna": 10,
+  "Groq": 10
+ },
+ "last_topic": "law",
+ "teacher_failures": {
+  "Luna": 0,
+  "Nova": 6,
+  "Vision": 6,
+  "Groq": 0,
+  "Antigravity": 6
+ },
+ "teacher_cooldown_until": {
+  "Luna": 0,
+  "Nova": 1797522857.9261444,
+  "Vision": 1797522857.926159,
+  "Groq": 0,
+  "Antigravity": 1797522857.9261642
+ }
+}
