@@ -52,8 +52,11 @@ of the operating-system account running the program. This is **not a sandbox**.
 The workspace setting does not confine shell commands. Use a dedicated low-privilege
 account or a disposable virtual machine/container for trusted tasks.
 
-Team mode is a multi-pass workflow. The configured provider can serve every role;
-it is not a collection of independently trained models. Reviewer and auditor results
+Team mode runs strategist, specialist, and quality roles before the coordinator,
+then reviews actions and audits completion. When several providers are configured,
+each role starts from a different provider in the router and can fall back if it fails.
+With one available provider, roles are separate reasoning passes from that same model.
+Provider attribution is retained in the team findings. Reviewer and auditor results
 are helpful quality checks, not hard security boundaries.
 
 ## Provider router and Genesis
@@ -94,8 +97,9 @@ must be reviewed separately before the repository is considered private or sanit
   procedural memory plus attention, sleep, and self-model records. It is not conscious
   or sentient.
 - `school.py`: a PreK-to-Grade-12 curriculum and report-card workflow.
-- `supermemory.py`: local hybrid retrieval using hashed lexical vectors, entity links,
-  recency, and memory strength. It is a Supermemory-style local implementation unless
+- `supermemory.py`: local hybrid retrieval with an inverted index, BM25 term ranking,
+  hashed-vector similarity, graph links, phrase matching, recency, pinned memories,
+  metadata filters, and optional diversity ranking. It is a Supermemory-style local implementation unless
   the optional hosted API is configured.
 
 ```bash
