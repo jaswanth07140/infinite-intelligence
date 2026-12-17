@@ -112,14 +112,27 @@ class Supermemory:
         postings = defaultdict(list)
         document_frequency = Counter()
         total_length = 0
+        tag_document_frequency = defaultdict(Counter)
+        tag_document_count = Counter()
+        tag_total_length = Counter()
+        graph_neighbors = defaultdict(dict)
+        for edge, weight in self.data["edges"].items():
+            left, separator, right = edge.partition("|")
+            if separator:
+                graph_neighbors[left][right] = int(weight)
+                graph_neighbors[right][left] = int(weight)
         for index, memory in enumerate(self.data["memories"]):
             content = str(memory.get("content", ""))
             term_counts = Counter(tokens(content))
             for term in term_counts:
                 postings[term].append(index)
             document_frequency.update(term_counts.keys())
+            tag = memory.get("containerTag", DEFAULT_TAG)
+            tag_document_frequency[tag].update(term_counts.keys())
+            tag_document_count[tag] += 1
             length = sum(term_counts.values())
             total_length += length
+            tag_total_length[tag] += length
             docs.append({
                 "memory": memory,
                 "terms": term_counts,
@@ -133,6 +146,14 @@ class Supermemory:
             "postings": dict(postings),
             "df": dict(document_frequency),
             "avgdl": total_length / max(1, len(docs)),
+            "tag_df": {tag: dict(counts) for tag, counts in tag_document_frequency.items()},
+            "tag_count": dict(tag_document_count),
+            "tag_avgdl": {
+                tag: tag_total_length[tag] / max(1, tag_document_count[tag])
+                for tag in tag_document_count
+            },
+            "neighbors": {entity: dict(neighbors)
+                          for entity, neighbors in graph_neighbors.items()},
         }
         return self._search_index
 
@@ -289,8 +310,9 @@ class Supermemory:
         query_norm = unicodedata.normalize("NFKC", query).casefold().strip()
         query_entities = set(entities(query)) | query_set
         now = time.time()
-        count = len(docs)
-        avgdl = max(1.0, index["avgdl"])
+        count = max(1, index["tag_count"].get(tag, 0))
+        avgdl = max(1.0, index["tag_avgdl"].get(tag, 1.0))
+        tag_df = index["tag_df"].get(tag, {})
 
         # Inverted-index candidate retrieval avoids embedding every memory.
         candidate_ids = set()
@@ -302,7 +324,7 @@ class Supermemory:
         scored = []
         k1, b = 1.5, 0.75
         qvector = self._embed(query, {
-            term: math.log(1.0 + count / max(1, index["df"].get(term, 0)))
+            term: math.log(1.0 + count / max(1, tag_df.get(term, 0)))
             for term in query_set
         })
         for doc_id in candidate_ids:
@@ -329,7 +351,7 @@ class Supermemory:
                 frequency = terms.get(term, 0)
                 if not frequency:
                     continue
-                df = index["df"].get(term, 0)
+                df = tag_df.get(term, 0)
                 inverse = math.log(1.0 + (count - df + 0.5) / (df + 0.5))
                 denominator = frequency + k1 * (
                     1.0 - b + b * doc["length"] / avgdl
@@ -337,7 +359,7 @@ class Supermemory:
                 bm25 += inverse * frequency * (k1 + 1.0) / denominator
 
             vector = self._embed(memory.get("content", ""), {
-                term: math.log(1.0 + count / max(1, index["df"].get(term, 0)))
+                term: math.log(1.0 + count / max(1, tag_df.get(term, 0)))
                 for term in query_set
             })
             cosine = sum(left * right for left, right in zip(qvector, vector))
@@ -345,13 +367,10 @@ class Supermemory:
             phrase = 1.0 if query_norm in doc["normalized"] else 0.0
             direct_entities = len(query_entities & doc["entities"])
             graph = direct_entities * 0.3
+            neighbors = index["neighbors"]
             for entity in query_entities:
-                for key, weight in self.data["edges"].items():
-                    left, separator, right = key.partition("|")
-                    if not separator:
-                        continue
-                    neighbor = right if left == entity else left if right == entity else None
-                    if neighbor and neighbor in doc["entities"] and neighbor not in query_entities:
+                for neighbor, weight in neighbors.get(entity, {}).items():
+                    if neighbor in doc["entities"] and neighbor not in query_entities:
                         graph += min(int(weight), 5) * 0.025
 
             age_days = max(0.0, (now - float(memory.get("updated", now))) / 86400.0)
