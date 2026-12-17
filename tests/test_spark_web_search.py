@@ -23,6 +23,7 @@ class WebSearchTests(unittest.TestCase):
                         "title": "C++ guide", "link": "https://example.com",
                         "snippet": "A guide about C++"
                     }]}).encode()
+                    return payload if size < 0 else payload[:size]
             with patch.object(spark, "TEACHER_CONFIG", cfg), \
                  patch("urllib.request.urlopen", return_value=Response()) as urlopen:
                 result = spark.web_search("C++ & Unicode café")
