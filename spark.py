@@ -13,6 +13,7 @@ Only KILL file / `stop` and the log remain.
 """
 import fcntl, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.request, urllib.error
 from pathlib import Path
+import urllib.parse
 import ii_storage
 
 ROOT = Path(__file__).resolve().parent
@@ -472,7 +473,7 @@ def web_search(q):
     try:
         cfg = TEACHER_CONFIG.read_text()
         key = re.search(r"'searchapi_key'\s*=>\s*'([^']+)'", cfg).group(1)
-        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.request.quote(q)
+        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.parse.quote(q,safe='')
         req = urllib.request.Request(url, headers={"Authorization": "Bearer " + key,
                                                    "User-Agent": "Mozilla/5.0"})
         data = json.loads(urllib.request.urlopen(req, timeout=60).read())
