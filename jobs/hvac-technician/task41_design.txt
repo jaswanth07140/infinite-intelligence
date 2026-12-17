@@ -1,0 +1,10 @@
+Assigned by Owner (task #41, job: HVAC Technician):
+"Hey, as my hvac technician, got a job for you: size it up, do the calculations, and draw me the plan."
+Done by Infinite Intelligence on his own computer. Kind: real design + calculation.
+---
+HVAC Technician shift 41 design
+length=4 width=2 height=3
+area_m2=8 volume_m3=24 design_load_kg=1200 beams=3
+safety: load per beam=400.0 kg, within 600 kg rating: True
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect x="20" y="20" width="200" height="100" fill="none" stroke="black"/><text x="20" y="290">HVAC Technician: 4m x 2m, area 8 m2</text></svg>

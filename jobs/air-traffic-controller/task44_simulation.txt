@@ -1,0 +1,7 @@
+Assigned by Owner (task #44, job: Air Traffic Controller):
+"Please, as my air traffic controller, can you run this simulation/plan for me and check the physics/numbers yourself?"
+Done by Infinite Intelligence on his own computer. Kind: real simulation.
+---
+Air Traffic Controller shift 44 simulation (on his computer)
+v0=60 angle=60
+flight_time_s=10.59 distance_m=317.8 peak_height_m=137.6

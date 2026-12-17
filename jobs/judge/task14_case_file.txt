@@ -1,0 +1,13 @@
+Assigned by Owner (task #14, job: Judge):
+"Please, as my judge, i need you on this case — go through the evidence and tell me if we proceed or investigate more."
+Done by Infinite Intelligence on his own computer. Kind: simulated case work.
+---
+Judge shift 14 case file (simulated case)
+facts:
+- alibi verified
+- camera footage clear
+- weapon recovered
+- witness saw suspect
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

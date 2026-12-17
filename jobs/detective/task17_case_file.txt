@@ -1,0 +1,13 @@
+Assigned by Owner (task #17, job: Detective):
+"Hi — as my detective, i need you on this case — go through the evidence and tell me if we proceed or investigate more."
+Done by Infinite Intelligence on his own computer. Kind: simulated case work.
+---
+Detective shift 17 case file (simulated case)
+facts:
+- no motive found
+- camera footage clear
+- alibi verified
+- weapon recovered
+strong_evidence=2
+decision=investigate more
+chain_of_custody: logged, sealed, signed

@@ -1,0 +1,5 @@
+Dentist shift 2 -- SIMULATED case on his computer (no real patient)
+weight_kg=62 dose_per_kg=15 calculated_dose_mg=930 given_mg=930 max_mg=1000
+vitals={'hr': 103, 'bp_sys': 106, 'temp_c': 38.7, 'spo2': 92}
+flags=['tachycardia', 'fever', 'low oxygen']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

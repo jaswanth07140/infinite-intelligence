@@ -1,0 +1,10 @@
+Assigned by Owner (task #40, job: Welder):
+"as my welder, got a job for you: size it up, do the calculations, and draw me the plan."
+Done by Infinite Intelligence on his own computer. Kind: real design + calculation.
+---
+Welder shift 40 design
+length=6 width=3 height=2.5
+area_m2=18 volume_m3=45.0 design_load_kg=2700 beams=4
+safety: load per beam=675.0 kg, within 600 kg rating: False
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect x="20" y="20" width="300" height="150" fill="none" stroke="black"/><text x="20" y="290">Welder: 6m x 3m, area 18 m2</text></svg>

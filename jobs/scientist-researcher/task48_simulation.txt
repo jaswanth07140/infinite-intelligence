@@ -1,0 +1,7 @@
+Assigned by Owner (task #48, job: Scientist (Researcher)):
+"Quick one: as my scientist (researcher), can you run this simulation/plan for me and check the physics/numbers yourself?"
+Done by Infinite Intelligence on his own computer. Kind: real simulation.
+---
+Scientist (Researcher) shift 48 simulation (on his computer)
+v0=100 angle=30
+flight_time_s=10.19 distance_m=882.8 peak_height_m=127.4

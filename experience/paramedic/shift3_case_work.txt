@@ -1,0 +1,5 @@
+Paramedic shift 3 -- SIMULATED case on his computer (no real patient)
+weight_kg=78 dose_per_kg=10 calculated_dose_mg=780 given_mg=780 max_mg=1000
+vitals={'hr': 104, 'bp_sys': 128, 'temp_c': 38.2, 'spo2': 94}
+flags=['tachycardia', 'fever', 'low oxygen']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

@@ -1,0 +1,9 @@
+Assigned by Owner (task #22, job: Public Health Worker):
+"Hi — as my public health worker, urgent one for you: work this incident file, log everything properly, and give me your decision."
+Done by Infinite Intelligence on his own computer. Kind: simulated clinical work.
+---
+Public Health Worker shift 22 -- SIMULATED case on his computer (no real patient)
+weight_kg=55 dose_per_kg=5 calculated_dose_mg=275 given_mg=275 max_mg=1000
+vitals={'hr': 68, 'bp_sys': 131, 'temp_c': 37.4, 'spo2': 92}
+flags=['low oxygen']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

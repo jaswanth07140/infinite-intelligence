@@ -1,0 +1,9 @@
+Assigned by Owner (task #21, job: Social Worker):
+"Hey, as my social worker, urgent one for you: work this incident file, log everything properly, and give me your decision."
+Done by Infinite Intelligence on his own computer. Kind: simulated clinical work.
+---
+Social Worker shift 21 -- SIMULATED case on his computer (no real patient)
+weight_kg=62 dose_per_kg=10 calculated_dose_mg=620 given_mg=620 max_mg=1000
+vitals={'hr': 77, 'bp_sys': 146, 'temp_c': 36.5, 'spo2': 95}
+flags=['hypertension']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

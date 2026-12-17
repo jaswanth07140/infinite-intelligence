@@ -1,0 +1,15 @@
+Assigned by Owner (task #66, job: Salesperson):
+"Hey, as my salesperson, can you do my books for the last 6 months and tell me the profit and margin?"
+Done by Infinite Intelligence on his own computer. Kind: real bookkeeping.
+---
+Salesperson shift 66 ledger
+month1: revenue=3111 expenses=383 net=2728
+month2: revenue=3408 expenses=375 net=3033
+month3: revenue=1923 expenses=1294 net=629
+month4: revenue=1005 expenses=1923 net=-918
+month5: revenue=3928 expenses=1134 net=2794
+month6: revenue=2103 expenses=1990 net=113
+total_revenue=15478
+total_expenses=7099
+profit=8379
+margin_pct=54.1

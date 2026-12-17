@@ -1,0 +1,13 @@
+Assigned by Owner (task #19, job: Firefighter):
+"Please, as my firefighter, urgent one for you: work this incident file, log everything properly, and give me your decision."
+Done by Infinite Intelligence on his own computer. Kind: simulated case work.
+---
+Firefighter shift 19 case file (simulated case)
+facts:
+- alibi verified
+- witness saw suspect
+- camera footage clear
+- weapon recovered
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

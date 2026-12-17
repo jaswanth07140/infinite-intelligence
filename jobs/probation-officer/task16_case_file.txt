@@ -1,0 +1,13 @@
+Assigned by Owner (task #16, job: Probation Officer):
+"Hey, as my probation officer, i need you on this case — go through the evidence and tell me if we proceed or investigate more."
+Done by Infinite Intelligence on his own computer. Kind: simulated case work.
+---
+Probation Officer shift 16 case file (simulated case)
+facts:
+- camera footage clear
+- alibi verified
+- weapon recovered
+- witness saw suspect
+strong_evidence=3
+decision=proceed
+chain_of_custody: logged, sealed, signed

@@ -1,0 +1,5 @@
+Psychologist shift 3 -- SIMULATED case on his computer (no real patient)
+weight_kg=70 dose_per_kg=10 calculated_dose_mg=700 given_mg=700 max_mg=1000
+vitals={'hr': 74, 'bp_sys': 121, 'temp_c': 39.1, 'spo2': 97}
+flags=['fever']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

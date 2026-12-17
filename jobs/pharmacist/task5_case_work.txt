@@ -1,0 +1,9 @@
+Assigned by Owner (task #5, job: Pharmacist):
+"as my pharmacist, hey, I have a patient case for you — can you work through the dosing and vitals and write up the plan?"
+Done by Infinite Intelligence on his own computer. Kind: simulated clinical work.
+---
+Pharmacist shift 5 -- SIMULATED case on his computer (no real patient)
+weight_kg=70 dose_per_kg=15 calculated_dose_mg=1050 given_mg=1000 max_mg=1000
+vitals={'hr': 107, 'bp_sys': 123, 'temp_c': 39.4, 'spo2': 96}
+flags=['tachycardia', 'fever']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

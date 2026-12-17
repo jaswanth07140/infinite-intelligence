@@ -1,0 +1,9 @@
+Assigned by Owner (task #7, job: Paramedic):
+"Hi — as my paramedic, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan."
+Done by Infinite Intelligence on his own computer. Kind: simulated clinical work.
+---
+Paramedic shift 7 -- SIMULATED case on his computer (no real patient)
+weight_kg=55 dose_per_kg=10 calculated_dose_mg=550 given_mg=550 max_mg=1000
+vitals={'hr': 94, 'bp_sys': 133, 'temp_c': 39.3, 'spo2': 100}
+flags=['fever']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

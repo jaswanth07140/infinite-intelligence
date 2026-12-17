@@ -1,0 +1,13 @@
+Assigned by Owner (task #70, job: Chef):
+"as my chef, plan this production run for me — quantities scaled, totals checked, hygiene covered."
+Done by Infinite Intelligence on his own computer. Kind: real production planning.
+---
+Chef shift 70 production plan
+servings=4
+flour_g=240
+sugar_g=60
+eggs=2
+milk_ml=200
+total_kcal=1364
+kcal_per_serving=341
+hygiene: hands washed, surfaces sanitised, allergens labeled

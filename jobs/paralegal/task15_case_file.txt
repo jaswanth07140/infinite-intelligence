@@ -1,0 +1,13 @@
+Assigned by Owner (task #15, job: Paralegal):
+"as my paralegal, i need you on this case — go through the evidence and tell me if we proceed or investigate more."
+Done by Infinite Intelligence on his own computer. Kind: simulated case work.
+---
+Paralegal shift 15 case file (simulated case)
+facts:
+- camera footage clear
+- witness saw suspect
+- alibi verified
+- no motive found
+strong_evidence=2
+decision=investigate more
+chain_of_custody: logged, sealed, signed

@@ -1,0 +1,9 @@
+Assigned by Owner (task #9, job: Psychologist):
+"Please, as my psychologist, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan."
+Done by Infinite Intelligence on his own computer. Kind: simulated clinical work.
+---
+Psychologist shift 9 -- SIMULATED case on his computer (no real patient)
+weight_kg=78 dose_per_kg=5 calculated_dose_mg=390 given_mg=390 max_mg=1000
+vitals={'hr': 83, 'bp_sys': 113, 'temp_c': 37.7, 'spo2': 94}
+flags=['low oxygen']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

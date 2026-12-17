@@ -1,0 +1,323 @@
+{
+ "tracks": {
+  "Agriculture & Food Science": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Allied Health & Wellness": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Anthropology": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Architecture": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Art & Design": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Arts & Media": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Astronomy & Space Science": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Biology": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Business & Finance": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Business & Management": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Chemistry": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Communications & Media": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Computer Science": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Computing & Data": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Criminal Justice": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Earth Science & Geology": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Economics": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Education": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Education & Communication": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Engineering": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Engineering & Design": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Finance & Accounting": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Geography & Environment": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "History": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Languages & Linguistics": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Law": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Law & Justice": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Literature & Writing": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Materials Science": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Mathematics": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Medicine & Clinical Care": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Medicine & Health": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Music & Performing Arts": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Neuroscience": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Philosophy": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Physics": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Political Science": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Psychology": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Public Health & Social Work": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Public Safety & Community Service": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Religious Studies": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Services, Food & Sport": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Skilled Trades": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Sociology": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Statistics & Data Science": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 10,
+   "mastered": true
+  },
+  "Transport, Land & Research": {
+   "attempts": 1,
+   "last_score": 100,
+   "questions": 12,
+   "mastered": true
+  },
+  "Code \u00b7 sort": {
+   "attempts": 1,
+   "last_score": 100,
+   "mastered": true
+  },
+  "Code \u00b7 fib": {
+   "attempts": 1,
+   "last_score": 100,
+   "mastered": true
+  },
+  "Code \u00b7 palindrome": {
+   "attempts": 1,
+   "last_score": 100,
+   "mastered": true
+  },
+  "Code \u00b7 gcd": {
+   "attempts": 1,
+   "last_score": 100,
+   "mastered": true
+  },
+  "Code \u00b7 primes": {
+   "attempts": 1,
+   "last_score": 100,
+   "mastered": true
+  },
+  "Code \u00b7 binary_search": {
+   "attempts": 1,
+   "last_score": 100,
+   "mastered": true
+  },
+  "Code \u00b7 roman": {
+   "attempts": 1,
+   "last_score": 100,
+   "mastered": true
+  },
+  "Code \u00b7 wordcount": {
+   "attempts": 1,
+   "last_score": 100,
+   "mastered": true
+  }
+ },
+ "checks_taken": 54,
+ "retakes": 0,
+ "started": "2026-12-17T13:45:21"
+}

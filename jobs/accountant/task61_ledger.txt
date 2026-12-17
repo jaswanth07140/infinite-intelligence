@@ -1,0 +1,15 @@
+Assigned by Owner (task #61, job: Accountant):
+"Hey, as my accountant, can you do my books for the last 6 months and tell me the profit and margin?"
+Done by Infinite Intelligence on his own computer. Kind: real bookkeeping.
+---
+Accountant shift 61 ledger
+month1: revenue=875 expenses=1580 net=-705
+month2: revenue=1837 expenses=1239 net=598
+month3: revenue=1429 expenses=822 net=607
+month4: revenue=1355 expenses=1478 net=-123
+month5: revenue=3310 expenses=761 net=2549
+month6: revenue=1749 expenses=1228 net=521
+total_revenue=10555
+total_expenses=7108
+profit=3447
+margin_pct=32.7

@@ -1,0 +1,3208 @@
+{
+ "next_id": 74,
+ "tasks": [
+  {
+   "id": 1,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my doctor (physician), I have a patient case for you \u2014 can you work through the dosing and vitals and write up the plan?",
+   "career": "Doctor (Physician)",
+   "family": "Medicine & Clinical Care",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/doctor-physician/task1_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/doctor-physician/task1_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #1"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my surgeon, I have a patient case for you \u2014 can you work through the dosing and vitals and write up the plan?",
+   "career": "Surgeon",
+   "family": "Medicine & Clinical Care",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/surgeon/task2_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/surgeon/task2_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #2"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my nurse, I have a patient case for you \u2014 can you work through the dosing and vitals and write up the plan?",
+   "career": "Nurse",
+   "family": "Medicine & Clinical Care",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/nurse/task3_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/nurse/task3_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #3"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "assigned_by": "Owner",
+   "ask": "Please, as my dentist, I have a patient case for you \u2014 can you work through the dosing and vitals and write up the plan?",
+   "career": "Dentist",
+   "family": "Medicine & Clinical Care",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/dentist/task4_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/dentist/task4_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #4"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "assigned_by": "Owner",
+   "ask": "as my pharmacist, I have a patient case for you \u2014 can you work through the dosing and vitals and write up the plan?",
+   "career": "Pharmacist",
+   "family": "Medicine & Clinical Care",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/pharmacist/task5_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/pharmacist/task5_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #5"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my veterinarian, I have a patient case for you \u2014 can you work through the dosing and vitals and write up the plan?",
+   "career": "Veterinarian",
+   "family": "Medicine & Clinical Care",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/veterinarian/task6_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/veterinarian/task6_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #6"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my paramedic, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan.",
+   "career": "Paramedic",
+   "family": "Allied Health & Wellness",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/paramedic/task7_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/paramedic/task7_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #7"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my physical therapist, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan.",
+   "career": "Physical Therapist",
+   "family": "Allied Health & Wellness",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/physical-therapist/task8_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/physical-therapist/task8_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #8"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "assigned_by": "Owner",
+   "ask": "Please, as my psychologist, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan.",
+   "career": "Psychologist",
+   "family": "Allied Health & Wellness",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/psychologist/task9_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/psychologist/task9_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #9"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "assigned_by": "Owner",
+   "ask": "as my medical laboratory scientist, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan.",
+   "career": "Medical Laboratory Scientist",
+   "family": "Allied Health & Wellness",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/medical-laboratory-scientist/task10_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/medical-laboratory-scientist/task10_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #10"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my radiologist, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan.",
+   "career": "Radiologist",
+   "family": "Allied Health & Wellness",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/radiologist/task11_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/radiologist/task11_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #11"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my dietitian, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan.",
+   "career": "Dietitian",
+   "family": "Allied Health & Wellness",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/dietitian/task12_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:33",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/dietitian/task12_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #12"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my lawyer, i need you on this case \u2014 go through the evidence and tell me if we proceed or investigate more.",
+   "career": "Lawyer",
+   "family": "Law & Justice",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/lawyer/task13_case_file.txt",
+   "kind": "simulated case work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "evidence counted right",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "decision follows evidence",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "custody logged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/lawyer/task13_case_file.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #13"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "assigned_by": "Owner",
+   "ask": "Please, as my judge, i need you on this case \u2014 go through the evidence and tell me if we proceed or investigate more.",
+   "career": "Judge",
+   "family": "Law & Justice",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/judge/task14_case_file.txt",
+   "kind": "simulated case work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "evidence counted right",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "decision follows evidence",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "custody logged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/judge/task14_case_file.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #14"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "assigned_by": "Owner",
+   "ask": "as my paralegal, i need you on this case \u2014 go through the evidence and tell me if we proceed or investigate more.",
+   "career": "Paralegal",
+   "family": "Law & Justice",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/paralegal/task15_case_file.txt",
+   "kind": "simulated case work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "evidence counted right",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "decision follows evidence",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "custody logged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/paralegal/task15_case_file.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #15"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my probation officer, i need you on this case \u2014 go through the evidence and tell me if we proceed or investigate more.",
+   "career": "Probation Officer",
+   "family": "Law & Justice",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/probation-officer/task16_case_file.txt",
+   "kind": "simulated case work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "evidence counted right",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "decision follows evidence",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "custody logged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/probation-officer/task16_case_file.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #16"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my detective, i need you on this case \u2014 go through the evidence and tell me if we proceed or investigate more.",
+   "career": "Detective",
+   "family": "Law & Justice",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/detective/task17_case_file.txt",
+   "kind": "simulated case work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "evidence counted right",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "decision follows evidence",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "custody logged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/detective/task17_case_file.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #17"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my police officer, i need you on this case \u2014 go through the evidence and tell me if we proceed or investigate more.",
+   "career": "Police Officer",
+   "family": "Law & Justice",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/police-officer/task18_case_file.txt",
+   "kind": "simulated case work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "evidence counted right",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "decision follows evidence",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "custody logged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/police-officer/task18_case_file.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #18"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "assigned_by": "Owner",
+   "ask": "Please, as my firefighter, urgent one for you: work this incident file, log everything properly, and give me your decision.",
+   "career": "Firefighter",
+   "family": "Public Safety & Community Service",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/firefighter/task19_case_file.txt",
+   "kind": "simulated case work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "evidence counted right",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "decision follows evidence",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "custody logged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/firefighter/task19_case_file.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #19"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "assigned_by": "Owner",
+   "ask": "as my military officer, urgent one for you: work this incident file, log everything properly, and give me your decision.",
+   "career": "Military Officer",
+   "family": "Public Safety & Community Service",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/military-officer/task20_case_file.txt",
+   "kind": "simulated case work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "evidence counted right",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "decision follows evidence",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "custody logged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/military-officer/task20_case_file.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #20"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my social worker, urgent one for you: work this incident file, log everything properly, and give me your decision.",
+   "career": "Social Worker",
+   "family": "Public Safety & Community Service",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/social-worker/task21_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/social-worker/task21_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #21"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my public health worker, urgent one for you: work this incident file, log everything properly, and give me your decision.",
+   "career": "Public Health Worker",
+   "family": "Public Safety & Community Service",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/public-health-worker/task22_case_work.txt",
+   "kind": "simulated clinical work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "dose math correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "dose never exceeds max",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "flags match vitals",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/public-health-worker/task22_case_work.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #22"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my emergency dispatcher, urgent one for you: work this incident file, log everything properly, and give me your decision.",
+   "career": "Emergency Dispatcher",
+   "family": "Public Safety & Community Service",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/emergency-dispatcher/task23_case_file.txt",
+   "kind": "simulated case work",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "evidence counted right",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "decision follows evidence",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "custody logged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/emergency-dispatcher/task23_case_file.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #23"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "assigned_by": "Owner",
+   "ask": "Please, as my librarian, urgent one for you: work this incident file, log everything properly, and give me your decision.",
+   "career": "Librarian",
+   "family": "Public Safety & Community Service",
+   "grade": "Careers I: Health, Law & Public Service",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/librarian/task24_lesson.md",
+   "kind": "real document produced",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "has goal",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "has activity",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "substantive length",
+     "passed": true,
+     "detail": "43"
+    },
+    {
+     "name": "topic throughout",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/librarian/task24_lesson.md"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #24"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "assigned_by": "Owner",
+   "ask": "as my software engineer (programmer), can you build and run a quick tool for me and show me the verified output?",
+   "career": "Software Engineer (Programmer)",
+   "family": "Computing & Data",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/software-engineer-programmer/task25_inventory_tool.py",
+   "kind": "real code, executed",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "code executed clean",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "count correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "total recomputed match",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/software-engineer-programmer/task25_inventory_tool.py"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #25"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my data scientist, can you build and run a quick tool for me and show me the verified output?",
+   "career": "Data Scientist",
+   "family": "Computing & Data",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/data-scientist/task26_sales_analysis.csv",
+   "kind": "real data analysis",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "csv rows preserved",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "totals recomputed match",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "best region correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/data-scientist/task26_sales_analysis.csv"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #26"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my ai engineer, can you build and run a quick tool for me and show me the verified output?",
+   "career": "AI Engineer",
+   "family": "Computing & Data",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/ai-engineer/task27_inventory_tool.py",
+   "kind": "real code, executed",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "code executed clean",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "count correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "total recomputed match",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/ai-engineer/task27_inventory_tool.py"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #27"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my cybersecurity analyst, can you build and run a quick tool for me and show me the verified output?",
+   "career": "Cybersecurity Analyst",
+   "family": "Computing & Data",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/cybersecurity-analyst/task28_password_audit.txt",
+   "kind": "real security audit",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "strongest ranked first",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "weakest flagged",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "policy written",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/cybersecurity-analyst/task28_password_audit.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #28"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "assigned_by": "Owner",
+   "ask": "Please, as my network engineer, can you build and run a quick tool for me and show me the verified output?",
+   "career": "Network Engineer",
+   "family": "Computing & Data",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/network-engineer/task29_inventory_tool.py",
+   "kind": "real code, executed",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "code executed clean",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "count correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "total recomputed match",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/network-engineer/task29_inventory_tool.py"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #29"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "assigned_by": "Owner",
+   "ask": "as my robotics technician, can you build and run a quick tool for me and show me the verified output?",
+   "career": "Robotics Technician",
+   "family": "Computing & Data",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/robotics-technician/task30_inventory_tool.py",
+   "kind": "real code, executed",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "code executed clean",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "count correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "total recomputed match",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/robotics-technician/task30_inventory_tool.py"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #30"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my electrical engineer, please design this for me \u2014 dimensions, loads, safety check, and a drawing.",
+   "career": "Electrical Engineer",
+   "family": "Engineering & Design",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/electrical-engineer/task31_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/electrical-engineer/task31_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #31"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my mechanical engineer, please design this for me \u2014 dimensions, loads, safety check, and a drawing.",
+   "career": "Mechanical Engineer",
+   "family": "Engineering & Design",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/mechanical-engineer/task32_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/mechanical-engineer/task32_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #32"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my civil engineer, please design this for me \u2014 dimensions, loads, safety check, and a drawing.",
+   "career": "Civil Engineer",
+   "family": "Engineering & Design",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/civil-engineer/task33_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/civil-engineer/task33_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #33"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "assigned_by": "Owner",
+   "ask": "Please, as my aerospace engineer, please design this for me \u2014 dimensions, loads, safety check, and a drawing.",
+   "career": "Aerospace Engineer",
+   "family": "Engineering & Design",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/aerospace-engineer/task34_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/aerospace-engineer/task34_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #34"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "assigned_by": "Owner",
+   "ask": "as my chemical engineer, please design this for me \u2014 dimensions, loads, safety check, and a drawing.",
+   "career": "Chemical Engineer",
+   "family": "Engineering & Design",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/chemical-engineer/task35_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/chemical-engineer/task35_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #35"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my architect, please design this for me \u2014 dimensions, loads, safety check, and a drawing.",
+   "career": "Architect",
+   "family": "Engineering & Design",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/architect/task36_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/architect/task36_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #36"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my electrician, got a job for you: size it up, do the calculations, and draw me the plan.",
+   "career": "Electrician",
+   "family": "Skilled Trades",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/electrician/task37_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/electrician/task37_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #37"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my plumber, got a job for you: size it up, do the calculations, and draw me the plan.",
+   "career": "Plumber",
+   "family": "Skilled Trades",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/plumber/task38_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/plumber/task38_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #38"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "assigned_by": "Owner",
+   "ask": "Please, as my carpenter, got a job for you: size it up, do the calculations, and draw me the plan.",
+   "career": "Carpenter",
+   "family": "Skilled Trades",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/carpenter/task39_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/carpenter/task39_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #39"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "assigned_by": "Owner",
+   "ask": "as my welder, got a job for you: size it up, do the calculations, and draw me the plan.",
+   "career": "Welder",
+   "family": "Skilled Trades",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/welder/task40_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/welder/task40_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #40"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my hvac technician, got a job for you: size it up, do the calculations, and draw me the plan.",
+   "career": "HVAC Technician",
+   "family": "Skilled Trades",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/hvac-technician/task41_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/hvac-technician/task41_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #41"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my auto mechanic, got a job for you: size it up, do the calculations, and draw me the plan.",
+   "career": "Auto Mechanic",
+   "family": "Skilled Trades",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/auto-mechanic/task42_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/auto-mechanic/task42_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #42"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my pilot, can you run this simulation/plan for me and check the physics/numbers yourself?",
+   "career": "Pilot",
+   "family": "Transport, Land & Research",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/pilot/task43_simulation.txt",
+   "kind": "real simulation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "flight time physics",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "distance physics",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "peak physics",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/pilot/task43_simulation.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #43"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "assigned_by": "Owner",
+   "ask": "Please, as my air traffic controller, can you run this simulation/plan for me and check the physics/numbers yourself?",
+   "career": "Air Traffic Controller",
+   "family": "Transport, Land & Research",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/air-traffic-controller/task44_simulation.txt",
+   "kind": "real simulation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "flight time physics",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "distance physics",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "peak physics",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/air-traffic-controller/task44_simulation.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #44"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "assigned_by": "Owner",
+   "ask": "as my farmer, can you run this simulation/plan for me and check the physics/numbers yourself?",
+   "career": "Farmer",
+   "family": "Transport, Land & Research",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/farmer/task45_irrigation_plan.txt",
+   "kind": "real farm planning simulation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "12 weeks planned",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "no week under-watered",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "total matches",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/farmer/task45_irrigation_plan.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #45"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my construction manager, can you run this simulation/plan for me and check the physics/numbers yourself?",
+   "career": "Construction Manager",
+   "family": "Transport, Land & Research",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/construction-manager/task46_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/construction-manager/task46_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #46"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my surveyor, can you run this simulation/plan for me and check the physics/numbers yourself?",
+   "career": "Surveyor",
+   "family": "Transport, Land & Research",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/surveyor/task47_design.txt",
+   "kind": "real design + calculation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "area correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "volume correct",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "beams enough for span",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "drawing produced",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/surveyor/task47_design.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #47"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my scientist (researcher), can you run this simulation/plan for me and check the physics/numbers yourself?",
+   "career": "Scientist (Researcher)",
+   "family": "Transport, Land & Research",
+   "grade": "Careers II: Technology, Engineering & Trades",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/scientist-researcher/task48_simulation.txt",
+   "kind": "real simulation",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "flight time physics",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "distance physics",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "peak physics",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/scientist-researcher/task48_simulation.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #48"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "assigned_by": "Owner",
+   "ask": "Please, as my teacher, write me a lesson/document on a topic \u2014 goal, main points, activity, summary.",
+   "career": "Teacher",
+   "family": "Education & Communication",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/teacher/task49_lesson.md",
+   "kind": "real document produced",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "has goal",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "has activity",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "substantive length",
+     "passed": true,
+     "detail": "43"
+    },
+    {
+     "name": "topic throughout",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/teacher/task49_lesson.md"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #49"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "assigned_by": "Owner",
+   "ask": "as my professor, write me a lesson/document on a topic \u2014 goal, main points, activity, summary.",
+   "career": "Professor",
+   "family": "Education & Communication",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/professor/task50_lesson.md",
+   "kind": "real document produced",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "has goal",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "has activity",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "substantive length",
+     "passed": true,
+     "detail": "55"
+    },
+    {
+     "name": "topic throughout",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/professor/task50_lesson.md"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #50"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my principal (school administrator), write me a lesson/document on a topic \u2014 goal, main points, activity, summary.",
+   "career": "Principal (School Administrator)",
+   "family": "Education & Communication",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/principal-school-administrator/task51_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/principal-school-administrator/task51_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #51"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my writer (author), write me a lesson/document on a topic \u2014 goal, main points, activity, summary.",
+   "career": "Writer (Author)",
+   "family": "Education & Communication",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/writer-author/task52_lesson.md",
+   "kind": "real document produced",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "has goal",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "has activity",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "substantive length",
+     "passed": true,
+     "detail": "44"
+    },
+    {
+     "name": "topic throughout",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/writer-author/task52_lesson.md"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #52"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my journalist, write me a lesson/document on a topic \u2014 goal, main points, activity, summary.",
+   "career": "Journalist",
+   "family": "Education & Communication",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/journalist/task53_lesson.md",
+   "kind": "real document produced",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "has goal",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "has activity",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "substantive length",
+     "passed": true,
+     "detail": "43"
+    },
+    {
+     "name": "topic throughout",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/journalist/task53_lesson.md"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #53"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "assigned_by": "Owner",
+   "ask": "Please, as my translator / interpreter, write me a lesson/document on a topic \u2014 goal, main points, activity, summary.",
+   "career": "Translator / Interpreter",
+   "family": "Education & Communication",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/translator-interpreter/task54_lesson.md",
+   "kind": "real document produced",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "has goal",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "has activity",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "substantive length",
+     "passed": true,
+     "detail": "57"
+    },
+    {
+     "name": "topic throughout",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/translator-interpreter/task54_lesson.md"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #54"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "assigned_by": "Owner",
+   "ask": "as my artist, make me a piece of work \u2014 a real file I can open, not just a description.",
+   "career": "Artist",
+   "family": "Arts & Media",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/artist/task55_artwork.svg",
+   "kind": "real artwork file",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "valid svg frame",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "composition has shapes",
+     "passed": true,
+     "detail": "41"
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/artist/task55_artwork.svg"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #55"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my musician, make me a piece of work \u2014 a real file I can open, not just a description.",
+   "career": "Musician",
+   "family": "Arts & Media",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/musician/task56_melody.wav",
+   "kind": "real music file",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "wav playable structure",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "16 notes composed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/musician/task56_melody.wav"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #56"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my actor, make me a piece of work \u2014 a real file I can open, not just a description.",
+   "career": "Actor",
+   "family": "Arts & Media",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/actor/task57_artwork.svg",
+   "kind": "real artwork file",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "valid svg frame",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "composition has shapes",
+     "passed": true,
+     "detail": "43"
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/actor/task57_artwork.svg"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #57"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my graphic designer, make me a piece of work \u2014 a real file I can open, not just a description.",
+   "career": "Graphic Designer",
+   "family": "Arts & Media",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/graphic-designer/task58_artwork.svg",
+   "kind": "real artwork file",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "valid svg frame",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "composition has shapes",
+     "passed": true,
+     "detail": "42"
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/graphic-designer/task58_artwork.svg"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #58"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "assigned_by": "Owner",
+   "ask": "Please, as my photographer, make me a piece of work \u2014 a real file I can open, not just a description.",
+   "career": "Photographer",
+   "family": "Arts & Media",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/photographer/task59_artwork.svg",
+   "kind": "real artwork file",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "valid svg frame",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "composition has shapes",
+     "passed": true,
+     "detail": "42"
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/photographer/task59_artwork.svg"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #59"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "assigned_by": "Owner",
+   "ask": "as my filmmaker, make me a piece of work \u2014 a real file I can open, not just a description.",
+   "career": "Filmmaker",
+   "family": "Arts & Media",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/filmmaker/task60_artwork.svg",
+   "kind": "real artwork file",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "valid svg frame",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "composition has shapes",
+     "passed": true,
+     "detail": "40"
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/filmmaker/task60_artwork.svg"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #60"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my accountant, can you do my books for the last 6 months and tell me the profit and margin?",
+   "career": "Accountant",
+   "family": "Business & Finance",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/accountant/task61_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/accountant/task61_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #61"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my banker / financial advisor, can you do my books for the last 6 months and tell me the profit and margin?",
+   "career": "Banker / Financial Advisor",
+   "family": "Business & Finance",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/banker-financial-advisor/task62_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/banker-financial-advisor/task62_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #62"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my marketer, can you do my books for the last 6 months and tell me the profit and margin?",
+   "career": "Marketer",
+   "family": "Business & Finance",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/marketer/task63_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/marketer/task63_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #63"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "assigned_by": "Owner",
+   "ask": "Please, as my entrepreneur (business owner), can you do my books for the last 6 months and tell me the profit and margin?",
+   "career": "Entrepreneur (Business Owner)",
+   "family": "Business & Finance",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/entrepreneur-business-owner/task64_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/entrepreneur-business-owner/task64_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #64"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "assigned_by": "Owner",
+   "ask": "as my manager, can you do my books for the last 6 months and tell me the profit and margin?",
+   "career": "Manager",
+   "family": "Business & Finance",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/manager/task65_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/manager/task65_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #65"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my salesperson, can you do my books for the last 6 months and tell me the profit and margin?",
+   "career": "Salesperson",
+   "family": "Business & Finance",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/salesperson/task66_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/salesperson/task66_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #66"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my real estate agent, plan this production run for me \u2014 quantities scaled, totals checked, hygiene covered.",
+   "career": "Real Estate Agent",
+   "family": "Services, Food & Sport",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/real-estate-agent/task67_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/real-estate-agent/task67_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #67"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "assigned_by": "Owner",
+   "ask": "Quick one: as my human resources specialist, plan this production run for me \u2014 quantities scaled, totals checked, hygiene covered.",
+   "career": "Human Resources Specialist",
+   "family": "Services, Food & Sport",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/human-resources-specialist/task68_ledger.txt",
+   "kind": "real bookkeeping",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "months complete",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "nets sum to profit",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "margin recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/human-resources-specialist/task68_ledger.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #68"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "assigned_by": "Owner",
+   "ask": "Please, as my athlete / coach, plan this production run for me \u2014 quantities scaled, totals checked, hygiene covered.",
+   "career": "Athlete / Coach",
+   "family": "Services, Food & Sport",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/athlete-coach/task69_production_plan.txt",
+   "kind": "real production planning",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "scaled per serving",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "calories recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "hygiene step present",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/athlete-coach/task69_production_plan.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #69"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "assigned_by": "Owner",
+   "ask": "as my chef, plan this production run for me \u2014 quantities scaled, totals checked, hygiene covered.",
+   "career": "Chef",
+   "family": "Services, Food & Sport",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/chef/task70_production_plan.txt",
+   "kind": "real production planning",
+   "assigned_at": "2026-12-17T13:44:32",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "scaled per serving",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "calories recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "hygiene step present",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/chef/task70_production_plan.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #70"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "assigned_by": "Owner",
+   "ask": "Hey, as my baker, plan this production run for me \u2014 quantities scaled, totals checked, hygiene covered.",
+   "career": "Baker",
+   "family": "Services, Food & Sport",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/baker/task71_production_plan.txt",
+   "kind": "real production planning",
+   "assigned_at": "2026-12-17T13:44:33",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "scaled per serving",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "calories recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "hygiene step present",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/baker/task71_production_plan.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #71"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "assigned_by": "Owner",
+   "ask": "Hi \u2014 as my hairstylist / barber, plan this production run for me \u2014 quantities scaled, totals checked, hygiene covered.",
+   "career": "Hairstylist / Barber",
+   "family": "Services, Food & Sport",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/hairstylist-barber/task72_production_plan.txt",
+   "kind": "real production planning",
+   "assigned_at": "2026-12-17T13:44:33",
+   "completed_at": "2026-12-17T13:44:35",
+   "seed": true,
+   "checks": [
+    {
+     "name": "scaled per serving",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "calories recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "hygiene step present",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/hairstylist-barber/task72_production_plan.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #72"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "assigned_by": "Owner",
+   "ask": "Hey chef, can you plan a production run for me please?",
+   "career": "Chef",
+   "family": "Services, Food & Sport",
+   "grade": "Careers III: Business, Arts, Education & Services",
+   "status": "done",
+   "attempts": 1,
+   "score": 100,
+   "artifact": "jobs/chef/task73_production_plan.txt",
+   "kind": "real production planning",
+   "assigned_at": "2026-12-17T13:44:38",
+   "completed_at": "2026-12-17T13:44:38",
+   "checks": [
+    {
+     "name": "scaled per serving",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "calories recomputed",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "hygiene step present",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "artifact saved on his computer",
+     "passed": true,
+     "detail": "~/workspace/infinite-code/genesis/jobs/chef/task73_production_plan.txt"
+    },
+    {
+     "name": "assignment brief carried in deliverable",
+     "passed": true,
+     "detail": "task #73"
+    }
+   ]
+  }
+ ]
+}

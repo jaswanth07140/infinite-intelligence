@@ -1,0 +1,124 @@
+{
+ "tasks": {
+  "sort": {
+   "category": "algorithms",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "fib": {
+   "category": "algorithms",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "palindrome": {
+   "category": "strings",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "gcd": {
+   "category": "math",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "wordcount": {
+   "category": "strings",
+   "attempts": 5,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "primes": {
+   "category": "math",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "binary_search": {
+   "category": "algorithms",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "roman": {
+   "category": "strings",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "two_sum": {
+   "category": "algorithms",
+   "attempts": 2,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "merge_intervals": {
+   "category": "algorithms",
+   "attempts": 3,
+   "mastered": false,
+   "best_score": 0,
+   "last_score": 0
+  },
+  "balanced_parens": {
+   "category": "strings",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "flatten": {
+   "category": "data-structures",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "dedupe": {
+   "category": "data-structures",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "anagram_groups": {
+   "category": "strings",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "stack_class": {
+   "category": "oop",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "lru_cache": {
+   "category": "oop",
+   "attempts": 1,
+   "mastered": true,
+   "best_score": 100,
+   "last_score": 100
+  },
+  "bfs_graph": {
+   "category": "graphs",
+   "attempts": 1,
+   "mastered": false,
+   "best_score": 75,
+   "last_score": 75
+  }
+ },
+ "started": "2026-12-17T14:20:52"
+}

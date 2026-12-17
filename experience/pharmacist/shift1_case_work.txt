@@ -1,0 +1,5 @@
+Pharmacist shift 1 -- SIMULATED case on his computer (no real patient)
+weight_kg=55 dose_per_kg=15 calculated_dose_mg=825 given_mg=825 max_mg=1000
+vitals={'hr': 79, 'bp_sys': 132, 'temp_c': 38.2, 'spo2': 97}
+flags=['fever']
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

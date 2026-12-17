@@ -1,0 +1,10 @@
+Assigned by Owner (task #37, job: Electrician):
+"Hi — as my electrician, got a job for you: size it up, do the calculations, and draw me the plan."
+Done by Infinite Intelligence on his own computer. Kind: real design + calculation.
+---
+Electrician shift 37 design
+length=5 width=2 height=3
+area_m2=10 volume_m3=30 design_load_kg=1500 beams=4
+safety: load per beam=375.0 kg, within 600 kg rating: True
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect x="20" y="20" width="250" height="100" fill="none" stroke="black"/><text x="20" y="290">Electrician: 5m x 2m, area 10 m2</text></svg>

@@ -1,0 +1,15 @@
+Assigned by Owner (task #68, job: Human Resources Specialist):
+"Quick one: as my human resources specialist, plan this production run for me — quantities scaled, totals checked, hygiene covered."
+Done by Infinite Intelligence on his own computer. Kind: real bookkeeping.
+---
+Human Resources Specialist shift 68 ledger
+month1: revenue=3862 expenses=867 net=2995
+month2: revenue=3612 expenses=1192 net=2420
+month3: revenue=1381 expenses=922 net=459
+month4: revenue=3897 expenses=609 net=3288
+month5: revenue=3025 expenses=546 net=2479
+month6: revenue=3425 expenses=461 net=2964
+total_revenue=19202
+total_expenses=4597
+profit=14605
+margin_pct=76.1

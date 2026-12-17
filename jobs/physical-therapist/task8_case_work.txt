@@ -1,0 +1,9 @@
+Assigned by Owner (task #8, job: Physical Therapist):
+"Quick one: as my physical therapist, can you take this case for me? Check the numbers, flag anything worrying, and write the care plan."
+Done by Infinite Intelligence on his own computer. Kind: simulated clinical work.
+---
+Physical Therapist shift 8 -- SIMULATED case on his computer (no real patient)
+weight_kg=70 dose_per_kg=10 calculated_dose_mg=700 given_mg=700 max_mg=1000
+vitals={'hr': 94, 'bp_sys': 105, 'temp_c': 37.0, 'spo2': 97}
+flags=[]
+plan: monitor, recheck vitals in 1h, escalate if flags worsen

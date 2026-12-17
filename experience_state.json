@@ -1,0 +1,1171 @@
+{
+ "careers": {
+  "Doctor (Physician)": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Medicine & Clinical Care",
+   "shifts": {
+    "1": {
+     "career": "Doctor (Physician)",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/doctor-physician/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/doctor-physician/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Doctor (Physician)",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/doctor-physician/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/doctor-physician/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Doctor (Physician)",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/doctor-physician/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/doctor-physician/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Surgeon": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Medicine & Clinical Care",
+   "shifts": {
+    "1": {
+     "career": "Surgeon",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/surgeon/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/surgeon/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Surgeon",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/surgeon/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/surgeon/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Surgeon",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/surgeon/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/surgeon/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Nurse": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Medicine & Clinical Care",
+   "shifts": {
+    "1": {
+     "career": "Nurse",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/nurse/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/nurse/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Nurse",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/nurse/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/nurse/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Nurse",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/nurse/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/nurse/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Dentist": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Medicine & Clinical Care",
+   "shifts": {
+    "1": {
+     "career": "Dentist",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/dentist/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/dentist/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Dentist",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/dentist/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/dentist/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Dentist",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/dentist/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/dentist/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Pharmacist": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Medicine & Clinical Care",
+   "shifts": {
+    "1": {
+     "career": "Pharmacist",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/pharmacist/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/pharmacist/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Pharmacist",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/pharmacist/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/pharmacist/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Pharmacist",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/pharmacist/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/pharmacist/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Veterinarian": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Medicine & Clinical Care",
+   "shifts": {
+    "1": {
+     "career": "Veterinarian",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/veterinarian/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/veterinarian/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Veterinarian",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/veterinarian/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/veterinarian/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Veterinarian",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/veterinarian/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/veterinarian/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Paramedic": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Allied Health & Wellness",
+   "shifts": {
+    "1": {
+     "career": "Paramedic",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/paramedic/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/paramedic/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Paramedic",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/paramedic/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/paramedic/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Paramedic",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/paramedic/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/paramedic/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Physical Therapist": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Allied Health & Wellness",
+   "shifts": {
+    "1": {
+     "career": "Physical Therapist",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/physical-therapist/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/physical-therapist/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Physical Therapist",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/physical-therapist/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/physical-therapist/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Physical Therapist",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/physical-therapist/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/physical-therapist/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Psychologist": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Allied Health & Wellness",
+   "shifts": {
+    "1": {
+     "career": "Psychologist",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/psychologist/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/psychologist/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Psychologist",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/psychologist/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/psychologist/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Psychologist",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/psychologist/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/psychologist/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Medical Laboratory Scientist": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Allied Health & Wellness",
+   "shifts": {
+    "1": {
+     "career": "Medical Laboratory Scientist",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/medical-laboratory-scientist/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/medical-laboratory-scientist/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Medical Laboratory Scientist",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/medical-laboratory-scientist/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/medical-laboratory-scientist/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Medical Laboratory Scientist",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/medical-laboratory-scientist/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/medical-laboratory-scientist/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Radiologist": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Allied Health & Wellness",
+   "shifts": {
+    "1": {
+     "career": "Radiologist",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/radiologist/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/radiologist/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Radiologist",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/radiologist/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/radiologist/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Radiologist",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/radiologist/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/radiologist/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  },
+  "Dietitian": {
+   "grade": "Careers I: Health, Law & Public Service",
+   "family": "Allied Health & Wellness",
+   "shifts": {
+    "1": {
+     "career": "Dietitian",
+     "shift": 1,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/dietitian/shift1_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/dietitian/shift1_case_work.txt"
+      }
+     ]
+    },
+    "2": {
+     "career": "Dietitian",
+     "shift": 2,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/dietitian/shift2_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/dietitian/shift2_case_work.txt"
+      }
+     ]
+    },
+    "3": {
+     "career": "Dietitian",
+     "shift": 3,
+     "attempt": 1,
+     "kind": "simulated clinical work",
+     "artifact": "experience/dietitian/shift3_case_work.txt",
+     "score": 100,
+     "checks": [
+      {
+       "name": "dose math correct",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "dose never exceeds max",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "flags match vitals",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "artifact saved on his computer",
+       "passed": true,
+       "detail": "~/workspace/infinite-code/genesis/experience/dietitian/shift3_case_work.txt"
+      }
+     ]
+    }
+   },
+   "graduated": true
+  }
+ },
+ "shifts_done": 36,
+ "redos": 0,
+ "started": "2026-12-17T13:44:06"
+}

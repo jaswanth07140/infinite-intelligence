@@ -1,0 +1,15 @@
+Assigned by Owner (task #62, job: Banker / Financial Advisor):
+"Hi — as my banker / financial advisor, can you do my books for the last 6 months and tell me the profit and margin?"
+Done by Infinite Intelligence on his own computer. Kind: real bookkeeping.
+---
+Banker / Financial Advisor shift 62 ledger
+month1: revenue=2938 expenses=427 net=2511
+month2: revenue=1588 expenses=609 net=979
+month3: revenue=1758 expenses=1778 net=-20
+month4: revenue=1695 expenses=437 net=1258
+month5: revenue=3554 expenses=1673 net=1881
+month6: revenue=3818 expenses=1130 net=2688
+total_revenue=15351
+total_expenses=6054
+profit=9297
+margin_pct=60.6
