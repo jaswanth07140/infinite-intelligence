@@ -18,7 +18,7 @@ class EvaluationExecutionSafetyTests(unittest.TestCase):
             passed, detail = score_code_test(
                 answer, {"test_code": "assert answer() == 1"}
             )
-            self.assertFalse(passed)
+            self.assertIsNone(passed)
             self.assertIn("disabled", detail)
             self.assertFalse(marker.exists())
 

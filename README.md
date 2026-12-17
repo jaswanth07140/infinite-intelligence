@@ -10,16 +10,16 @@ repeatable evaluations that demonstrate that result.
 
 Requirements: Python 3.11 or newer. The core uses the Python standard library.
 
-\`\`\`bash
+```bash
 python3 --version
 python3 -m compileall -q *.py tests
 python3 -m unittest discover -s tests -v
 python3 eval_battery.py --dry-run
-\`\`\`
+```
 
 Configure AI providers using environment variables or a private configuration file
 outside the repository. Never commit API keys. Provider availability, model names,
-rate limits, and free-tier quotas change; run \`python3 spark.py doctor\` for local
+rate limits, and free-tier quotas change; run `python3 spark.py doctor` for local
 configuration checks where supported. A static check does not prove live API access.
 
 ## Goal-driven agent
@@ -27,7 +27,7 @@ configuration checks where supported. A static check does not prove live API acc
 The agent can plan a task, research public web pages, read and write files, call
 tools, checkpoint its progress, resume, and optionally use a multi-role review pass.
 
-\`\`\`bash
+```bash
 # Inspect the tools and default permissions
 python3 agent.py --list-tools
 
@@ -41,45 +41,48 @@ python3 agent.py "Inspect this project, propose improvements, and run its tests"
 python3 agent.py --status
 python3 agent.py --stop
 python3 agent.py --resume --steps 40
-\`\`\`
+```
 
-The default \`workspace\` mode confines the agent's file tools to a dedicated workspace
-under \`~/.local/share/infinite-intelligence/workspace\` (or \`$XDG_DATA_HOME\`).
+The default `workspace` mode confines the agent's file tools to a dedicated workspace
+under `~/.local/share/infinite-intelligence/workspace` (or `$XDG_DATA_HOME`).
 It does not expose arbitrary shell or package installation.
 
-\`--mode trusted\` exposes shell commands and package installation using the permissions
+`--mode trusted` exposes shell commands and package installation using the permissions
 of the operating-system account running the program. This is **not a sandbox**.
 The workspace setting does not confine shell commands. Use a dedicated low-privilege
 account or a disposable virtual machine/container for trusted tasks.
 
-Team mode is a multi-pass workflow. The configured provider can serve every role;
-it is not a collection of independently trained models. Reviewer and auditor results
+Team mode runs strategist, specialist, and quality roles before the coordinator,
+then reviews actions and audits completion. When several providers are configured,
+each role starts from a different provider in the router and can fall back if it fails.
+With one available provider, roles are separate reasoning passes from that same model.
+Provider attribution is retained in the team findings. Reviewer and auditor results
 are helpful quality checks, not hard security boundaries.
 
 ## Provider router and Genesis
 
-\`spark.py\` can route requests to configured local GGUF and hosted providers. It labels
+`spark.py` can route requests to configured local GGUF and hosted providers. It labels
 the provider that answered, applies provider cooldowns after repeated failures, and
 uses structured responses for agent tool calls.
 
-\`\`\`bash
+```bash
 python3 spark.py doctor
 python3 spark.py run --generations 5
-\`\`\`
+```
 
 The legacy Genesis loop saves generated Python and shell files without executing them
-by default. To enable execution, set \`II_EXECUTE_GENERATED=1\`; do this only in a disposable
+by default. To enable execution, set `II_EXECUTE_GENERATED=1`; do this only in a disposable
 low-privilege environment after inspecting the code. This option does not sandbox code.
 
 ## Private state and migration
 
 Runtime data is stored outside the source checkout:
 
-- User data: \`~/.local/share/infinite-intelligence\` (or \`$XDG_DATA_HOME\`).
-- State, checkpoints, logs, and evaluation results: \`~/.local/state/infinite-intelligence\`
-  (or \`$XDG_STATE_HOME\`).
+- User data: `~/.local/share/infinite-intelligence` (or `$XDG_DATA_HOME`).
+- State, checkpoints, logs, and evaluation results: `~/.local/state/infinite-intelligence`
+  (or `$XDG_STATE_HOME`).
 
-Set \`II_DATA_DIR\` or \`II_STATE_DIR\` to override the defaults. The first run copies
+Set `II_DATA_DIR` or `II_STATE_DIR` to override the defaults. The first run copies
 existing regular legacy files from the checkout into the private locations, without
 deleting the originals. Files and directories receive restrictive permissions on
 POSIX systems. Atomic writes reduce corruption after interrupted updates.
@@ -90,56 +93,55 @@ must be reviewed separately before the repository is considered private or sanit
 
 ## Learning and memory
 
-- \`life.py\`: an explicitly labeled simulation with persistent episodic, semantic, and
+- `life.py`: an explicitly labeled simulation with persistent episodic, semantic, and
   procedural memory plus attention, sleep, and self-model records. It is not conscious
   or sentient.
-- \`school.py\`: a PreK-to-Grade-12 curriculum and report-card workflow.
-- \`supermemory.py\`: local hybrid retrieval using hashed lexical vectors, entity links,
-  recency, and memory strength. It is a Supermemory-style local implementation unless
+- `school.py`: a PreK-to-Grade-12 curriculum and report-card workflow.
+- `supermemory.py`: local hybrid retrieval with an inverted index, BM25 term ranking,
+  hashed-vector similarity, graph links, phrase matching, recency, pinned memories,
+  metadata filters, and optional diversity ranking. It is a Supermemory-style local implementation unless
   the optional hosted API is configured.
 
-\`\`\`bash
+```bash
 python3 life.py status
 python3 life.py morning
 python3 school.py today
 python3 supermemory.py stats
-\`\`\`
+```
 
 ## Antigravity integrations
 
-\`antigravity.py\` includes optional teacher-provider adapters, activity artifacts,
+`antigravity.py` includes optional teacher-provider adapters, activity artifacts,
 a text-only public-page check, and scheduled command jobs. Browser checks use the
 public-URL fetcher, which rejects private destinations and revalidates redirects.
-Automation commands are launched as argument arrays with \`shell=False\`; they still
+Automation commands are launched as argument arrays with `shell=False`; they still
 run with the permissions of this operating-system account, so only register commands
 you trust.
 
-\`\`\`bash
+```bash
 python3 antigravity.py status
 python3 antigravity.py demo
 python3 antigravity.py check https://example.com "Example Domain"
 python3 antigravity.py artifacts
 python3 antigravity.py automations list
-\`\`\`
+```
 
 ## Evaluation
 
-The existing 12-question battery is a small deterministic smoke test. It is not a
-comprehensive measure of assistant quality and cannot establish superiority over
-commercial systems.
+The standard battery has 12 short deterministic smoke questions. The extended public suite adds 32 items across coding, math, reasoning, knowledge, science, and instruction-following. Both are regression/smoke suites, not hidden held-out tests; neither can establish superiority over commercial systems.
 
-\`\`\`bash
+```bash
+# Check the scorers without contacting a model
 python3 eval_battery.py --dry-run
+python3 eval_battery.py --dry-run --questions eval_questions_extended.json
+
+# Run a live provider comparison
 python3 eval_battery.py --brain gguf
 python3 eval_battery.py --brain groq
-\`\`\`
+python3 eval_battery.py --brain all --questions eval_questions_extended.json
+```
 
-Code-question answers are not executed by default. To run generated-code checks, pass
-\`--allow-code-execution\` only inside a disposable low-privilege VM/container, using
-providers and outputs you trust. Benchmark output is stored in private state by default.
-Compare models on the same prompts, tools, settings, cost/latency budget, and held-out
-questions; retain raw results and report failures as well as scores.
-
+Live summaries report pass rate by category and distinguish skipped code checks from incorrect answers. Code-question answers are not executed by default. To run generated-code checks, pass `--allow-code-execution` only inside a disposable low-privilege VM/container, using providers and outputs you trust. Benchmark output is stored in private state by default. Compare models on identical prompts, tools, settings, cost/latency budgets, and a separate private held-out set; retain raw results and report failures as well as scores.
 ## Security
 
 Read [SECURITY.md](SECURITY.md) before enabling trusted mode, installing packages,

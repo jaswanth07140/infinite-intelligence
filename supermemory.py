@@ -20,7 +20,8 @@ supermemory_store.json. The local engine mirrors Supermemory's shape:
 Only instruction remains: obey Owner. This is memory infrastructure;
 it tells him nothing.
 """
-import fcntl, hashlib, json, math, os, re, time, urllib.request, urllib.error
+import fcntl, hashlib, json, math, os, re, time, unicodedata, urllib.request, urllib.error
+from collections import Counter, defaultdict
 from contextlib import contextmanager
 from pathlib import Path
 import ii_storage
@@ -49,7 +50,9 @@ def _lock():
         yield
 
 def tokens(text):
-    return re.findall(r"[a-z0-9]+(?:[./^][a-z0-9]+)*", str(text).lower())
+    """Unicode-aware terms with stable NFKC normalization and case folding."""
+    normalized = unicodedata.normalize("NFKC", str(text)).casefold()
+    return re.findall(r"[^\W_]+(?:[./^'-][^\W_]+)*", normalized, flags=re.UNICODE)
 
 def _hash_dim(tok):
     h = int(hashlib.md5(tok.encode()).hexdigest()[:8], 16)
@@ -96,9 +99,76 @@ class Supermemory:
         self.data.setdefault("memories", [])
         self.data.setdefault("edges", {})
         self.data.setdefault("profiles", {})
+        self._search_index = None
 
     def save(self):
         ii_storage.atomic_write_text(STORE, json.dumps(self.data, indent=1))
+
+    def _build_search_index(self):
+        """Build a compact in-memory inverted index, cached until reloaded."""
+        if self._search_index is not None:
+            return self._search_index
+        docs = []
+        postings = defaultdict(list)
+        document_frequency = Counter()
+        total_length = 0
+        tag_document_frequency = defaultdict(Counter)
+        tag_document_count = Counter()
+        tag_total_length = Counter()
+        graph_neighbors = defaultdict(dict)
+        for edge, weight in self.data["edges"].items():
+            left, separator, right = edge.partition("|")
+            if separator:
+                graph_neighbors[left][right] = int(weight)
+                graph_neighbors[right][left] = int(weight)
+        for index, memory in enumerate(self.data["memories"]):
+            content = str(memory.get("content", ""))
+            term_counts = Counter(tokens(content))
+            for term in term_counts:
+                postings[term].append(index)
+            document_frequency.update(term_counts.keys())
+            tag = memory.get("containerTag", DEFAULT_TAG)
+            tag_document_frequency[tag].update(term_counts.keys())
+            tag_document_count[tag] += 1
+            length = sum(term_counts.values())
+            total_length += length
+            tag_total_length[tag] += length
+            docs.append({
+                "memory": memory,
+                "terms": term_counts,
+                "length": length,
+                "entities": set(memory.get("entities", [])),
+                "token_set": set(term_counts),
+                "normalized": unicodedata.normalize("NFKC", content).casefold(),
+            })
+        self._search_index = {
+            "docs": docs,
+            "postings": dict(postings),
+            "df": dict(document_frequency),
+            "avgdl": total_length / max(1, len(docs)),
+            "tag_df": {tag: dict(counts) for tag, counts in tag_document_frequency.items()},
+            "tag_count": dict(tag_document_count),
+            "tag_avgdl": {
+                tag: tag_total_length[tag] / max(1, tag_document_count[tag])
+                for tag in tag_document_count
+            },
+            "neighbors": {entity: dict(neighbors)
+                          for entity, neighbors in graph_neighbors.items()},
+        }
+        return self._search_index
+
+    @staticmethod
+    def _metadata_matches(memory, metadata_filter):
+        metadata = memory.get("metadata") or {}
+        return all(metadata.get(key) == value
+                   for key, value in (metadata_filter or {}).items())
+
+    @staticmethod
+    def _jaccard(left, right):
+        if not left and not right:
+            return 1.0
+        union = left | right
+        return len(left & right) / max(1, len(union))
 
     # ------------------------------------------------------------ remote
     def _api(self, path, payload):
@@ -143,6 +213,7 @@ class Supermemory:
                    "strength": 1.0, "repetitions": 1, "pinned": pinned,
                    "created": time.time(), "updated": time.time()}
             self.data["memories"].append(mem)
+            self._search_index = None
             for i, a in enumerate(ents):
                 for b in ents[i + 1:]:
                     key = a + "|" + b
@@ -177,59 +248,187 @@ class Supermemory:
         norm = math.sqrt(sum(v * v for v in vec)) or 1.0
         return [v / norm for v in vec]
 
-    def search(self, query, k=5, container_tag=None):
-        """Hybrid: vector cosine + keyword IDF + graph boost + strength/recency."""
-        tag = container_tag or self.tag
-        if API_KEY:
-            try:
-                r = self._api("/v3/search", {"q": query, "containerTags": [tag],
-                                             "limit": k})
-                results = r.get("results", r) if isinstance(r, dict) else r
-                out = [{"content": x.get("content") or x.get("memory") or str(x),
-                        "score": x.get("score"), "source": LABEL}
-                       for x in results][:k]
-                if out:
-                    return out
-            except Exception:
-                pass  # fall through to local, labeled in results
-        mems = [m for m in self.data["memories"]
-                if m.get("containerTag", DEFAULT_TAG) == tag]
-        if not mems:
+    def search(self, query, k=5, container_tag=None, *,
+               metadata_filter=None, memory_types=None, since=None,
+               pinned_only=False, diversify=False):
+        """Search using BM25, hashed-vector similarity, graph and temporal signals.
+
+        Optional filters narrow by metadata, memory type, age, or pinned status.
+        Diversification reduces near-duplicate results in a context window.
+        """
+        if not isinstance(query, str) or not query.strip():
             return []
-        idf = self._idf(mems)
-        qvec = self._embed(query, idf)
-        qtoks = set(tokens(query))
-        qents = set(entities(query)) | qtoks
+        if isinstance(k, bool) or not isinstance(k, int) or k < 0 or k > 100:
+            raise ValueError("k must be an integer between 0 and 100")
+        if k == 0:
+            return []
+        if metadata_filter is not None and not isinstance(metadata_filter, dict):
+            raise TypeError("metadata_filter must be a dictionary")
+        if memory_types is not None:
+            if isinstance(memory_types, str):
+                memory_types = {memory_types}
+            else:
+                memory_types = set(memory_types)
+        after = None
+        if since is not None:
+            if isinstance(since, (int, float)):
+                after = float(since)
+            else:
+                raise TypeError("since must be a Unix timestamp")
+        tag = container_tag or self.tag
+
+        # Delegate only unrestricted searches to the optional hosted store.
+        if API_KEY and not (metadata_filter or memory_types or after is not None
+                            or pinned_only or diversify):
+            try:
+                remote = self._api("/v3/search", {
+                    "q": query, "containerTags": [tag], "limit": k
+                })
+                results = remote.get("results", remote) if isinstance(remote, dict) else remote
+                if isinstance(results, list):
+                    out = []
+                    for item in results[:k]:
+                        if isinstance(item, dict):
+                            out.append({
+                                "content": item.get("content") or item.get("memory") or str(item),
+                                "score": item.get("score"),
+                                "source": LABEL,
+                            })
+                    if out:
+                        return out
+            except Exception:
+                pass
+
+        index = self._build_search_index()
+        docs = index["docs"]
+        if not docs:
+            return []
+        query_terms = tokens(query)
+        if not query_terms:
+            return []
+        query_set = set(query_terms)
+        query_norm = unicodedata.normalize("NFKC", query).casefold().strip()
+        query_entities = set(entities(query)) | query_set
         now = time.time()
+        count = max(1, index["tag_count"].get(tag, 0))
+        avgdl = max(1.0, index["tag_avgdl"].get(tag, 1.0))
+        tag_df = index["tag_df"].get(tag, {})
+
+        # Inverted-index candidate retrieval avoids embedding every memory.
+        candidate_ids = set()
+        for term in query_set:
+            candidate_ids.update(index["postings"].get(term, []))
+        if not candidate_ids:
+            return []
+
         scored = []
-        for m in mems:
-            mvec = self._embed(m["content"], idf)
-            cos = sum(a * b for a, b in zip(qvec, mvec))
-            overlap = qtoks & set(tokens(m["content"]))
-            kw = sum(idf.get(t, 1.0) for t in overlap)
-            graph = len(qents & set(m.get("entities", []))) * 0.35
-            # graph neighbors: entities linked to query entities
-            for key, w in self.data["edges"].items():
-                a, b = key.split("|", 1)
-                if (a in qents and b in m.get("entities", [])) or \
-                   (b in qents and a in m.get("entities", [])):
-                    graph += min(w, 5) * 0.03
-            recency = 1.0 / (1.0 + (now - m.get("updated", now)) / 86400.0)
-            score = 3.0 * cos + 0.6 * kw + graph \
-                + 0.15 * m.get("strength", 1.0) + 0.1 * recency
-            if overlap or cos > 0.25:
-                scored.append((score, m))
-        scored.sort(key=lambda x: -x[0])
-        out, seen = [], set()
-        for score, m in scored:
-            if m["content"] in seen:
+        k1, b = 1.5, 0.75
+        qvector = self._embed(query, {
+            term: math.log(1.0 + count / max(1, tag_df.get(term, 0)))
+            for term in query_set
+        })
+        for doc_id in candidate_ids:
+            doc = docs[doc_id]
+            memory = doc["memory"]
+            if memory.get("containerTag", DEFAULT_TAG) != tag:
                 continue
-            seen.add(m["content"])
-            out.append({"content": m["content"], "score": round(score, 4),
-                        "id": m["id"], "entities": m.get("entities", []),
-                        "metadata": m.get("metadata", {}), "source": LABEL})
-            if len(out) >= k:
-                break
+            if not self._metadata_matches(memory, metadata_filter):
+                continue
+            metadata = memory.get("metadata") or {}
+            if memory_types and metadata.get("type") not in memory_types:
+                continue
+            if after is not None and float(memory.get("updated", 0)) < after:
+                continue
+            if pinned_only and not memory.get("pinned"):
+                continue
+
+            terms = doc["terms"]
+            overlap = query_set & doc["token_set"]
+            if not overlap:
+                continue
+            bm25 = 0.0
+            for term in query_set:
+                frequency = terms.get(term, 0)
+                if not frequency:
+                    continue
+                df = tag_df.get(term, 0)
+                inverse = math.log(1.0 + (count - df + 0.5) / (df + 0.5))
+                denominator = frequency + k1 * (
+                    1.0 - b + b * doc["length"] / avgdl
+                )
+                bm25 += inverse * frequency * (k1 + 1.0) / denominator
+
+            vector = self._embed(memory.get("content", ""), {
+                term: math.log(1.0 + count / max(1, tag_df.get(term, 0)))
+                for term in query_set
+            })
+            cosine = sum(left * right for left, right in zip(qvector, vector))
+            coverage = len(overlap) / max(1, len(query_set))
+            phrase = 1.0 if query_norm in doc["normalized"] else 0.0
+            direct_entities = len(query_entities & doc["entities"])
+            graph = direct_entities * 0.3
+            neighbors = index["neighbors"]
+            for entity in query_entities:
+                for neighbor, weight in neighbors.get(entity, {}).items():
+                    if neighbor in doc["entities"] and neighbor not in query_entities:
+                        graph += min(int(weight), 5) * 0.025
+
+            age_days = max(0.0, (now - float(memory.get("updated", now))) / 86400.0)
+            recency = 1.0 / (1.0 + age_days / 14.0)
+            strength = math.log1p(max(0.0, float(memory.get("strength", 1.0))))
+            pinned = bool(memory.get("pinned"))
+            score = (
+                0.8 * bm25 + 1.8 * cosine + 0.55 * coverage
+                + 0.9 * phrase + graph + 0.12 * strength
+                + 0.22 * recency + (0.45 if pinned else 0.0)
+            )
+            scored.append({
+                "score": score, "memory": memory,
+                "tokens": doc["token_set"],
+                "components": {
+                    "bm25": round(bm25, 4), "vector": round(cosine, 4),
+                    "coverage": round(coverage, 4), "phrase": phrase,
+                    "graph": round(graph, 4), "recency": round(recency, 4),
+                    "pinned": pinned,
+                },
+                "matched_terms": sorted(overlap),
+            })
+
+        if not scored:
+            return []
+        scored.sort(key=lambda item: item["score"], reverse=True)
+
+        # Greedy MMR-style selection avoids filling context with near duplicates.
+        selected, remaining = [], list(scored)
+        while remaining and len(selected) < k:
+            best_position, best_value = 0, float("-inf")
+            for position, item in enumerate(remaining):
+                redundancy = max(
+                    (self._jaccard(item["tokens"], chosen["tokens"])
+                     for chosen in selected),
+                    default=0.0,
+                )
+                adjusted = item["score"] - (0.4 * redundancy if diversify else 0.0)
+                if adjusted > best_value:
+                    best_position, best_value = position, adjusted
+            selected.append(remaining.pop(best_position))
+
+        out = []
+        for item in selected:
+            memory = item["memory"]
+            out.append({
+                "content": memory.get("content", ""),
+                "score": round(item["score"], 4),
+                "score_components": item["components"],
+                "matched_terms": item["matched_terms"],
+                "id": memory.get("id"),
+                "entities": memory.get("entities", []),
+                "metadata": memory.get("metadata", {}),
+                "pinned": bool(memory.get("pinned")),
+                "created": memory.get("created"),
+                "updated": memory.get("updated"),
+                "source": LABEL,
+            })
         return out
 
     def related(self, entity, k=10):
@@ -291,6 +490,7 @@ class Supermemory:
                 if m.get("pinned") or m["strength"] > floor:
                     kept.append(m)
             self.data["memories"] = kept
+            self._search_index = None
             self.data["edges"] = {}
             for m in kept:
                 ents = m.get("entities", [])
@@ -311,7 +511,9 @@ class Supermemory:
 
 def backfill():
     """Ingest his existing lifetime memory (semantic + episodic). Idempotent."""
-    src = ROOT / "lifetime_memory.json"
+    src = ii_storage.private_file(
+        "lifetime_memory.json", area="state", legacy=ROOT / "lifetime_memory.json"
+    )
     if not src.exists():
         return {"backfilled": 0, "note": "no lifetime_memory.json"}
     data = json.loads(src.read_text())

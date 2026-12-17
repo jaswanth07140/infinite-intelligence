@@ -13,6 +13,7 @@ Only KILL file / `stop` and the log remain.
 """
 import fcntl, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.request, urllib.error
 from pathlib import Path
+import urllib.parse
 import ii_storage
 
 ROOT = Path(__file__).resolve().parent
@@ -24,20 +25,66 @@ TEACHER_CONFIG = Path(os.environ.get(
     "INFINITE_TEACHERS_CONFIG",
     Path.home() / "workspace/infinite-site/infinite-apps/teachers-config.php"))
 
+SENSITIVE_PATH_MARKERS = {
+    ".ssh", ".aws", ".gnupg", ".azure", ".kube", ".netrc", ".npmrc",
+    ".pypirc", "credentials", "secrets",
+}
+SENSITIVE_NAME_MARKERS = (
+    "password", "passwd", "secret", "credential", "private_key",
+    "private-key", "access_token", "access-token", "api_key", "api-key",
+    "gemini-key", "id_rsa", "id_ed25519",
+)
+
+
+def _is_sensitive_path(path):
+    candidate = Path(path).expanduser().resolve()
+    parts = {part.casefold() for part in candidate.parts}
+    name = candidate.name.casefold()
+    if parts & SENSITIVE_PATH_MARKERS:
+        return True
+    if name == ".env" or name.startswith(".env."):
+        return True
+    return any(marker in name for marker in SENSITIVE_NAME_MARKERS)
+
+
+def _sensitive_reads_allowed():
+    return os.environ.get("II_ALLOW_SENSITIVE_READS", "").strip() == "1"
+
+
 def existing_files():
     # Most recently touched first, so payload shrinking drops the
-    # oldest work and keeps what he just made.
-    paths = [p for p in SELF.glob("*") if p.is_file()
-             and not p.name.startswith("improvement_")]
+    # oldest work and keeps what he just made. Never follow symlinks,
+    # read oversized files, or add likely credential material to prompts.
+    paths = []
+    if not SELF.is_dir():
+        return {}
+    for path in SELF.glob("*"):
+        try:
+            if path.is_symlink() or not path.is_file():
+                continue
+            if path.name.startswith("improvement_"):
+                continue
+            if not _sensitive_reads_allowed() and _is_sensitive_path(path):
+                continue
+            if path.stat().st_size > 200_000:
+                continue
+            paths.append(path)
+        except OSError:
+            continue
     out = {}
-    for p in sorted(paths, key=lambda p: p.stat().st_mtime, reverse=True):
-        txt = p.read_text(errors="replace")
+    for path in sorted(paths, key=lambda item: item.stat().st_mtime, reverse=True):
+        try:
+            txt = path.read_text(errors="replace")
+        except OSError:
+            continue
         if len(txt.strip()) < 10:
-            continue  # empty/trivial creations are not work to build on
-        if p.suffix == ".py":
-            try: compile(txt, p.name, "exec")
-            except SyntaxError: continue
-        out[p.name] = txt[:2500]
+            continue
+        if path.suffix == ".py":
+            try:
+                compile(txt, path.name, "exec")
+            except SyntaxError:
+                continue
+        out[path.name] = txt[:2500]
     return out
 
 def _shrink(obj, strcap, listcap):
@@ -387,6 +434,14 @@ class RouterBrain:
         except Exception:
             pass
 
+    @property
+    def provider_count(self):
+        return len(self.sources)
+
+    @property
+    def provider_names(self):
+        return [label for label, _brain in self.sources]
+
     def health_snapshot(self):
         now = time.monotonic()
         return {
@@ -402,7 +457,13 @@ class RouterBrain:
         if not self.sources:
             raise RuntimeError("no AI provider is configured")
         now = time.monotonic()
-        available = [(label, brain) for label, brain in self.sources
+        ordered_sources = self.sources
+        if isinstance(extra, dict) and isinstance(extra.get("agent_provider_index"), int):
+            # Team roles can start from different configured providers, then
+            # fall back through the remaining router in its normal order.
+            offset = extra["agent_provider_index"] % max(1, len(self.sources))
+            ordered_sources = self.sources[offset:] + self.sources[:offset]
+        available = [(label, brain) for label, brain in ordered_sources
                      if self.retry_after.get(label, 0) <= now]
         if not available:
             # If every provider is cooling, probe the earliest recovery
@@ -458,7 +519,7 @@ def web_search(q):
     try:
         cfg = TEACHER_CONFIG.read_text()
         key = re.search(r"'searchapi_key'\s*=>\s*'([^']+)'", cfg).group(1)
-        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.request.quote(q)
+        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.parse.quote(q,safe='')
         req = urllib.request.Request(url, headers={"Authorization": "Bearer " + key,
                                                    "User-Agent": "Mozilla/5.0"})
         data = json.loads(urllib.request.urlopen(req, timeout=60).read())
@@ -469,12 +530,90 @@ def web_search(q):
 
 def read_any(path):
     try:
-        fp = Path(path).expanduser()
+        fp = Path(path).expanduser().resolve()
+        if not _sensitive_reads_allowed() and _is_sensitive_path(fp):
+            raise PermissionError(
+                "reading likely credential files is disabled; set "
+                "II_ALLOW_SENSITIVE_READS=1 only when you intend to share them"
+            )
         if fp.is_dir():
-            return sorted(str(x) for x in fp.iterdir())[:200]
+            entries = []
+            for child in sorted(fp.iterdir(), key=lambda item: item.name.casefold()):
+                try:
+                    if child.is_symlink():
+                        continue
+                    if not _sensitive_reads_allowed() and _is_sensitive_path(child):
+                        continue
+                    entries.append(str(child))
+                    if len(entries) >= 200:
+                        break
+                except OSError:
+                    continue
+            return entries
+        if fp.stat().st_size > 1_000_000:
+            raise ValueError("file is larger than the 1 MB read limit")
         return fp.read_text(errors="replace")[:8000]
-    except Exception as e:
-        return {"error": type(e).__name__}
+    except Exception as exc:
+        return {"error": type(exc).__name__, "detail": str(exc)[:240]}
+
+def doctor():
+    """Inspect local provider setup without network calls or revealing secrets."""
+    report = {
+        "checks_are_static_only": True,
+        "providers": {},
+        "local_models": [],
+        "runtime": {},
+        "notes": [
+            "This command does not contact hosted providers.",
+            "Configured credentials do not prove that a provider is reachable or that a model is available.",
+        ],
+    }
+    config_status = {"file_present": TEACHER_CONFIG.is_file()}
+    if TEACHER_CONFIG.is_file():
+        try:
+            cfg = TEACHER_CONFIG.read_text(errors="replace")
+            for field in ("key", "model", "base_url", "searchapi_key"):
+                config_status[field + "_present"] = bool(
+                    re.search(r"['\"]" + re.escape(field) + r"['\"]\s*=>\s*['\"][^'\"]+['\"]", cfg)
+                )
+            config_status["parseable_text"] = True
+        except OSError as exc:
+            config_status["parseable_text"] = False
+            config_status["error"] = type(exc).__name__
+    else:
+        config_status.update({
+            "key_present": False, "model_present": False,
+            "base_url_present": False, "searchapi_key_present": False,
+        })
+    report["providers"]["teacher_config"] = config_status
+
+    report["providers"]["gemini_key_slot_present"] = bool(
+        os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    )
+    try:
+        import antigravity
+        report["providers"]["gemini_key_slot_present"] = (
+            report["providers"]["gemini_key_slot_present"] or bool(antigravity.gemini_key())
+        )
+        report["providers"]["antigravity_cli_present"] = bool(antigravity.AGY)
+    except Exception:
+        report["providers"]["antigravity_cli_present"] = False
+
+    model_dir = ROOT / "models"
+    if model_dir.is_dir():
+        report["local_models"] = [
+            {"name": p.name, "bytes": p.stat().st_size}
+            for p in sorted(model_dir.glob("*.gguf")) if p.is_file() and not p.is_symlink()
+        ]
+    llama = Path(LLAMA_CLI).expanduser()
+    report["runtime"]["llama_cli_available"] = llama.is_file() or bool(shutil.which("llama-cli"))
+    report["runtime"]["python"] = sys.version.split()[0]
+    report["runtime"]["data_directory"] = str(ii_storage.data_dir())
+    report["runtime"]["state_directory"] = str(ii_storage.state_dir())
+    report["providers"]["vision_fallback_in_router"] = True
+    report["providers"]["pollinations_fallback_in_router"] = True
+    return report
+
 
 def doctor():
     """Inspect local provider setup without network calls or revealing secrets."""

@@ -23,14 +23,15 @@ Usage:
   python3 eval_battery.py --brain groq --limit 3
   python3 eval_battery.py --brain gguf --only math-percent,code-fix-add
 
-Results append to eval_results.jsonl (one JSON object per item, with
-run_id, brain, pass/fail, latency, answer); --overwrite starts it fresh.
-Prints per-item PASS/FAIL + latency and the score x/12 per brain.
+Results append to private eval_results.jsonl (one JSON object per item,
+with run_id, brain, pass/fail/skip, latency, and answer); --overwrite starts
+it fresh. Live summaries include category accuracy and a separate skip count.
 
 Temperature defaults to 0 for repeatability (spark.py generates at 1.0;
-eval is measurement, not generation). Code items execute the model's
-returned code in a subprocess with a 5s timeout, same trust level as
-spark.py running generated files -- only run brains you trust.
+eval is measurement, not generation). Code items are skipped unless
+--allow-code-execution is explicitly supplied. Opt-in execution uses a
+subprocess timeout but is NOT a security sandbox; use a disposable
+low-privilege VM/container and only providers you trust.
 """
 import argparse
 import json
@@ -81,8 +82,8 @@ def extract_code(answer):
 
 def score_code_test(answer, check, allow_execution=False):
     if not allow_execution:
-        return False, ("skipped: model code execution is disabled; use "
-                       "--allow-code-execution only in a disposable low-privilege environment")
+        return None, ("skipped: model code execution is disabled; use "
+                      "--allow-code-execution only in a disposable low-privilege environment")
     code = extract_code(answer)
     if not code:
         return False, "no code in answer"
@@ -277,7 +278,8 @@ def load_questions(path, only=None, limit=None):
 
 
 def run_brain(brain, questions, args, run_id, out_fh):
-    passed = 0
+    passed = failed = skipped = 0
+    category_totals = {}
     pace = brain.pace if args.pace is None else args.pace
     print(f"\n== {brain.label} ({brain.model}) ==")
     for i, q in enumerate(questions):
@@ -299,8 +301,18 @@ def run_brain(brain, questions, args, run_id, out_fh):
                 answer, q["check"],
                 allow_code_execution=getattr(args, "allow_code_execution", False),
             )
-        passed += ok
-        print(f"{'PASS' if ok else 'FAIL'}  {q['id']:<26} {latency:6.1f}s  {detail}")
+        if ok is None:
+            status = "SKIP"
+            skipped += 1
+        elif ok:
+            status = "PASS"
+            passed += 1
+        else:
+            status = "FAIL"
+            failed += 1
+        counts = category_totals.setdefault(q["category"], {"passed": 0, "failed": 0, "skipped": 0})
+        counts[{"PASS": "passed", "FAIL": "failed", "SKIP": "skipped"}[status]] += 1
+        print(f"{status}  {q['id']:<26} {latency:6.1f}s  {detail}")
         if not ok and answer:
             print(f"      answer: {answer[:200]!r}")
         out_fh.write(json.dumps({
@@ -309,12 +321,22 @@ def run_brain(brain, questions, args, run_id, out_fh):
             "brain": brain.label, "model": brain.model,
             "id": q["id"], "category": q["category"],
             "prompt": q["prompt"], "expected": q["expected"],
-            "answer": answer[:2000], "pass": ok, "detail": detail,
+            "answer": answer[:2000], "pass": ok, "status": status, "detail": detail,
             "latency_s": round(latency, 3), "error": error,
         }) + "\n")
         out_fh.flush()
-    print(f"score {brain.label}: {passed}/{len(questions)}")
-    return passed
+    attempted = passed + failed
+    accuracy = (100.0 * passed / attempted) if attempted else 0.0
+    print(f"score {brain.label}: {passed}/{attempted} "
+          f"({accuracy:.1f}%), skipped={skipped}")
+    for category, counts in sorted(category_totals.items()):
+        attempted_category = counts["passed"] + counts["failed"]
+        ratio = (100.0 * counts["passed"] / attempted_category
+                 if attempted_category else 0.0)
+        print(f"  {category:<14} {counts['passed']}/{attempted_category} "
+              f"({ratio:.1f}%), skipped={counts['skipped']}")
+    return {"passed": passed, "failed": failed, "skipped": skipped,
+            "categories": category_totals}
 
 
 def dry_run(questions):
@@ -389,7 +411,9 @@ def main():
         for brain in brains:
             scores[brain.label] = run_brain(brain, questions, args, run_id, out_fh)
     print("\nsummary: " + ", ".join(
-        f"{label} {n}/{len(questions)}" for label, n in scores.items()))
+        f"{label} {stats['passed']}/{stats['passed'] + stats['failed']} "
+        f"passed, {stats['skipped']} skipped"
+        for label, stats in scores.items()))
     print(f"results appended to {args.out} (run_id {run_id})"
           if mode == "a" else f"results written to {args.out} (run_id {run_id})")
     return 0
