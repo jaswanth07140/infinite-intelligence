@@ -30,12 +30,13 @@ faked as physical (same honest bound as experience.py).
 """
 import hashlib, json, random, re, sys, time
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
-WORK = ROOT / "jobs"
-INBOX = ROOT / "task_inbox.json"
-LOG = ROOT / "jobs_experience_log.jsonl"
-REPORT = ROOT / "jobs_report.md"
+WORK = ii_storage.private_directory("jobs", area="data", legacy=ROOT / "jobs")
+INBOX = ii_storage.private_file("task_inbox.json", area="state", legacy=ROOT / "task_inbox.json")
+LOG = ii_storage.private_file("jobs_experience_log.jsonl", area="state", legacy=ROOT / "jobs_experience_log.jsonl")
+REPORT = ii_storage.private_file("jobs_report.md", area="data", legacy=ROOT / "jobs_report.md")
 sys.path.insert(0, str(ROOT))
 
 # Human-style assignment templates per career family: how a person
@@ -69,12 +70,11 @@ def load_inbox():
     return {"next_id": 1, "tasks": []}
 
 def save_inbox(box):
-    INBOX.write_text(json.dumps(box, indent=1))
+    ii_storage.atomic_write_text(INBOX, json.dumps(box, indent=1))
 
 def log(e):
     e["ts"] = time.strftime("%Y-%m-%dT%H:%M:%S")
-    with LOG.open("a") as f:
-        f.write(json.dumps(e) + "\n")
+    ii_storage.append_jsonl(LOG, e)
 
 def infer_career(text):
     """Match a human request to a career by name/keyword."""
@@ -165,7 +165,7 @@ def execute(task):
         score = round(passed / len(checks) * 100)
         if score == 100:
             task.update(status="done", score=100, kind=kind,
-                        artifact=str(path.relative_to(ROOT)),
+                        artifact=str(path.relative_to(WORK)),
                         completed_at=time.strftime("%Y-%m-%dT%H:%M:%S"),
                         checks=[{"name": n, "passed": ok, "detail": det}
                                 for n, ok, det in checks])
@@ -212,7 +212,7 @@ def write_report(box=None):
                          f"— latest: \"{ts[-1]['ask'][:80]}\" → {ts[-1]['artifact']}")
         else:
             lines.append(f"- {career} ({family}): no completed task yet")
-    REPORT.write_text("\n".join(lines) + "\n")
+    ii_storage.atomic_write_text(REPORT, "\n".join(lines) + "\n")
     return len(done), len(tasks), len(per_job)
 
 if __name__ == "__main__":

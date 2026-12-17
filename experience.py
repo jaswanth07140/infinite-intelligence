@@ -31,9 +31,11 @@ import sys, time, wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-WORK = ROOT / "experience"
-STATE = ROOT / "experience_state.json"
-LOG = ROOT / "experience_log.jsonl"
+import ii_storage
+WORK = ii_storage.private_directory("experience", area="data", legacy=ROOT / "experience")
+STATE = ii_storage.private_file("experience_state.json", area="state", legacy=ROOT / "experience_state.json")
+LOG = ii_storage.private_file("experience_log.jsonl", area="state", legacy=ROOT / "experience_log.jsonl")
+REPORT = ii_storage.private_file("experience_report.md", area="data", legacy=ROOT / "experience_report.md")
 SHIFTS = 3  # shifts per career to graduate
 
 sys.path.insert(0, str(ROOT))
@@ -59,12 +61,11 @@ def load_state():
             "started": time.strftime("%Y-%m-%dT%H:%M:%S")}
 
 def save_state(s):
-    STATE.write_text(json.dumps(s, indent=1))
+    ii_storage.atomic_write_text(STATE, json.dumps(s, indent=1))
 
 def log(e):
     e["ts"] = time.strftime("%Y-%m-%dT%H:%M:%S")
-    with LOG.open("a") as f:
-        f.write(json.dumps(e) + "\n")
+    ii_storage.append_jsonl(LOG, e)
 
 def teacher_lesson(career, failed):
     """Luna + Nova remediation lesson, labeled, teachers never engine."""
@@ -275,7 +276,7 @@ def run_shift(career, shift, attempt=1):
     passed = sum(1 for _, ok, _ in checks if ok)
     score = round(passed/len(checks)*100)
     return {"career": career, "shift": shift, "attempt": attempt, "kind": kind,
-            "artifact": str(path.relative_to(ROOT)), "score": score,
+            "artifact": str(path.relative_to(WORK)), "score": score,
             "checks": [{"name": n, "passed": ok, "detail": d} for n, ok, d in checks]}
 
 def run(n=6):
@@ -314,7 +315,7 @@ def write_report(st):
         if not r: lines.append(f"- {career}: not started"); continue
         scores = [r["shifts"].get(str(s), {}).get("score", "-") for s in range(1, SHIFTS+1)]
         lines.append(f"- {career} ({family}): shifts {scores} {'🎓' if r['graduated'] else ''}")
-    (ROOT / "experience_report.md").write_text("\n".join(lines) + "\n")
+    ii_storage.atomic_write_text(REPORT, "\n".join(lines) + "\n")
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"

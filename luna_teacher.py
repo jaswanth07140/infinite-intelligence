@@ -22,6 +22,7 @@ Luna wears her name only after retrain scores >=9/12 held-out
 """
 import json, subprocess, sys, time, urllib.request
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
 TEACHER_DIR = ROOT / "models" / "teachers"
@@ -30,14 +31,14 @@ LUNA_PORT = 8092
 LUNA_SERVER = f"http://127.0.0.1:{LUNA_PORT}"
 DATASET = (Path.home() / "workspace/zero-jarvis/engine-poc/"
            "kaggle-pack/vision_dataset.json")
-LOG = ROOT / "luna_teacher_log.jsonl"
+LOG = ii_storage.private_file("luna_teacher_log.jsonl", area="state", legacy=ROOT / "luna_teacher_log.jsonl")
+SERVER_LOG = ii_storage.private_file("luna-server.log", area="state", legacy=ROOT / "luna-server.log")
 LABEL = "Luna teacher (labeled teacher, never engine)"
 
 def log(entry):
     entry["ts"] = time.strftime("%Y-%m-%dT%H:%M:%S")
     entry["teacher"] = LABEL
-    with LOG.open("a") as f:
-        f.write(json.dumps(entry) + "\n")
+    ii_storage.append_jsonl(LOG, entry)
     return entry
 
 def status():
@@ -73,9 +74,14 @@ def teach_dataset(limit=None):
                 "source_rows": len(rows)})
 
 def _server_up():
+    """Health is not identity: accept only the exact configured Luna GGUF."""
     try:
         with urllib.request.urlopen(LUNA_SERVER + "/health", timeout=2) as r:
-            return json.loads(r.read()).get("status") == "ok"
+            if json.loads(r.read()).get("status") != "ok":
+                return False
+        with urllib.request.urlopen(LUNA_SERVER + "/props", timeout=2) as r:
+            model = json.loads(r.read()).get("model_path")
+        return bool(model) and Path(model).resolve() == LUNA_GGUF.resolve()
     except Exception:
         return False
 
@@ -102,7 +108,7 @@ class LunaBrain:
             server = Path.home() / "llama.cpp/current/llama-server"
             if not server.exists():
                 raise RuntimeError("llama-server missing")
-            with open(ROOT / "luna-server.log", "ab") as lf:
+            with open(SERVER_LOG, "ab") as lf:
                 subprocess.Popen([str(server), "-m", str(LUNA_GGUF),
                     "--host", "127.0.0.1", "--port", str(LUNA_PORT),
                     "-c", "2048", "-t", "3", "-tb", "3", "-fa", "on",

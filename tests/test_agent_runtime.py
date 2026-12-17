@@ -1,3 +1,4 @@
+import os
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -75,6 +76,62 @@ class AgentRuntimeTests(unittest.TestCase):
             self.assertFalse(result["ok"])
             self.assertEqual(target.read_text(), "original")
             self.assertFalse(list(Path(tmp).glob(".ii-write-*.tmp")))
+    def test_read_file_rejects_oversized_input(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            (Path(tmp) / "large.txt").write_bytes(b"x" * 1_000_001)
+            result = runtime.call("read_file", {"path": "large.txt"})
+            self.assertFalse(result["ok"])
+            self.assertIn("read limit", result["error"])
+
+    def test_write_file_limit_and_private_permissions(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            too_large = runtime.call("write_file", {
+                "path": "large.txt", "content": "x" * 1_000_001
+            })
+            self.assertFalse(too_large["ok"])
+            self.assertFalse((Path(tmp) / "large.txt").exists())
+            saved = runtime.call("write_file", {
+                "path": "private.txt", "content": "small"
+            })
+            self.assertTrue(saved["ok"])
+            if os.name == "posix":
+                self.assertEqual((Path(tmp) / "private.txt").stat().st_mode & 0o777, 0o600)
+
+    def test_append_caps_per_call_and_total_size(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            too_large = runtime.call("append_file", {
+                "path": "new.txt", "content": "x" * 250_001
+            })
+            self.assertFalse(too_large["ok"])
+            target = Path(tmp) / "near-limit.txt"
+            target.write_bytes(b"x" * 4_900_000)
+            over_total = runtime.call("append_file", {
+                "path": "near-limit.txt", "content": "y" * 200_000
+            })
+            self.assertFalse(over_total["ok"])
+            self.assertEqual(target.stat().st_size, 4_900_000)
+
+    def test_directory_listing_is_bounded(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            for index in range(205):
+                (Path(tmp) / f"item-{index:03}.txt").write_text("x")
+            result = runtime.call("list_files", {"path": "."})
+            self.assertTrue(result["ok"])
+            self.assertEqual(len(result["result"]["entries"]), 200)
+            self.assertTrue(result["result"]["truncated"])
+
+    def test_oversized_search_and_fetch_inputs_are_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            runtime = AgentRuntime(workspace=tmp, mode="workspace")
+            search = runtime.call("web_search", {"query": "x" * 4_001})
+            self.assertFalse(search["ok"])
+            fetch = runtime.call("fetch_url", {"url": "https://example.com/" + "x" * 8_200})
+            self.assertFalse(fetch["ok"])
+
     def test_fetch_url_rejects_local_addresses(self):
         with tempfile.TemporaryDirectory() as tmp:
             runtime = AgentRuntime(workspace=tmp, mode="workspace")

@@ -24,12 +24,13 @@ these tracks, tracked forever, never claimed beyond the checks.
 Luna is the teacher for remediation (luna_teacher.py); his own
 GGUF remains his only engine.
 """
-import json, subprocess, sys, time
+import json, os, subprocess, sys, time
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
-STATE = ROOT / "mastery_state.json"
-LOG = ROOT / "mastery_log.jsonl"
+STATE = ii_storage.private_file("mastery_state.json", area="state", legacy=ROOT / "mastery_state.json")
+LOG = ii_storage.private_file("mastery_log.jsonl", area="state", legacy=ROOT / "mastery_log.jsonl")
 sys.path.insert(0, str(ROOT))
 
 CODE_TASKS = {
@@ -59,12 +60,11 @@ def load_state():
             "started": time.strftime("%Y-%m-%dT%H:%M:%S")}
 
 def save_state(s):
-    STATE.write_text(json.dumps(s, indent=1))
+    ii_storage.atomic_write_text(STATE, json.dumps(s, indent=1))
 
 def log(entry):
     entry["ts"] = time.strftime("%Y-%m-%dT%H:%M:%S")
-    with LOG.open("a") as f:
-        f.write(json.dumps(entry) + "\n")
+    ii_storage.append_jsonl(LOG, entry)
     return entry
 
 def subject_facts():
@@ -104,12 +104,21 @@ def check_subject(subject, state):
          "questions": len(questions), "mastered": score == 100})
     return score, len(questions)
 
-def judge_code(task, path):
+def judge_code(task, path, allow_execution=None):
+    """Judge code only after explicit opt-in; disabled checks never grant mastery."""
     desc, test = CODE_TASKS[task]
     code = Path(path).read_text()
+    enabled = (bool(allow_execution) if allow_execution is not None else
+               os.environ.get("II_ALLOW_CODE_EXPERT_EXECUTION", "").strip() == "1")
+    if not enabled:
+        return log({
+            "event": "code_mastery", "task": task, "passed": None,
+            "status": "execution_disabled", "file": str(path),
+            "detail": "Set II_ALLOW_CODE_EXPERT_EXECUTION=1 only in a disposable low-privilege VM/container.",
+        })
     runner = code + "\n" + test + "\nprint('PASS')\n"
     try:
-        r = subprocess.run([sys.executable, "-c", runner],
+        r = subprocess.run([sys.executable, "-I", "-c", runner],
                            capture_output=True, text=True, timeout=30)
         ok = r.returncode == 0 and "PASS" in r.stdout
         detail = (r.stdout + r.stderr).strip()[-300:]

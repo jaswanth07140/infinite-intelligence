@@ -28,16 +28,20 @@ Shape (same laws as school/experience/jobs):
 
 CLI: code_expert.py status|list|run [n]|task <id>
 Artifacts: code_expert/<id>/ (assignment.md, attemptN.py, solution.py)
-State: code_expert_state.json · Log: code_expert_log.jsonl
-Report: CODE_EXPERT.md
+State, logs, artifacts, and reports are migrated to private XDG data/state.
+Model-written code is not executed by default. Set
+II_ALLOW_CODE_EXPERT_EXECUTION=1 only in a disposable low-privilege VM/container;
+this enables execution but is not a sandbox.
 """
-import json, re, subprocess, sys, time, urllib.request
+import json, os, re, subprocess, sys, time, urllib.request
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
-STATE = ROOT / "code_expert_state.json"
-LOG = ROOT / "code_expert_log.jsonl"
-OUT = ROOT / "code_expert"
+STATE = ii_storage.private_file("code_expert_state.json", area="state", legacy=ROOT / "code_expert_state.json")
+LOG = ii_storage.private_file("code_expert_log.jsonl", area="state", legacy=ROOT / "code_expert_log.jsonl")
+OUT = ii_storage.private_directory("code_expert", area="data", legacy=ROOT / "code_expert")
+REPORT = ii_storage.private_file("CODE_EXPERT.md", area="data", legacy=ROOT / "CODE_EXPERT.md")
 ENGINE = "http://127.0.0.1:8091"
 HIS_GGUF = ROOT / "models" / "infinite-code-7b.gguf"
 MAX_ATTEMPTS = 3
@@ -244,15 +248,12 @@ def load_state():
 
 
 def save_state(s):
-    tmp = STATE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(s, indent=1))
-    tmp.replace(STATE)
+    ii_storage.atomic_write_text(STATE, json.dumps(s, indent=1))
 
 
 def log(entry):
     entry["ts"] = time.strftime("%Y-%m-%dT%H:%M:%S")
-    with LOG.open("a") as f:
-        f.write(json.dumps(entry) + "\n")
+    ii_storage.append_jsonl(LOG, entry)
     return entry
 
 
@@ -292,17 +293,30 @@ def extract_code(text):
     return code + "\n"
 
 
-def judge(code, tests, banned):
-    """Execute each test separately. Returns (score, failures)."""
+def code_execution_enabled(allow_execution=None):
+    """Model-written solutions execute only after an explicit opt-in."""
+    if allow_execution is not None:
+        return bool(allow_execution)
+    return os.environ.get("II_ALLOW_CODE_EXPERT_EXECUTION", "").strip() == "1"
+
+
+def judge(code, tests, banned, allow_execution=None):
+    """Execute tests only with explicit opt-in; None score means skipped."""
     failures = []
     for b in banned:
         if b in code:
             failures.append(f"banned construct used: {b}")
+    if not code_execution_enabled(allow_execution):
+        failures.append(
+            "execution disabled; set II_ALLOW_CODE_EXPERT_EXECUTION=1 "
+            "only in a disposable low-privilege VM/container"
+        )
+        return None, failures
     passed = 0
     for t in tests:
         runner = code + "\n" + t + "\nprint('PASS')\n"
         try:
-            r = subprocess.run([sys.executable, "-c", runner],
+            r = subprocess.run([sys.executable, "-I", "-c", runner],
                                capture_output=True, text=True, timeout=20)
             if r.returncode == 0 and "PASS" in r.stdout:
                 passed += 1
@@ -342,6 +356,20 @@ def run_task(task, state):
         code = extract_code(raw)
         (folder / f"attempt{rec['attempts']}.py").write_text(code)
         score, failures = judge(code, tests, banned)
+        if score is None:
+            rec["execution_skipped"] = True
+            rec["last_score"] = None
+            save_state(state)
+            log({"event": "code_expert_attempt", "task": tid,
+                 "category": cat, "attempt": rec["attempts"],
+                 "score": None, "status": "execution_disabled",
+                 "teacher": teacher,
+                 "brain": "his own GGUF infinite-code-7b.gguf",
+                 "failures": failures[:3]})
+            return {"task": tid, "status": "execution_disabled",
+                    "score": None, "mastered": False,
+                    "attempts": rec["attempts"]}
+        rec["execution_skipped"] = False
         rec["best_score"] = max(rec["best_score"], score)
         rec["last_score"] = score
         log({"event": "code_expert_attempt", "task": tid,
@@ -409,7 +437,7 @@ def write_report(state):
               "through their labeled slots until their files land. "
               "Expert = 100 on every executed check here, growing "
               "task set; never claimed beyond the checks."]
-    (ROOT / "CODE_EXPERT.md").write_text("\n".join(lines) + "\n")
+    ii_storage.atomic_write_text(REPORT, "\n".join(lines) + "\n")
     return st
 
 

@@ -23,6 +23,7 @@ No stock model ever answers under Nova's name.
 """
 import json, os, subprocess, urllib.request
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
 TEACHERS_DIR = ROOT / "teachers"
@@ -30,6 +31,7 @@ NOVA_GGUF = TEACHERS_DIR / "nova-14b.gguf"
 PORT = 8092
 URL = os.environ.get("NOVA_TEACHER_URL", f"http://127.0.0.1:{PORT}")
 LABEL = "Nova teacher (14B, labeled teacher - never the engine)"
+SERVER_LOG = ii_storage.private_file("nova-teacher-server.log", area="state", legacy=ROOT / "nova-teacher-server.log")
 
 # Mastery curriculum Nova teaches (with Luna): everything, beyond the
 # graduated 381 units. Lessons are labeled Nova-taught in memory.
@@ -71,9 +73,9 @@ def _server_model():
 
 
 def _ready():
-    # Exact-model rule: a server counts only if it serves Nova's file
-    # (local path match) or, for a remote NOVA_TEACHER_URL, reports a
-    # nova-named model. Health alone never counts.
+    # A model name containing "nova" is not proof of model identity.
+    # Local servers must report the exact GGUF path. Remote servers are
+    # accepted only when their exact reported path is pinned by the operator.
     model = _server_model()
     if not model:
         return False
@@ -81,8 +83,9 @@ def _ready():
         try:
             return Path(model).resolve() == NOVA_GGUF.resolve()
         except Exception:
-            pass
-    return "nova" in Path(model).name.lower()
+            return False
+    expected = os.environ.get("NOVA_EXPECTED_MODEL_PATH", "").strip()
+    return bool(expected) and model == expected
 
 
 def _ensure_server():
@@ -102,7 +105,7 @@ def _ensure_server():
         free = 0
     if free < NOVA_GGUF.stat().st_size + 1_000_000_000:
         return False
-    with open(ROOT / "nova-teacher-server.log", "ab") as lf:
+    with open(SERVER_LOG, "ab") as lf:
         subprocess.Popen([str(server), "-m", str(NOVA_GGUF),
                           "--host", "127.0.0.1", "--port", str(PORT),
                           "-c", "2048", "-t", "3", "-tb", "3",
