@@ -11,7 +11,7 @@ brain until his 7B is served; key read from teachers-config.php,
 never printed) -> nothing. Offline = no generation, no placeholder.
 Only KILL file / `stop` and the log remain.
 """
-import fcntl, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.request, urllib.error
+import fcntl, hashlib, ipaddress, json, os, re, shutil, subprocess, sys, time, urllib.request, urllib.error
 from pathlib import Path
 import urllib.parse
 import ii_storage
@@ -540,6 +540,11 @@ def normalize_search_results(results, limit=8):
             host = parsed.hostname.encode("idna").decode("ascii").lower().rstrip(".")
             if not host or host == "localhost" or host.endswith((".localhost", ".local", ".internal", ".lan")):
                 continue
+            try:
+                if not ipaddress.ip_address(host).is_global:
+                    continue
+            except ValueError:
+                pass
             port = parsed.port
             if port is not None and not 1 <= port <= 65535:
                 continue
@@ -553,7 +558,7 @@ def normalize_search_results(results, limit=8):
             continue
         seen.add(url)
         normalized.append({
-            "source_id": f"S{len(normalized) + 1}",
+            "source_id": "SRC-" + hashlib.sha256(url.encode("utf-8")).hexdigest()[:12],
             "title": str(item.get("title") or host)[:300],
             "link": url,
             "host": host,
