@@ -23,14 +23,15 @@ Usage:
   python3 eval_battery.py --brain groq --limit 3
   python3 eval_battery.py --brain gguf --only math-percent,code-fix-add
 
-Results append to eval_results.jsonl (one JSON object per item, with
-run_id, brain, pass/fail, latency, answer); --overwrite starts it fresh.
-Prints per-item PASS/FAIL + latency and the score x/12 per brain.
+Results append to private eval_results.jsonl (one JSON object per item,
+with run_id, brain, pass/fail/skip, latency, and answer); --overwrite starts
+it fresh. Live summaries include category accuracy and a separate skip count.
 
 Temperature defaults to 0 for repeatability (spark.py generates at 1.0;
-eval is measurement, not generation). Code items execute the model's
-returned code in a subprocess with a 5s timeout, same trust level as
-spark.py running generated files -- only run brains you trust.
+eval is measurement, not generation). Code items are skipped unless
+--allow-code-execution is explicitly supplied. Opt-in execution uses a
+subprocess timeout but is NOT a security sandbox; use a disposable
+low-privilege VM/container and only providers you trust.
 """
 import argparse
 import json
