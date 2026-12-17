@@ -13,12 +13,13 @@ Only KILL file / `stop` and the log remain.
 """
 import fcntl, hashlib, json, os, re, subprocess, sys, time, urllib.request, urllib.error
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
-SELF = ROOT / "self"
-LOG = ROOT / "provenance.jsonl"
-STATE = ROOT / "state.json"
-KILL = ROOT / "KILL"
+SELF = ii_storage.private_directory("self", area="data", legacy=ROOT / "self")
+LOG = ii_storage.private_file("provenance.jsonl", area="state", legacy=ROOT / "provenance.jsonl")
+STATE = ii_storage.private_file("state.json", area="state", legacy=ROOT / "state.json")
+KILL = ii_storage.private_file("KILL", area="state", legacy=ROOT / "KILL")
 TEACHER_CONFIG = Path(os.environ.get(
     "INFINITE_TEACHERS_CONFIG",
     Path.home() / "workspace/infinite-site/infinite-apps/teachers-config.php"))
@@ -228,7 +229,7 @@ def _ensure_llama_server(gguf):
     if not server.exists():
         return False
     try:
-        with open(ROOT / "llama-server.log", "ab") as lf:
+        with open(ii_storage.state_dir() / "llama-server.log", "ab") as lf:
             subprocess.Popen([str(server), "-m", str(gguf),
                 "--host", "127.0.0.1", "--port", "8091", "-c", "2048",
                 "-t", "3", "-tb", "3", "-fa", "on", "--no-webui"],
@@ -422,7 +423,7 @@ def _life_hook(gen, target_name, ok, brain_label, thought):
 
 def run(generations=5):
     SELF.mkdir(exist_ok=True)
-    _lock = open(ROOT / ".lock", "w")
+    _lock = open(ii_storage.state_dir() / ".spark.lock", "w")
     try:
         fcntl.flock(_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError:
