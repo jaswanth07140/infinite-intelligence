@@ -105,7 +105,7 @@ class GeminiTeacherBrain:
                     raise RuntimeError("Gemini response exceeded 2 MB")
                 data = json.loads(raw.decode("utf-8"))
                 text = data["candidates"][0]["content"]["parts"][0]["text"]
-                idea = spark.parse(text)
+                idea = spark.parse(text, strict=spark._is_agent_request(extra))
                 idea["_brain"] = f"Gemini teacher {model} (Antigravity free route, labeled)"
                 return idea
             except Exception as e:
@@ -130,7 +130,7 @@ class AgyBrain:
         if "authentication required" in (out + r.stderr).lower() or not out:
             raise RuntimeError("agy sign-in needed: run `agy` once and "
                                "sign in with Google (owner step)")
-        idea = spark.parse(out)
+        idea = spark.parse(out, strict=spark._is_agent_request(extra))
         idea["_brain"] = self.name
         return idea
 
