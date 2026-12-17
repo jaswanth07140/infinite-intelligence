@@ -161,7 +161,12 @@ def append_jsonl(path: str | Path, value: dict) -> None:
     try:
         if os.name == "posix":
             os.fchmod(fd, 0o600)
-        line = json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n"
-        os.write(fd, line.encode("utf-8"))
+        payload = (json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+        view = memoryview(payload)
+        while view:
+            written = os.write(fd, view)
+            if written <= 0:
+                raise OSError("could not append complete JSONL record")
+            view = view[written:]
     finally:
         os.close(fd)
