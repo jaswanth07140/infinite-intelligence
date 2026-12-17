@@ -387,6 +387,14 @@ class RouterBrain:
         except Exception:
             pass
 
+    @property
+    def provider_count(self):
+        return len(self.sources)
+
+    @property
+    def provider_names(self):
+        return [label for label, _brain in self.sources]
+
     def health_snapshot(self):
         now = time.monotonic()
         return {
@@ -402,7 +410,13 @@ class RouterBrain:
         if not self.sources:
             raise RuntimeError("no AI provider is configured")
         now = time.monotonic()
-        available = [(label, brain) for label, brain in self.sources
+        ordered_sources = self.sources
+        if isinstance(extra, dict) and isinstance(extra.get("agent_provider_index"), int):
+            # Team roles can start from different configured providers, then
+            # fall back through the remaining router in its normal order.
+            offset = extra["agent_provider_index"] % max(1, len(self.sources))
+            ordered_sources = self.sources[offset:] + self.sources[:offset]
+        available = [(label, brain) for label, brain in ordered_sources
                      if self.retry_after.get(label, 0) <= now]
         if not available:
             # If every provider is cooling, probe the earliest recovery
