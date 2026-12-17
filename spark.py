@@ -478,14 +478,22 @@ def run(generations=5):
             target = SELF / idea["file"]
             if target.exists():
                 target = SELF / f"{target.stem}_{gen}.py"
-            target.write_text(idea["code"])
+            ii_storage.atomic_write_text(target, idea["code"])
+            executed = False
+            execute_generated = os.environ.get("II_EXECUTE_GENERATED", "").strip() == "1"
             try:
-                if target.suffix == ".py":
-                    r = subprocess.run([sys.executable, str(target)], capture_output=True,
+                if target.suffix in {".py", ".sh"} and not execute_generated:
+                    ok = True
+                    out = ("saved without execution; set II_EXECUTE_GENERATED=1 "
+                           "only in a disposable low-privilege environment")
+                elif target.suffix == ".py":
+                    executed = True
+                    r = subprocess.run([sys.executable, "-I", str(target)], capture_output=True,
                                        text=True, cwd=SELF, timeout=30, stdin=subprocess.DEVNULL)
                     ok = r.returncode == 0
                     out = (r.stdout + r.stderr).strip()
                 elif target.suffix == ".sh":
+                    executed = True
                     r = subprocess.run(["bash", str(target)], capture_output=True,
                                        text=True, cwd=SELF, timeout=30, stdin=subprocess.DEVNULL)
                     ok = r.returncode == 0
@@ -500,24 +508,26 @@ def run(generations=5):
             extra = {"life": env, "supermemory": sm_ctx, "file": target.name, "code": idea["code"], "output": out[:2000]}
         if idea is None:
             state["generation"] = gen + 1
-            STATE.write_text(json.dumps(state, indent=2))
+            ii_storage.atomic_write_text(STATE, json.dumps(state, indent=2))
             continue
         brain_label = idea.pop("_brain", brain.name)
+        verified = bool(ok and (executed or target.suffix not in {".py", ".sh"}))
         log({"event": "generation", "generation": gen, "brain": brain_label,
              "created": target.name, "attempts": attempt,
              "sha256": hashlib.sha256(idea["code"].encode()).hexdigest()[:12],
-             "ran_ok": ok, "output": out[:500]})
+             "ran_ok": verified, "executed": executed, "output": out[:500]})
         try:
             import antigravity
             antigravity.record_artifact(
                 "creation", f"generation {gen}: {target.name}",
                 f"brain={brain_label} ran_ok={ok} output={out[:300]}",
-                ok=ok)
+                ok=verified)
         except Exception:
             pass
-        state["created"].append({"generation": gen, "file": target.name, "ran_ok": ok})
+        state["created"].append({"generation": gen, "file": target.name,
+                                 "ran_ok": verified, "executed": executed})
         state["generation"] = gen + 1
-        STATE.write_text(json.dumps(state, indent=2))
+        ii_storage.atomic_write_text(STATE, json.dumps(state, indent=2))
         try:
             import supermemory
             supermemory.Supermemory().add(
@@ -528,7 +538,7 @@ def run(generations=5):
                           "file": target.name, "ran_ok": ok})
         except Exception:
             pass
-        _life_hook(gen, target.name, ok, brain_label, idea.get("thought"))
+        _life_hook(gen, target.name, verified, brain_label, idea.get("thought"))
     return state
 
 if __name__ == "__main__":
