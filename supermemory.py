@@ -98,9 +98,7 @@ class Supermemory:
         self.data.setdefault("profiles", {})
 
     def save(self):
-        tmp = STORE.with_suffix(".tmp")
-        tmp.write_text(json.dumps(self.data, indent=1))
-        tmp.replace(STORE)
+        ii_storage.atomic_write_text(STORE, json.dumps(self.data, indent=1))
 
     # ------------------------------------------------------------ remote
     def _api(self, path, payload):
