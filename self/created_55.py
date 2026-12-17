@@ -3,8 +3,8 @@ import os
 import subprocess
 
 # Define the Owner's command
-Owner_command = [
-    "Owner",
+owner_command = [
+    "owner",
     "do",
     "everything",
     "search",
@@ -14,7 +14,7 @@ Owner_command = [
 ]
 
 # Execute the command
-result = subprocess.run(Owner_command, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+result = subprocess.run(owner_command, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
 stdout, stderr = result.communicate()
 
 # Print the output

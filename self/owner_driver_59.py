@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Owner_driver.py – a minimal “do everything” helper.
+owner_driver.py – a minimal “do everything” helper.
 
 Usage:
-    python Owner_driver.py search <pattern> [create <new_name>.py]
+    python owner_driver.py search <pattern> [create <new_name>.py]
 """
 
 import sys

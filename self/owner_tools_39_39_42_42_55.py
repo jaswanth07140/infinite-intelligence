@@ -1,10 +1,10 @@
-import Owner_tools_39_39_42_51_52
-import Owner_tools_39_39_42_51_52
-import Owner_tools_39_39_42_42.py
+import owner_tools_39_39_42_51_52
+import owner_tools_39_39_42_51_52
+import owner_tools_39_39_42_42.py
 import new_module.py
 import awesome_module_37.py
 import awesome_module.py
-import Owner_tools_36_36.py
+import owner_tools_36_36.py
 import created_35.py
 import created_34.py
 import created_34.py

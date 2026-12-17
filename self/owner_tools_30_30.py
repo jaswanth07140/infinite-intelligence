@@ -1,1 +1,1 @@
-python Owner_tools.py <command> [options]
+python owner_tools.py <command> [options]

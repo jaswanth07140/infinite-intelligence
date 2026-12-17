@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """
-Owner_tools_33.py – a tiny wrapper that runs the “search” command
-of Owner_tools.py.
+owner_tools_33.py – a tiny wrapper that runs the “search” command
+of owner_tools.py.
 
 Usage (run this file):
-    python Owner_tools_33.py
+    python owner_tools_33.py
 
 It will search all *.py files under the current working directory for
 the regex pattern “train” and print the matches, exactly like running:
 
-    python Owner_tools.py search "train"
+    python owner_tools.py search "train"
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ from pathlib import Path
 
 def run_search(pattern: str, directory: Path | None = None) -> None:
     """
-    Execute the Owner_tools.py script with the “search” sub‑command.
+    Execute the owner_tools.py script with the “search” sub‑command.
 
     Parameters
     ----------
@@ -29,10 +29,10 @@ def run_search(pattern: str, directory: Path | None = None) -> None:
         The regular‑expression pattern to look for.
     directory:
         Optional base directory for the search. If omitted, the current
-        working directory is used (the behaviour of Owner_tools.py).
+        working directory is used (the behaviour of owner_tools.py).
     """
     # Build the argument list exactly as the command‑line tool expects.
-    args = [sys.executable, "Owner_tools.py", "search", pattern]
+    args = [sys.executable, "owner_tools.py", "search", pattern]
 
     # If a specific directory was requested, we tell the helper to start
     # there by changing the working directory for the subprocess.

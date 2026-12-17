@@ -1,5 +1,5 @@
 {
- "grade_index": 2,
+ "grade_index": 12,
  "units": {
   "PreK|Math|Counting 1-10": {
    "attempts": [
@@ -351,15 +351,1299 @@
     }
    ],
    "score": 100
+  },
+  "Grade 1|Music|Beat and tempo": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 1|Health/PE|Safety": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 1|Computer Science|Sequences": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 2|Math|Addition/subtraction to 100": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 2|Math|Money and time": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 2|ELA|Verbs and adjectives": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 2|Science|Habitats": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 2|Social Studies|Continents": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 2|Art|Texture": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 2|Music|Melody": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 2|Health/PE|Exercise": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 2|Computer Science|Loops": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|Math|Multiplication": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|Math|Fractions": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|ELA|Paragraphs": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|Science|Life cycles": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|Science|Forces": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|Social Studies|Communities and government": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|Art|Symmetry in art": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|Music|Note values": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|Health/PE|Bones and muscles": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 3|Computer Science|Debugging": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|Math|Multi-digit multiplication": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|Math|Decimals": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|ELA|Main idea and details": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|Science|Energy": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|Science|Earth's layers": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|Social Studies|Regions of the United States": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|Art|Perspective": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|Music|Scales": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|Health/PE|Nutrition labels": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 4|Computer Science|Variables": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|Math|Fraction operations": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|Math|Volume": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|ELA|Figurative language": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|Science|Ecosystems": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|Science|Solar system": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|Social Studies|Early America": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|Art|Art history: ancient art": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|Music|Harmony": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|Health/PE|First aid basics": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 5|Computer Science|Conditionals": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|Math|Ratios and proportions": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 100
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|Math|Integers": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|ELA|Argument writing": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|Science|Cells": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|Science|Plate tectonics": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|Social Studies|Ancient civilizations": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|Art|Elements of design": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|Music|Music notation": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|Health/PE|Puberty and health": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 6|Computer Science|Functions": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|Math|Pre-algebra: equations": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|Math|Probability": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|ELA|Literary analysis": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|Science|Genetics basics": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|Science|Chemical reactions": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|Social Studies|World geography and cultures": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|Art|Color theory deep": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|Music|Chords": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|Health/PE|Mental health": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 7|Computer Science|Data and lists": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|Math|Linear functions": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|Math|Pythagorean theorem": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|ELA|Research writing": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|Science|Newton's laws": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|Science|Evolution": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|Social Studies|U.S. Constitution": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|Art|Art movements": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|Music|Music history": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|Health/PE|Substance safety": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 8|Computer Science|Algorithms and sorting": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|Math|Algebra I: quadratics": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|Math|Systems of equations": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|ELA|Shakespeare and drama": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|Science|Biology: photosynthesis": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|Science|Cellular respiration": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|Social Studies|World history: empires": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|Art|Drawing from observation": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|Music|Music theory I": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|Health/PE|Fitness planning": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 9|Computer Science|Python programming": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|Math|Geometry: proofs": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|Math|Trigonometry basics": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|ELA|World literature": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|Science|Chemistry: periodic table": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|Science|Chemical bonding": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|Social Studies|Modern world history": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|Art|Digital art": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|Music|Composition": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|Health/PE|Disease prevention": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 10|Computer Science|Data structures": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 11|Math|Algebra II: logarithms": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 11|Math|Statistics": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 11|ELA|American literature": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 11|Science|Physics: mechanics": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 11|Science|Electricity": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
+  },
+  "Grade 11|Social Studies|U.S. history": {
+   "attempts": [
+    {
+     "kind": "pretest",
+     "score": 0
+    },
+    {
+     "kind": "quiz",
+     "score": 100
+    }
+   ],
+   "score": 100
   }
  },
  "finals": {
   "PreK": 100,
-  "Kindergarten": 100
+  "Kindergarten": 100,
+  "Grade 1": 100,
+  "Grade 2": 100,
+  "Grade 3": 100,
+  "Grade 4": 100,
+  "Grade 5": 100,
+  "Grade 6": 100,
+  "Grade 7": 100,
+  "Grade 8": 100,
+  "Grade 9": 100,
+  "Grade 10": 100
  },
  "graduated": false,
  "started": "2026-12-16T20:36:34",
- "lessons_done": 27,
- "quizzes_taken": 56,
+ "lessons_done": 125,
+ "quizzes_taken": 262,
  "retakes": 0
 }

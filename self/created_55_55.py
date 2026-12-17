@@ -1,7 +1,7 @@
-Owner_command = [
-    "Owner",
+owner_command = [
+    "owner",
     "do", "everything",
     "search", "anything",
     "create", "anything"
 ]
-result = subprocess.run(Owner_command, ...)
+result = subprocess.run(owner_command, ...)

@@ -104,3 +104,317 @@
 {"event": "quiz", "grade": "Grade 1", "subject": "Art", "unit": "Warm and cool colors", "kind": "pretest", "score": 0, "t": "2026-12-16T16:08:03"}
 {"event": "lesson", "grade": "Grade 1", "subject": "Art", "unit": "Warm and cool colors", "facts_taught": 1, "wiki": "Color theory", "wiki_extract_chars": 645, "remediation": false, "t": "2026-12-16T16:08:13"}
 {"event": "quiz", "grade": "Grade 1", "subject": "Art", "unit": "Warm and cool colors", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:08:13"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Music", "unit": "Beat and tempo", "kind": "pretest", "score": 0, "t": "2026-12-16T21:15:39"}
+{"event": "lesson", "grade": "Grade 1", "subject": "Music", "unit": "Beat and tempo", "facts_taught": 1, "wiki": "Tempo", "wiki_extract_chars": 649, "remediation": false, "t": "2026-12-16T21:15:40"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Music", "unit": "Beat and tempo", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:15:41"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Health/PE", "unit": "Safety", "kind": "pretest", "score": 0, "t": "2026-12-16T21:15:42"}
+{"event": "lesson", "grade": "Grade 1", "subject": "Health/PE", "unit": "Safety", "facts_taught": 1, "wiki": "Safety", "wiki_extract_chars": 173, "remediation": false, "t": "2026-12-16T21:15:43"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Health/PE", "unit": "Safety", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:15:44"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Computer Science", "unit": "Sequences", "kind": "pretest", "score": 0, "t": "2026-12-16T21:15:44"}
+{"event": "lesson", "grade": "Grade 1", "subject": "Computer Science", "unit": "Sequences", "facts_taught": 1, "wiki": "Algorithm", "wiki_extract_chars": 607, "remediation": false, "t": "2026-12-16T21:15:46"}
+{"event": "quiz", "grade": "Grade 1", "subject": "Computer Science", "unit": "Sequences", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:15:47"}
+{"event": "final_exam", "grade": "Grade 1", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-16T21:15:53"}
+{"event": "promotion", "from": "Grade 1", "to": "Grade 2", "rule": "100 on everything", "t": "2026-12-16T21:15:53"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Math", "unit": "Addition/subtraction to 100", "kind": "pretest", "score": 0, "t": "2026-12-16T21:31:13"}
+{"event": "lesson", "grade": "Grade 2", "subject": "Math", "unit": "Addition/subtraction to 100", "facts_taught": 2, "wiki": "Addition", "wiki_extract_chars": 483, "remediation": false, "t": "2026-12-16T21:31:13"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Math", "unit": "Addition/subtraction to 100", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:31:14"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Math", "unit": "Money and time", "kind": "pretest", "score": 0, "t": "2026-12-16T21:31:14"}
+{"event": "lesson", "grade": "Grade 2", "subject": "Math", "unit": "Money and time", "facts_taught": 2, "wiki": "Money", "wiki_extract_chars": 343, "remediation": false, "t": "2026-12-16T21:31:15"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Math", "unit": "Money and time", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:31:15"}
+{"event": "quiz", "grade": "Grade 2", "subject": "ELA", "unit": "Verbs and adjectives", "kind": "pretest", "score": 0, "t": "2026-12-16T21:31:16"}
+{"event": "lesson", "grade": "Grade 2", "subject": "ELA", "unit": "Verbs and adjectives", "facts_taught": 2, "wiki": "Verb", "wiki_extract_chars": 626, "remediation": false, "t": "2026-12-16T21:31:16"}
+{"event": "quiz", "grade": "Grade 2", "subject": "ELA", "unit": "Verbs and adjectives", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:31:17"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Science", "unit": "Habitats", "kind": "pretest", "score": 0, "t": "2026-12-16T21:31:17"}
+{"event": "lesson", "grade": "Grade 2", "subject": "Science", "unit": "Habitats", "facts_taught": 2, "wiki": "Habitat", "wiki_extract_chars": 443, "remediation": false, "t": "2026-12-16T21:31:17"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Science", "unit": "Habitats", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:31:18"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Social Studies", "unit": "Continents", "kind": "pretest", "score": 0, "t": "2026-12-16T21:31:18"}
+{"event": "lesson", "grade": "Grade 2", "subject": "Social Studies", "unit": "Continents", "facts_taught": 2, "wiki": "Continent", "wiki_extract_chars": 879, "remediation": false, "t": "2026-12-16T21:31:19"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Social Studies", "unit": "Continents", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:31:19"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Art", "unit": "Texture", "kind": "pretest", "score": 0, "t": "2026-12-16T21:31:19"}
+{"event": "lesson", "grade": "Grade 2", "subject": "Art", "unit": "Texture", "facts_taught": 1, "wiki": "Texture (visual arts)", "wiki_extract_chars": 353, "remediation": false, "t": "2026-12-16T21:31:20"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Art", "unit": "Texture", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:31:20"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Music", "unit": "Melody", "kind": "pretest", "score": 0, "t": "2026-12-16T16:39:54"}
+{"event": "lesson", "grade": "Grade 2", "subject": "Music", "unit": "Melody", "facts_taught": 1, "wiki": "Melody", "wiki_extract_chars": 390, "remediation": false, "t": "2026-12-16T16:39:54"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Music", "unit": "Melody", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:39:55"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Health/PE", "unit": "Exercise", "kind": "pretest", "score": 0, "t": "2026-12-16T16:39:55"}
+{"event": "lesson", "grade": "Grade 2", "subject": "Health/PE", "unit": "Exercise", "facts_taught": 1, "wiki": "Exercise", "wiki_extract_chars": 457, "remediation": false, "t": "2026-12-16T16:39:55"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Health/PE", "unit": "Exercise", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:39:55"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Computer Science", "unit": "Loops", "kind": "pretest", "score": 0, "t": "2026-12-16T16:39:56"}
+{"event": "lesson", "grade": "Grade 2", "subject": "Computer Science", "unit": "Loops", "facts_taught": 1, "wiki": "Control flow", "wiki_extract_chars": 514, "remediation": false, "t": "2026-12-16T16:39:56"}
+{"event": "quiz", "grade": "Grade 2", "subject": "Computer Science", "unit": "Loops", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T16:39:56"}
+{"event": "final_exam", "grade": "Grade 2", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-16T16:39:59"}
+{"event": "promotion", "from": "Grade 2", "to": "Grade 3", "rule": "100 on everything", "t": "2026-12-16T16:39:59"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Math", "unit": "Multiplication", "kind": "pretest", "score": 0, "t": "2026-12-16T21:46:08"}
+{"event": "lesson", "grade": "Grade 3", "subject": "Math", "unit": "Multiplication", "facts_taught": 2, "wiki": "Multiplication", "wiki_extract_chars": 364, "remediation": false, "t": "2026-12-16T21:46:09"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Math", "unit": "Multiplication", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:46:10"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Math", "unit": "Fractions", "kind": "pretest", "score": 0, "t": "2026-12-16T21:46:10"}
+{"event": "lesson", "grade": "Grade 3", "subject": "Math", "unit": "Fractions", "facts_taught": 1, "wiki": "Fraction", "wiki_extract_chars": 760, "remediation": false, "t": "2026-12-16T21:46:11"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Math", "unit": "Fractions", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:46:11"}
+{"event": "quiz", "grade": "Grade 3", "subject": "ELA", "unit": "Paragraphs", "kind": "pretest", "score": 0, "t": "2026-12-16T21:46:11"}
+{"event": "lesson", "grade": "Grade 3", "subject": "ELA", "unit": "Paragraphs", "facts_taught": 1, "wiki": "Paragraph", "wiki_extract_chars": 302, "remediation": false, "t": "2026-12-16T21:46:12"}
+{"event": "quiz", "grade": "Grade 3", "subject": "ELA", "unit": "Paragraphs", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:46:12"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Science", "unit": "Life cycles", "kind": "pretest", "score": 0, "t": "2026-12-16T21:46:12"}
+{"event": "lesson", "grade": "Grade 3", "subject": "Science", "unit": "Life cycles", "facts_taught": 1, "wiki": "Life cycle", "wiki_extract_chars": 50, "remediation": false, "t": "2026-12-16T21:46:13"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Science", "unit": "Life cycles", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:46:13"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Science", "unit": "Forces", "kind": "pretest", "score": 0, "t": "2026-12-16T21:46:13"}
+{"event": "lesson", "grade": "Grade 3", "subject": "Science", "unit": "Forces", "facts_taught": 1, "wiki": "Force", "wiki_extract_chars": 428, "remediation": false, "t": "2026-12-16T21:46:14"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Science", "unit": "Forces", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:46:14"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Social Studies", "unit": "Communities and government", "kind": "pretest", "score": 0, "t": "2026-12-16T21:46:14"}
+{"event": "lesson", "grade": "Grade 3", "subject": "Social Studies", "unit": "Communities and government", "facts_taught": 1, "wiki": "Government", "wiki_extract_chars": 308, "remediation": false, "t": "2026-12-16T21:46:14"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Social Studies", "unit": "Communities and government", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T21:46:15"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Art", "unit": "Symmetry in art", "kind": "pretest", "score": 0, "t": "2026-12-16T22:00:53"}
+{"event": "lesson", "grade": "Grade 3", "subject": "Art", "unit": "Symmetry in art", "facts_taught": 1, "wiki": "Symmetry", "wiki_extract_chars": 443, "remediation": false, "t": "2026-12-16T22:00:54"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Art", "unit": "Symmetry in art", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:00:55"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Music", "unit": "Note values", "kind": "pretest", "score": 0, "t": "2026-12-16T22:00:56"}
+{"event": "lesson", "grade": "Grade 3", "subject": "Music", "unit": "Note values", "facts_taught": 1, "wiki": "Note value", "wiki_extract_chars": 306, "remediation": false, "t": "2026-12-16T22:00:57"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Music", "unit": "Note values", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:00:58"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Health/PE", "unit": "Bones and muscles", "kind": "pretest", "score": 0, "t": "2026-12-16T22:00:59"}
+{"event": "lesson", "grade": "Grade 3", "subject": "Health/PE", "unit": "Bones and muscles", "facts_taught": 1, "wiki": "Skeleton", "wiki_extract_chars": 396, "remediation": false, "t": "2026-12-16T22:01:00"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Health/PE", "unit": "Bones and muscles", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:01:01"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Computer Science", "unit": "Debugging", "kind": "pretest", "score": 0, "t": "2026-12-16T22:01:03"}
+{"event": "lesson", "grade": "Grade 3", "subject": "Computer Science", "unit": "Debugging", "facts_taught": 1, "wiki": "Debugging", "wiki_extract_chars": 109, "remediation": false, "t": "2026-12-16T22:01:03"}
+{"event": "quiz", "grade": "Grade 3", "subject": "Computer Science", "unit": "Debugging", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:01:04"}
+{"event": "final_exam", "grade": "Grade 3", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-16T22:01:11"}
+{"event": "promotion", "from": "Grade 3", "to": "Grade 4", "rule": "100 on everything", "t": "2026-12-16T22:01:11"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Math", "unit": "Multi-digit multiplication", "kind": "pretest", "score": 0, "t": "2026-12-16T22:15:16"}
+{"event": "lesson", "grade": "Grade 4", "subject": "Math", "unit": "Multi-digit multiplication", "facts_taught": 1, "wiki": "Multiplication", "wiki_extract_chars": 364, "remediation": false, "t": "2026-12-16T22:15:17"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Math", "unit": "Multi-digit multiplication", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:15:19"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Math", "unit": "Decimals", "kind": "pretest", "score": 0, "t": "2026-12-16T22:15:20"}
+{"event": "lesson", "grade": "Grade 4", "subject": "Math", "unit": "Decimals", "facts_taught": 1, "wiki": "Decimal", "wiki_extract_chars": 455, "remediation": false, "t": "2026-12-16T22:15:21"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Math", "unit": "Decimals", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:15:23"}
+{"event": "quiz", "grade": "Grade 4", "subject": "ELA", "unit": "Main idea and details", "kind": "pretest", "score": 0, "t": "2026-12-16T22:15:25"}
+{"event": "lesson", "grade": "Grade 4", "subject": "ELA", "unit": "Main idea and details", "facts_taught": 1, "wiki": "Reading comprehension", "wiki_extract_chars": 852, "remediation": false, "t": "2026-12-16T22:15:26"}
+{"event": "quiz", "grade": "Grade 4", "subject": "ELA", "unit": "Main idea and details", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:15:28"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Science", "unit": "Energy", "kind": "pretest", "score": 0, "t": "2026-12-16T22:15:30"}
+{"event": "lesson", "grade": "Grade 4", "subject": "Science", "unit": "Energy", "facts_taught": 1, "wiki": "Energy", "wiki_extract_chars": 434, "remediation": false, "t": "2026-12-16T22:15:30"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Science", "unit": "Energy", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:15:33"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Science", "unit": "Earth's layers", "kind": "pretest", "score": 0, "t": "2026-12-16T22:15:35"}
+{"event": "lesson", "grade": "Grade 4", "subject": "Science", "unit": "Earth's layers", "facts_taught": 1, "wiki": "Internal structure of Earth", "wiki_extract_chars": 476, "remediation": false, "t": "2026-12-16T22:15:35"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Science", "unit": "Earth's layers", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:15:36"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Social Studies", "unit": "Regions of the United States", "kind": "pretest", "score": 0, "t": "2026-12-16T22:15:36"}
+{"event": "lesson", "grade": "Grade 4", "subject": "Social Studies", "unit": "Regions of the United States", "facts_taught": 1, "wiki": "Geography of the United States", "wiki_extract_chars": 563, "remediation": false, "t": "2026-12-16T22:15:37"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Social Studies", "unit": "Regions of the United States", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:15:38"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Art", "unit": "Perspective", "kind": "pretest", "score": 0, "t": "2026-12-16T22:30:29"}
+{"event": "lesson", "grade": "Grade 4", "subject": "Art", "unit": "Perspective", "facts_taught": 1, "wiki": "Perspective (graphical)", "wiki_extract_chars": 478, "remediation": false, "t": "2026-12-16T22:30:31"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Art", "unit": "Perspective", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:30:33"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Music", "unit": "Scales", "kind": "pretest", "score": 0, "t": "2026-12-16T22:30:36"}
+{"event": "lesson", "grade": "Grade 4", "subject": "Music", "unit": "Scales", "facts_taught": 1, "wiki": "Scale (music)", "wiki_extract_chars": 172, "remediation": false, "t": "2026-12-16T22:30:37"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Music", "unit": "Scales", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:30:39"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Health/PE", "unit": "Nutrition labels", "kind": "pretest", "score": 0, "t": "2026-12-16T22:30:42"}
+{"event": "lesson", "grade": "Grade 4", "subject": "Health/PE", "unit": "Nutrition labels", "facts_taught": 1, "wiki": "Nutrition facts label", "wiki_extract_chars": 422, "remediation": false, "t": "2026-12-16T22:30:42"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Health/PE", "unit": "Nutrition labels", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:30:45"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Computer Science", "unit": "Variables", "kind": "pretest", "score": 0, "t": "2026-12-16T22:30:47"}
+{"event": "lesson", "grade": "Grade 4", "subject": "Computer Science", "unit": "Variables", "facts_taught": 1, "wiki": "Variable (high-level programming language)", "wiki_extract_chars": 1052, "remediation": false, "t": "2026-12-16T22:30:48"}
+{"event": "quiz", "grade": "Grade 4", "subject": "Computer Science", "unit": "Variables", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:30:51"}
+{"event": "final_exam", "grade": "Grade 4", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-16T22:31:20"}
+{"event": "promotion", "from": "Grade 4", "to": "Grade 5", "rule": "100 on everything", "t": "2026-12-16T22:31:20"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Math", "unit": "Fraction operations", "kind": "pretest", "score": 0, "t": "2026-12-16T22:45:42"}
+{"event": "lesson", "grade": "Grade 5", "subject": "Math", "unit": "Fraction operations", "facts_taught": 1, "wiki": "Fraction", "wiki_extract_chars": 760, "remediation": false, "t": "2026-12-16T22:45:42"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Math", "unit": "Fraction operations", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:45:44"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Math", "unit": "Volume", "kind": "pretest", "score": 0, "t": "2026-12-16T22:45:45"}
+{"event": "lesson", "grade": "Grade 5", "subject": "Math", "unit": "Volume", "facts_taught": 1, "wiki": "Volume", "wiki_extract_chars": 530, "remediation": false, "t": "2026-12-16T22:45:45"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Math", "unit": "Volume", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:45:46"}
+{"event": "quiz", "grade": "Grade 5", "subject": "ELA", "unit": "Figurative language", "kind": "pretest", "score": 0, "t": "2026-12-16T22:45:48"}
+{"event": "lesson", "grade": "Grade 5", "subject": "ELA", "unit": "Figurative language", "facts_taught": 2, "wiki": "Metaphor", "wiki_extract_chars": 339, "remediation": false, "t": "2026-12-16T22:45:49"}
+{"event": "quiz", "grade": "Grade 5", "subject": "ELA", "unit": "Figurative language", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:45:51"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Science", "unit": "Ecosystems", "kind": "pretest", "score": 0, "t": "2026-12-16T22:45:52"}
+{"event": "lesson", "grade": "Grade 5", "subject": "Science", "unit": "Ecosystems", "facts_taught": 1, "wiki": "Ecosystem", "wiki_extract_chars": 185, "remediation": false, "t": "2026-12-16T22:45:53"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Science", "unit": "Ecosystems", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:45:57"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Science", "unit": "Solar system", "kind": "pretest", "score": 0, "t": "2026-12-16T22:46:04"}
+{"event": "lesson", "grade": "Grade 5", "subject": "Science", "unit": "Solar system", "facts_taught": 2, "wiki": "Solar System", "wiki_extract_chars": 579, "remediation": false, "t": "2026-12-16T22:46:05"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Science", "unit": "Solar system", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:46:12"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Social Studies", "unit": "Early America", "kind": "pretest", "score": 0, "t": "2026-12-16T22:46:15"}
+{"event": "lesson", "grade": "Grade 5", "subject": "Social Studies", "unit": "Early America", "facts_taught": 1, "wiki": "History of the United States", "wiki_extract_chars": 1200, "remediation": false, "t": "2026-12-16T22:46:16"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Social Studies", "unit": "Early America", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T22:46:18"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Art", "unit": "Art history: ancient art", "kind": "pretest", "score": 0, "t": "2026-12-16T23:02:47"}
+{"event": "lesson", "grade": "Grade 5", "subject": "Art", "unit": "Art history: ancient art", "facts_taught": 1, "wiki": "Ancient art", "wiki_extract_chars": 651, "remediation": false, "t": "2026-12-16T23:02:49"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Art", "unit": "Art history: ancient art", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:02:51"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Music", "unit": "Harmony", "kind": "pretest", "score": 0, "t": "2026-12-16T23:02:52"}
+{"event": "lesson", "grade": "Grade 5", "subject": "Music", "unit": "Harmony", "facts_taught": 1, "wiki": "Harmony", "wiki_extract_chars": 585, "remediation": false, "t": "2026-12-16T23:02:53"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Music", "unit": "Harmony", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:02:54"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Health/PE", "unit": "First aid basics", "kind": "pretest", "score": 0, "t": "2026-12-16T23:02:55"}
+{"event": "lesson", "grade": "Grade 5", "subject": "Health/PE", "unit": "First aid basics", "facts_taught": 1, "wiki": "First aid", "wiki_extract_chars": 648, "remediation": false, "t": "2026-12-16T23:02:56"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Health/PE", "unit": "First aid basics", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:02:57"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Computer Science", "unit": "Conditionals", "kind": "pretest", "score": 0, "t": "2026-12-16T23:02:59"}
+{"event": "lesson", "grade": "Grade 5", "subject": "Computer Science", "unit": "Conditionals", "facts_taught": 1, "wiki": "Conditional (computer programming)", "wiki_extract_chars": 230, "remediation": false, "t": "2026-12-16T23:02:59"}
+{"event": "quiz", "grade": "Grade 5", "subject": "Computer Science", "unit": "Conditionals", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:03:01"}
+{"event": "final_exam", "grade": "Grade 5", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-16T23:03:18"}
+{"event": "promotion", "from": "Grade 5", "to": "Grade 6", "rule": "100 on everything", "t": "2026-12-16T23:03:18"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Math", "unit": "Ratios and proportions", "kind": "pretest", "score": 100, "t": "2026-12-16T23:15:25"}
+{"event": "lesson", "grade": "Grade 6", "subject": "Math", "unit": "Ratios and proportions", "facts_taught": 1, "wiki": "Ratio", "wiki_extract_chars": 313, "remediation": false, "t": "2026-12-16T23:15:26"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Math", "unit": "Ratios and proportions", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:15:28"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Math", "unit": "Integers", "kind": "pretest", "score": 0, "t": "2026-12-16T23:15:30"}
+{"event": "lesson", "grade": "Grade 6", "subject": "Math", "unit": "Integers", "facts_taught": 1, "wiki": "Integer", "wiki_extract_chars": 294, "remediation": false, "t": "2026-12-16T23:15:30"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Math", "unit": "Integers", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:15:34"}
+{"event": "quiz", "grade": "Grade 6", "subject": "ELA", "unit": "Argument writing", "kind": "pretest", "score": 0, "t": "2026-12-16T23:15:36"}
+{"event": "lesson", "grade": "Grade 6", "subject": "ELA", "unit": "Argument writing", "facts_taught": 1, "wiki": "Argumentative writing", "wiki_extract_chars": 0, "remediation": false, "t": "2026-12-16T23:15:36"}
+{"event": "quiz", "grade": "Grade 6", "subject": "ELA", "unit": "Argument writing", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:15:38"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Science", "unit": "Cells", "kind": "pretest", "score": 0, "t": "2026-12-16T23:15:39"}
+{"event": "lesson", "grade": "Grade 6", "subject": "Science", "unit": "Cells", "facts_taught": 1, "wiki": "Cell (biology)", "wiki_extract_chars": 512, "remediation": false, "t": "2026-12-16T23:15:40"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Science", "unit": "Cells", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:15:42"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Science", "unit": "Plate tectonics", "kind": "pretest", "score": 0, "t": "2026-12-16T23:15:43"}
+{"event": "lesson", "grade": "Grade 6", "subject": "Science", "unit": "Plate tectonics", "facts_taught": 1, "wiki": "Plate tectonics", "wiki_extract_chars": 488, "remediation": false, "t": "2026-12-16T23:15:44"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Science", "unit": "Plate tectonics", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:15:48"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Social Studies", "unit": "Ancient civilizations", "kind": "pretest", "score": 0, "t": "2026-12-16T23:15:50"}
+{"event": "lesson", "grade": "Grade 6", "subject": "Social Studies", "unit": "Ancient civilizations", "facts_taught": 1, "wiki": "Ancient history", "wiki_extract_chars": 317, "remediation": false, "t": "2026-12-16T23:15:50"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Social Studies", "unit": "Ancient civilizations", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:15:52"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Art", "unit": "Elements of design", "kind": "pretest", "score": 0, "t": "2026-12-16T23:32:27"}
+{"event": "lesson", "grade": "Grade 6", "subject": "Art", "unit": "Elements of design", "facts_taught": 1, "wiki": "Visual arts", "wiki_extract_chars": 475, "remediation": false, "t": "2026-12-16T23:32:30"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Art", "unit": "Elements of design", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:32:32"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Music", "unit": "Music notation", "kind": "pretest", "score": 0, "t": "2026-12-16T23:32:34"}
+{"event": "lesson", "grade": "Grade 6", "subject": "Music", "unit": "Music notation", "facts_taught": 1, "wiki": "Musical notation", "wiki_extract_chars": 316, "remediation": false, "t": "2026-12-16T23:32:35"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Music", "unit": "Music notation", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:32:37"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Health/PE", "unit": "Puberty and health", "kind": "pretest", "score": 0, "t": "2026-12-16T23:32:39"}
+{"event": "lesson", "grade": "Grade 6", "subject": "Health/PE", "unit": "Puberty and health", "facts_taught": 1, "wiki": "Puberty", "wiki_extract_chars": 849, "remediation": false, "t": "2026-12-16T23:32:40"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Health/PE", "unit": "Puberty and health", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:32:42"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Computer Science", "unit": "Functions", "kind": "pretest", "score": 0, "t": "2026-12-16T23:32:44"}
+{"event": "lesson", "grade": "Grade 6", "subject": "Computer Science", "unit": "Functions", "facts_taught": 1, "wiki": "Function (computer programming)", "wiki_extract_chars": 153, "remediation": false, "t": "2026-12-16T23:32:45"}
+{"event": "quiz", "grade": "Grade 6", "subject": "Computer Science", "unit": "Functions", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:32:47"}
+{"event": "final_exam", "grade": "Grade 6", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-16T23:33:10"}
+{"event": "promotion", "from": "Grade 6", "to": "Grade 7", "rule": "100 on everything", "t": "2026-12-16T23:33:10"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Math", "unit": "Pre-algebra: equations", "kind": "pretest", "score": 0, "t": "2026-12-16T23:45:58"}
+{"event": "lesson", "grade": "Grade 7", "subject": "Math", "unit": "Pre-algebra: equations", "facts_taught": 1, "wiki": "Equation", "wiki_extract_chars": 475, "remediation": false, "t": "2026-12-16T23:45:59"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Math", "unit": "Pre-algebra: equations", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:46:06"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Math", "unit": "Probability", "kind": "pretest", "score": 0, "t": "2026-12-16T23:46:11"}
+{"event": "lesson", "grade": "Grade 7", "subject": "Math", "unit": "Probability", "facts_taught": 1, "wiki": "Probability", "wiki_extract_chars": 571, "remediation": false, "t": "2026-12-16T23:46:12"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Math", "unit": "Probability", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:46:14"}
+{"event": "quiz", "grade": "Grade 7", "subject": "ELA", "unit": "Literary analysis", "kind": "pretest", "score": 0, "t": "2026-12-16T23:46:16"}
+{"event": "lesson", "grade": "Grade 7", "subject": "ELA", "unit": "Literary analysis", "facts_taught": 1, "wiki": "Literary criticism", "wiki_extract_chars": 381, "remediation": false, "t": "2026-12-16T23:46:17"}
+{"event": "quiz", "grade": "Grade 7", "subject": "ELA", "unit": "Literary analysis", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:46:19"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Science", "unit": "Genetics basics", "kind": "pretest", "score": 0, "t": "2026-12-16T23:46:21"}
+{"event": "lesson", "grade": "Grade 7", "subject": "Science", "unit": "Genetics basics", "facts_taught": 1, "wiki": "Genetics", "wiki_extract_chars": 593, "remediation": false, "t": "2026-12-16T23:46:21"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Science", "unit": "Genetics basics", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:46:23"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Science", "unit": "Chemical reactions", "kind": "pretest", "score": 0, "t": "2026-12-16T23:46:25"}
+{"event": "lesson", "grade": "Grade 7", "subject": "Science", "unit": "Chemical reactions", "facts_taught": 1, "wiki": "Chemical reaction", "wiki_extract_chars": 120, "remediation": false, "t": "2026-12-16T23:46:26"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Science", "unit": "Chemical reactions", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:46:28"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Social Studies", "unit": "World geography and cultures", "kind": "pretest", "score": 0, "t": "2026-12-16T23:46:30"}
+{"event": "lesson", "grade": "Grade 7", "subject": "Social Studies", "unit": "World geography and cultures", "facts_taught": 1, "wiki": "Culture", "wiki_extract_chars": 317, "remediation": false, "t": "2026-12-16T23:46:30"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Social Studies", "unit": "World geography and cultures", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-16T23:46:33"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Art", "unit": "Color theory deep", "kind": "pretest", "score": 0, "t": "2026-12-17T00:01:29"}
+{"event": "lesson", "grade": "Grade 7", "subject": "Art", "unit": "Color theory deep", "facts_taught": 1, "wiki": "Color theory", "wiki_extract_chars": 645, "remediation": false, "t": "2026-12-17T00:01:29"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Art", "unit": "Color theory deep", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:01:32"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Music", "unit": "Chords", "kind": "pretest", "score": 0, "t": "2026-12-17T00:01:34"}
+{"event": "lesson", "grade": "Grade 7", "subject": "Music", "unit": "Chords", "facts_taught": 1, "wiki": "Chord (music)", "wiki_extract_chars": 268, "remediation": false, "t": "2026-12-17T00:01:35"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Music", "unit": "Chords", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:01:37"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Health/PE", "unit": "Mental health", "kind": "pretest", "score": 0, "t": "2026-12-17T00:01:39"}
+{"event": "lesson", "grade": "Grade 7", "subject": "Health/PE", "unit": "Mental health", "facts_taught": 1, "wiki": "Mental health", "wiki_extract_chars": 830, "remediation": false, "t": "2026-12-17T00:01:40"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Health/PE", "unit": "Mental health", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:01:42"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Computer Science", "unit": "Data and lists", "kind": "pretest", "score": 0, "t": "2026-12-17T00:01:44"}
+{"event": "lesson", "grade": "Grade 7", "subject": "Computer Science", "unit": "Data and lists", "facts_taught": 1, "wiki": "Array (data structure)", "wiki_extract_chars": 538, "remediation": false, "t": "2026-12-17T00:01:45"}
+{"event": "quiz", "grade": "Grade 7", "subject": "Computer Science", "unit": "Data and lists", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:01:47"}
+{"event": "final_exam", "grade": "Grade 7", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-17T00:02:09"}
+{"event": "promotion", "from": "Grade 7", "to": "Grade 8", "rule": "100 on everything", "t": "2026-12-17T00:02:09"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Math", "unit": "Linear functions", "kind": "pretest", "score": 0, "t": "2026-12-17T00:15:57"}
+{"event": "lesson", "grade": "Grade 8", "subject": "Math", "unit": "Linear functions", "facts_taught": 1, "wiki": "Linear function", "wiki_extract_chars": 468, "remediation": false, "t": "2026-12-17T00:15:57"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Math", "unit": "Linear functions", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:16:00"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Math", "unit": "Pythagorean theorem", "kind": "pretest", "score": 0, "t": "2026-12-17T00:16:02"}
+{"event": "lesson", "grade": "Grade 8", "subject": "Math", "unit": "Pythagorean theorem", "facts_taught": 1, "wiki": "Pythagorean theorem", "wiki_extract_chars": 295, "remediation": false, "t": "2026-12-17T00:16:02"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Math", "unit": "Pythagorean theorem", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:16:05"}
+{"event": "quiz", "grade": "Grade 8", "subject": "ELA", "unit": "Research writing", "kind": "pretest", "score": 0, "t": "2026-12-17T00:16:07"}
+{"event": "lesson", "grade": "Grade 8", "subject": "ELA", "unit": "Research writing", "facts_taught": 1, "wiki": "Research", "wiki_extract_chars": 563, "remediation": false, "t": "2026-12-17T00:16:07"}
+{"event": "quiz", "grade": "Grade 8", "subject": "ELA", "unit": "Research writing", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:16:10"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Science", "unit": "Newton's laws", "kind": "pretest", "score": 0, "t": "2026-12-17T00:16:12"}
+{"event": "lesson", "grade": "Grade 8", "subject": "Science", "unit": "Newton's laws", "facts_taught": 1, "wiki": "Newton's laws of motion", "wiki_extract_chars": 633, "remediation": false, "t": "2026-12-17T00:16:13"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Science", "unit": "Newton's laws", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:16:15"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Science", "unit": "Evolution", "kind": "pretest", "score": 0, "t": "2026-12-17T00:16:17"}
+{"event": "lesson", "grade": "Grade 8", "subject": "Science", "unit": "Evolution", "facts_taught": 1, "wiki": "Evolution", "wiki_extract_chars": 511, "remediation": false, "t": "2026-12-17T00:16:18"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Science", "unit": "Evolution", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:16:20"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Social Studies", "unit": "U.S. Constitution", "kind": "pretest", "score": 0, "t": "2026-12-17T00:16:22"}
+{"event": "lesson", "grade": "Grade 8", "subject": "Social Studies", "unit": "U.S. Constitution", "facts_taught": 1, "wiki": "Constitution of the United States", "wiki_extract_chars": 301, "remediation": false, "t": "2026-12-17T00:16:23"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Social Studies", "unit": "U.S. Constitution", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:16:25"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Art", "unit": "Art movements", "kind": "pretest", "score": 0, "t": "2026-12-17T00:34:13"}
+{"event": "lesson", "grade": "Grade 8", "subject": "Art", "unit": "Art movements", "facts_taught": 1, "wiki": "Art movement", "wiki_extract_chars": 716, "remediation": false, "t": "2026-12-17T00:34:16"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Art", "unit": "Art movements", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:34:19"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Music", "unit": "Music history", "kind": "pretest", "score": 0, "t": "2026-12-17T00:34:21"}
+{"event": "lesson", "grade": "Grade 8", "subject": "Music", "unit": "Music history", "facts_taught": 1, "wiki": "History of music", "wiki_extract_chars": 641, "remediation": false, "t": "2026-12-17T00:34:22"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Music", "unit": "Music history", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:34:25"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Health/PE", "unit": "Substance safety", "kind": "pretest", "score": 0, "t": "2026-12-17T00:34:27"}
+{"event": "lesson", "grade": "Grade 8", "subject": "Health/PE", "unit": "Substance safety", "facts_taught": 1, "wiki": "Substance abuse", "wiki_extract_chars": 680, "remediation": false, "t": "2026-12-17T00:34:29"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Health/PE", "unit": "Substance safety", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:34:31"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Computer Science", "unit": "Algorithms and sorting", "kind": "pretest", "score": 0, "t": "2026-12-17T00:34:34"}
+{"event": "lesson", "grade": "Grade 8", "subject": "Computer Science", "unit": "Algorithms and sorting", "facts_taught": 1, "wiki": "Sorting algorithm", "wiki_extract_chars": 449, "remediation": false, "t": "2026-12-17T00:34:36"}
+{"event": "quiz", "grade": "Grade 8", "subject": "Computer Science", "unit": "Algorithms and sorting", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:34:38"}
+{"event": "final_exam", "grade": "Grade 8", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-17T00:35:04"}
+{"event": "promotion", "from": "Grade 8", "to": "Grade 9", "rule": "100 on everything", "t": "2026-12-17T00:35:04"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Math", "unit": "Algebra I: quadratics", "kind": "pretest", "score": 0, "t": "2026-12-17T00:45:45"}
+{"event": "lesson", "grade": "Grade 9", "subject": "Math", "unit": "Algebra I: quadratics", "facts_taught": 1, "wiki": "Quadratic equation", "wiki_extract_chars": 410, "remediation": false, "t": "2026-12-17T00:45:47"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Math", "unit": "Algebra I: quadratics", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:45:49"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Math", "unit": "Systems of equations", "kind": "pretest", "score": 0, "t": "2026-12-17T00:45:52"}
+{"event": "lesson", "grade": "Grade 9", "subject": "Math", "unit": "Systems of equations", "facts_taught": 1, "wiki": "System of linear equations", "wiki_extract_chars": 438, "remediation": false, "t": "2026-12-17T00:45:53"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Math", "unit": "Systems of equations", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:45:55"}
+{"event": "quiz", "grade": "Grade 9", "subject": "ELA", "unit": "Shakespeare and drama", "kind": "pretest", "score": 0, "t": "2026-12-17T00:45:57"}
+{"event": "lesson", "grade": "Grade 9", "subject": "ELA", "unit": "Shakespeare and drama", "facts_taught": 1, "wiki": "William Shakespeare", "wiki_extract_chars": 685, "remediation": false, "t": "2026-12-17T00:45:58"}
+{"event": "quiz", "grade": "Grade 9", "subject": "ELA", "unit": "Shakespeare and drama", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:46:01"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Science", "unit": "Biology: photosynthesis", "kind": "pretest", "score": 0, "t": "2026-12-17T00:46:03"}
+{"event": "lesson", "grade": "Grade 9", "subject": "Science", "unit": "Biology: photosynthesis", "facts_taught": 1, "wiki": "Photosynthesis", "wiki_extract_chars": 901, "remediation": false, "t": "2026-12-17T00:46:04"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Science", "unit": "Biology: photosynthesis", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:46:06"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Science", "unit": "Cellular respiration", "kind": "pretest", "score": 0, "t": "2026-12-17T00:46:09"}
+{"event": "lesson", "grade": "Grade 9", "subject": "Science", "unit": "Cellular respiration", "facts_taught": 1, "wiki": "Cellular respiration", "wiki_extract_chars": 485, "remediation": false, "t": "2026-12-17T00:46:09"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Science", "unit": "Cellular respiration", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:46:12"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Social Studies", "unit": "World history: empires", "kind": "pretest", "score": 0, "t": "2026-12-17T00:46:14"}
+{"event": "lesson", "grade": "Grade 9", "subject": "Social Studies", "unit": "World history: empires", "facts_taught": 1, "wiki": "Empire", "wiki_extract_chars": 348, "remediation": false, "t": "2026-12-17T00:46:15"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Social Studies", "unit": "World history: empires", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T00:46:17"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Art", "unit": "Drawing from observation", "kind": "pretest", "score": 0, "t": "2026-12-17T01:02:02"}
+{"event": "lesson", "grade": "Grade 9", "subject": "Art", "unit": "Drawing from observation", "facts_taught": 1, "wiki": "Still life", "wiki_extract_chars": 142, "remediation": false, "t": "2026-12-17T01:02:03"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Art", "unit": "Drawing from observation", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:02:06"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Music", "unit": "Music theory I", "kind": "pretest", "score": 0, "t": "2026-12-17T01:02:09"}
+{"event": "lesson", "grade": "Grade 9", "subject": "Music", "unit": "Music theory I", "facts_taught": 1, "wiki": "Music theory", "wiki_extract_chars": 726, "remediation": false, "t": "2026-12-17T01:02:09"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Music", "unit": "Music theory I", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:02:12"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Health/PE", "unit": "Fitness planning", "kind": "pretest", "score": 0, "t": "2026-12-17T01:02:15"}
+{"event": "lesson", "grade": "Grade 9", "subject": "Health/PE", "unit": "Fitness planning", "facts_taught": 1, "wiki": "Physical fitness", "wiki_extract_chars": 310, "remediation": false, "t": "2026-12-17T01:02:17"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Health/PE", "unit": "Fitness planning", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:02:20"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Computer Science", "unit": "Python programming", "kind": "pretest", "score": 0, "t": "2026-12-17T01:02:22"}
+{"event": "lesson", "grade": "Grade 9", "subject": "Computer Science", "unit": "Python programming", "facts_taught": 1, "wiki": "Python (programming language)", "wiki_extract_chars": 364, "remediation": false, "t": "2026-12-17T01:02:23"}
+{"event": "quiz", "grade": "Grade 9", "subject": "Computer Science", "unit": "Python programming", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:02:25"}
+{"event": "final_exam", "grade": "Grade 9", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-17T01:02:51"}
+{"event": "promotion", "from": "Grade 9", "to": "Grade 10", "rule": "100 on everything", "t": "2026-12-17T01:02:51"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Math", "unit": "Geometry: proofs", "kind": "pretest", "score": 0, "t": "2026-12-17T01:16:21"}
+{"event": "lesson", "grade": "Grade 10", "subject": "Math", "unit": "Geometry: proofs", "facts_taught": 1, "wiki": "Mathematical proof", "wiki_extract_chars": 924, "remediation": false, "t": "2026-12-17T01:16:25"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Math", "unit": "Geometry: proofs", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:16:28"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Math", "unit": "Trigonometry basics", "kind": "pretest", "score": 0, "t": "2026-12-17T01:16:30"}
+{"event": "lesson", "grade": "Grade 10", "subject": "Math", "unit": "Trigonometry basics", "facts_taught": 1, "wiki": "Trigonometry", "wiki_extract_chars": 514, "remediation": false, "t": "2026-12-17T01:16:32"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Math", "unit": "Trigonometry basics", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:16:34"}
+{"event": "quiz", "grade": "Grade 10", "subject": "ELA", "unit": "World literature", "kind": "pretest", "score": 0, "t": "2026-12-17T01:16:37"}
+{"event": "lesson", "grade": "Grade 10", "subject": "ELA", "unit": "World literature", "facts_taught": 1, "wiki": "World literature", "wiki_extract_chars": 407, "remediation": false, "t": "2026-12-17T01:16:38"}
+{"event": "quiz", "grade": "Grade 10", "subject": "ELA", "unit": "World literature", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:16:41"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Science", "unit": "Chemistry: periodic table", "kind": "pretest", "score": 0, "t": "2026-12-17T01:16:44"}
+{"event": "lesson", "grade": "Grade 10", "subject": "Science", "unit": "Chemistry: periodic table", "facts_taught": 1, "wiki": "Periodic table", "wiki_extract_chars": 603, "remediation": false, "t": "2026-12-17T01:16:45"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Science", "unit": "Chemistry: periodic table", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:16:48"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Science", "unit": "Chemical bonding", "kind": "pretest", "score": 0, "t": "2026-12-17T01:16:51"}
+{"event": "lesson", "grade": "Grade 10", "subject": "Science", "unit": "Chemical bonding", "facts_taught": 1, "wiki": "Chemical bond", "wiki_extract_chars": 561, "remediation": false, "t": "2026-12-17T01:16:52"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Science", "unit": "Chemical bonding", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:16:55"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Social Studies", "unit": "Modern world history", "kind": "pretest", "score": 0, "t": "2026-12-17T01:16:58"}
+{"event": "lesson", "grade": "Grade 10", "subject": "Social Studies", "unit": "Modern world history", "facts_taught": 1, "wiki": "Modern era", "wiki_extract_chars": 929, "remediation": false, "t": "2026-12-17T01:16:59"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Social Studies", "unit": "Modern world history", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:17:02"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Art", "unit": "Digital art", "kind": "pretest", "score": 0, "t": "2026-12-17T01:30:37"}
+{"event": "lesson", "grade": "Grade 10", "subject": "Art", "unit": "Digital art", "facts_taught": 1, "wiki": "Digital art", "wiki_extract_chars": 543, "remediation": false, "t": "2026-12-17T01:30:38"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Art", "unit": "Digital art", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:30:41"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Music", "unit": "Composition", "kind": "pretest", "score": 0, "t": "2026-12-17T01:30:44"}
+{"event": "lesson", "grade": "Grade 10", "subject": "Music", "unit": "Composition", "facts_taught": 1, "wiki": "Musical composition", "wiki_extract_chars": 857, "remediation": false, "t": "2026-12-17T01:30:44"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Music", "unit": "Composition", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:30:47"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Health/PE", "unit": "Disease prevention", "kind": "pretest", "score": 0, "t": "2026-12-17T01:30:50"}
+{"event": "lesson", "grade": "Grade 10", "subject": "Health/PE", "unit": "Disease prevention", "facts_taught": 1, "wiki": "Infection", "wiki_extract_chars": 294, "remediation": false, "t": "2026-12-17T01:30:50"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Health/PE", "unit": "Disease prevention", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:30:53"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Computer Science", "unit": "Data structures", "kind": "pretest", "score": 0, "t": "2026-12-17T01:30:56"}
+{"event": "lesson", "grade": "Grade 10", "subject": "Computer Science", "unit": "Data structures", "facts_taught": 1, "wiki": "Data structure", "wiki_extract_chars": 832, "remediation": false, "t": "2026-12-17T01:30:56"}
+{"event": "quiz", "grade": "Grade 10", "subject": "Computer Science", "unit": "Data structures", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:30:59"}
+{"event": "final_exam", "grade": "Grade 10", "score": 100, "round": 1, "pass_mark": 100, "t": "2026-12-17T01:31:26"}
+{"event": "promotion", "from": "Grade 10", "to": "Grade 11", "rule": "100 on everything", "t": "2026-12-17T01:31:26"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Math", "unit": "Algebra II: logarithms", "kind": "pretest", "score": 0, "t": "2026-12-17T01:45:39"}
+{"event": "lesson", "grade": "Grade 11", "subject": "Math", "unit": "Algebra II: logarithms", "facts_taught": 1, "wiki": "Logarithm", "wiki_extract_chars": 459, "remediation": false, "t": "2026-12-17T01:45:40"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Math", "unit": "Algebra II: logarithms", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:45:42"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Math", "unit": "Statistics", "kind": "pretest", "score": 0, "t": "2026-12-17T01:45:45"}
+{"event": "lesson", "grade": "Grade 11", "subject": "Math", "unit": "Statistics", "facts_taught": 1, "wiki": "Statistics", "wiki_extract_chars": 679, "remediation": false, "t": "2026-12-17T01:45:46"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Math", "unit": "Statistics", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:45:49"}
+{"event": "quiz", "grade": "Grade 11", "subject": "ELA", "unit": "American literature", "kind": "pretest", "score": 0, "t": "2026-12-17T01:45:51"}
+{"event": "lesson", "grade": "Grade 11", "subject": "ELA", "unit": "American literature", "facts_taught": 1, "wiki": "American literature", "wiki_extract_chars": 288, "remediation": false, "t": "2026-12-17T01:45:52"}
+{"event": "quiz", "grade": "Grade 11", "subject": "ELA", "unit": "American literature", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:45:55"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Science", "unit": "Physics: mechanics", "kind": "pretest", "score": 0, "t": "2026-12-17T01:45:57"}
+{"event": "lesson", "grade": "Grade 11", "subject": "Science", "unit": "Physics: mechanics", "facts_taught": 1, "wiki": "Classical mechanics", "wiki_extract_chars": 231, "remediation": false, "t": "2026-12-17T01:45:58"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Science", "unit": "Physics: mechanics", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:46:01"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Science", "unit": "Electricity", "kind": "pretest", "score": 0, "t": "2026-12-17T01:46:03"}
+{"event": "lesson", "grade": "Grade 11", "subject": "Science", "unit": "Electricity", "facts_taught": 1, "wiki": "Electricity", "wiki_extract_chars": 361, "remediation": false, "t": "2026-12-17T01:46:04"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Science", "unit": "Electricity", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:46:07"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Social Studies", "unit": "U.S. history", "kind": "pretest", "score": 0, "t": "2026-12-17T01:46:10"}
+{"event": "lesson", "grade": "Grade 11", "subject": "Social Studies", "unit": "U.S. history", "facts_taught": 1, "wiki": "History of the United States", "wiki_extract_chars": 1200, "remediation": false, "t": "2026-12-17T01:46:10"}
+{"event": "quiz", "grade": "Grade 11", "subject": "Social Studies", "unit": "U.S. history", "kind": "quiz", "score": 100, "pass_mark": 100, "t": "2026-12-17T01:46:13"}

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Owner_tools_36.py – a tiny driver that:
+owner_tools_36.py – a tiny driver that:
 1️⃣ searches all *.py files for the pattern "train"
 2️⃣ creates a new file named "awesome_module.py" with a starter template
 """
@@ -13,9 +13,9 @@ from pathlib import Path
 # Import the actual implementations from the shared helper script.
 # If the import fails we exit with a clear message.
 try:
-    from Owner_tools import search_files, create_file
+    from owner_tools import search_files, create_file
 except Exception as exc:  # pragma: no cover
-    sys.stderr.write(f"❌ Could not import Owner_tools: {exc}\n")
+    sys.stderr.write(f"❌ Could not import owner_tools: {exc}\n")
     sys.exit(1)
 
 

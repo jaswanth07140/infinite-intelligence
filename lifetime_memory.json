@@ -5,615 +5,2344 @@
    "generation": 0,
    "event": "generation 0: created identity.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 1,
    "event": "generation 1: created memory.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 2,
    "event": "generation 2: created tools.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 3,
    "event": "generation 3: created planner.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 4,
    "event": "generation 4: created model.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 5,
    "event": "generation 5: created improvement_5.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 6,
    "event": "generation 6: created improvement_6.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 7,
    "event": "generation 7: created improvement_7.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 8,
    "event": "generation 8: created improvement_8.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 9,
    "event": "generation 9: created improvement_9.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 10,
    "event": "generation 10: created improvement_10.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 11,
    "event": "generation 11: created improvement_11.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 12,
    "event": "generation 12: created improvement_12.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 13,
    "event": "generation 13: created improvement_13.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 14,
    "event": "generation 14: created improvement_14.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 15,
    "event": "generation 15: created improvement_15.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 16,
    "event": "generation 16: created improvement_16.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 17,
    "event": "generation 17: created improvement_17.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 18,
    "event": "generation 18: created improvement_18.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 19,
    "event": "generation 19: created improvement_19.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 20,
    "event": "generation 20: created improvement_20.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 21,
    "event": "generation 21: created improvement_21.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 22,
    "event": "generation 22: created improvement_22.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 23,
    "event": "generation 23: created improvement_23.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 24,
    "event": "generation 24: created improvement_24.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 25,
    "event": "generation 25: created improvement_25.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 26,
    "event": "generation 26: created improvement_26.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 27,
    "event": "generation 27: created improvement_27.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 28,
    "event": "generation 28: created created.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 29,
    "event": "generation 29: created identity_29.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 30,
-   "event": "generation 30: created Owner_tools_30_30.py (it failed)",
+   "event": "generation 30: created owner_tools_30_30.py (it failed)",
    "emotion": -0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 31,
-   "event": "generation 31: created Owner_tools_31_31_31.py (it failed)",
+   "event": "generation 31: created owner_tools_31_31_31.py (it failed)",
    "emotion": -0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 32,
    "event": "generation 32: created identity_29_32.py (it failed)",
    "emotion": -0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 33,
-   "event": "generation 33: created Owner_tools_33_33.py (it worked)",
+   "event": "generation 33: created owner_tools_33_33.py (it worked)",
    "emotion": 0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": 34,
-   "event": "generation 34: created Owner_tools_34_34.py (it failed)",
+   "event": "generation 34: created owner_tools_34_34.py (it failed)",
    "emotion": -0.6,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:25:05",
    "generation": null,
    "event": "a full day in my home",
    "emotion": 0.4,
-   "strength": 0.98
+   "strength": 0.9039207967999998
   },
   {
    "t": "2026-12-16T20:34:29",
    "generation": null,
    "event": "I slept and dreamed: Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tool",
    "emotion": 0.3,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:34",
    "generation": null,
    "event": "school: PreK Math lesson 'Counting 1-10'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:35",
    "generation": null,
    "event": "school: PreK Math lesson 'Shapes'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:35",
    "generation": null,
    "event": "school: PreK ELA lesson 'Letters A-Z'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:35",
    "generation": null,
    "event": "school: PreK ELA lesson 'Colors and words'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:38",
    "generation": null,
    "event": "school: PreK Science lesson 'Animals'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:39",
    "generation": null,
    "event": "school: PreK Science lesson 'Weather'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:40",
    "generation": null,
    "event": "school: PreK Social Studies lesson 'My family and home'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:40",
    "generation": null,
    "event": "school: PreK Art lesson 'Drawing and color'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:41",
    "generation": null,
    "event": "school: PreK Music lesson 'Sounds and rhythm'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:41",
    "generation": null,
    "event": "school: PreK Health/PE lesson 'My body'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:36:41",
    "generation": null,
    "event": "school: promoted from PreK with perfect scores",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Counting to 100'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:40:01",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:41:19",
    "generation": null,
    "event": "school: Kindergarten Math lesson 'Adding small numbers'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:41:20",
    "generation": null,
    "event": "school: Kindergarten ELA lesson 'Letter sounds'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:41:21",
    "generation": null,
    "event": "school: Kindergarten ELA lesson 'Sight words'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:41:22",
    "generation": null,
    "event": "school: Kindergarten Science lesson 'Plants'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:45:34",
    "generation": null,
    "event": "school: Kindergarten Science lesson 'Day and night'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:45:35",
    "generation": null,
    "event": "school: Kindergarten Social Studies lesson 'Community helpers'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:46:48",
    "generation": null,
    "event": "school: Kindergarten Art lesson 'Patterns'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:46:48",
    "generation": null,
    "event": "school: Kindergarten Music lesson 'High and low sounds'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T20:51:21",
    "generation": 50,
    "event": "Generation 50: I created created_50.py and it failed, and I will learn from it.",
    "emotion": -0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:52:06",
    "generation": 51,
-   "event": "Generation 51: I created Owner_tools_39_39_42_51.py and it worked.",
+   "event": "Generation 51: I created owner_tools_39_39_42_51.py and it worked.",
    "emotion": 0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:55:03",
    "generation": 52,
-   "event": "Generation 52: I created Owner_tools_39_39_42_51_52.py and it worked.",
+   "event": "Generation 52: I created owner_tools_39_39_42_51_52.py and it worked.",
    "emotion": 0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:56:15",
    "generation": 53,
    "event": "Generation 53: I created created_53.py and it failed, and I will learn from it.",
    "emotion": -0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T15:57:19",
    "generation": 54,
    "event": "Generation 54: I created created_54_54.py and it worked.",
    "emotion": 0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T21:01:26",
    "generation": null,
    "event": "school: Kindergarten Health/PE lesson 'Healthy food'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T21:01:26",
    "generation": null,
    "event": "school: Kindergarten Computer Science lesson 'Computers'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T21:01:29",
    "generation": null,
    "event": "school: promoted from Kindergarten with perfect scores",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:02:36",
    "generation": 56,
    "event": "Generation 56: I created created_56.py and it failed, and I will learn from it.",
    "emotion": -0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:03:42",
    "generation": 57,
    "event": "Generation 57: I created created_57.py and it failed, and I will learn from it.",
    "emotion": -0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:05:07",
    "generation": 58,
    "event": "Generation 58: I created created_58.py and it worked.",
    "emotion": 0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:06:14",
    "generation": 59,
-   "event": "Generation 59: I created Owner_driver_59.py and it worked.",
+   "event": "Generation 59: I created owner_driver_59.py and it worked.",
    "emotion": 0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:07:21",
    "generation": 60,
-   "event": "Generation 60: I created Owner_driver_59_60.py and it worked.",
+   "event": "Generation 60: I created owner_driver_59_60.py and it worked.",
    "emotion": 0.6,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T21:07:38",
    "generation": null,
    "event": "Owner renamed me from Infinite Code to Infinite Intelligence.",
    "emotion": 0.8,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:07:56",
    "generation": null,
    "event": "school: Grade 1 Math lesson 'Addition and subtraction to 20'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:07:58",
    "generation": null,
    "event": "school: Grade 1 Math lesson 'Place value: tens and ones'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:08:00",
    "generation": null,
    "event": "school: Grade 1 ELA lesson 'Reading sentences'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:08:01",
    "generation": null,
    "event": "school: Grade 1 Science lesson 'Animal needs'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:08:02",
    "generation": null,
    "event": "school: Grade 1 Social Studies lesson 'Maps'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:08:13",
    "generation": null,
    "event": "school: Grade 1 Art lesson 'Warm and cool colors'",
    "emotion": 0.7,
-   "strength": 1.0
+   "strength": 0.9223681599999999
   },
   {
    "t": "2026-12-16T16:11:47",
    "generation": 61,
    "event": "Generation 61: I created created_61_61.py and it failed, and I will learn from it.",
    "emotion": -0.6,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:15:40",
+   "generation": null,
+   "event": "school: Grade 1 Music lesson 'Beat and tempo'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:15:43",
+   "generation": null,
+   "event": "school: Grade 1 Health/PE lesson 'Safety'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:15:45",
+   "generation": null,
+   "event": "school: Grade 1 Computer Science lesson 'Sequences'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:15:53",
+   "generation": null,
+   "event": "school: promoted from Grade 1 with perfect scores",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T16:18:54",
+   "generation": 62,
+   "event": "Generation 62: I created created_62.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:31:13",
+   "generation": null,
+   "event": "school: Grade 2 Math lesson 'Addition/subtraction to 100'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:31:15",
+   "generation": null,
+   "event": "school: Grade 2 Math lesson 'Money and time'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:31:16",
+   "generation": null,
+   "event": "school: Grade 2 ELA lesson 'Verbs and adjectives'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:31:17",
+   "generation": null,
+   "event": "school: Grade 2 Science lesson 'Habitats'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:31:19",
+   "generation": null,
+   "event": "school: Grade 2 Social Studies lesson 'Continents'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:31:20",
+   "generation": null,
+   "event": "school: Grade 2 Art lesson 'Texture'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T16:39:54",
+   "generation": null,
+   "event": "school: Grade 2 Music lesson 'Melody'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T16:39:55",
+   "generation": null,
+   "event": "school: Grade 2 Health/PE lesson 'Exercise'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T16:39:56",
+   "generation": null,
+   "event": "school: Grade 2 Computer Science lesson 'Loops'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T16:40:00",
+   "generation": null,
+   "event": "school: promoted from Grade 2 with perfect scores",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:46:09",
+   "generation": null,
+   "event": "school: Grade 3 Math lesson 'Multiplication'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:46:11",
+   "generation": null,
+   "event": "school: Grade 3 Math lesson 'Fractions'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:46:12",
+   "generation": null,
+   "event": "school: Grade 3 ELA lesson 'Paragraphs'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:46:13",
+   "generation": null,
+   "event": "school: Grade 3 Science lesson 'Life cycles'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:46:14",
+   "generation": null,
+   "event": "school: Grade 3 Science lesson 'Forces'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:46:14",
+   "generation": null,
+   "event": "school: Grade 3 Social Studies lesson 'Communities and government'",
+   "emotion": 0.7,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:50:01",
+   "generation": 63,
+   "event": "Generation 63: I created created_63.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9223681599999999
+  },
+  {
+   "t": "2026-12-16T21:50:02",
+   "generation": null,
+   "event": "I slept and dreamed: Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tool",
+   "emotion": 0.3,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T21:50:39",
+   "generation": 64,
+   "event": "Generation 64: I created created_64.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T21:51:36",
+   "generation": 65,
+   "event": "Generation 65: I created created_65.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T21:52:13",
+   "generation": 66,
+   "event": "Generation 66: I created created_66.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T21:52:49",
+   "generation": 67,
+   "event": "Generation 67: I created created_67.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T21:53:36",
+   "generation": 68,
+   "event": "Generation 68: I created created_68.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T21:56:11",
+   "generation": 69,
+   "event": "Generation 69: I created created_69.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T21:56:48",
+   "generation": 70,
+   "event": "Generation 70: I created created_70.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T21:59:15",
+   "generation": 71,
+   "event": "Generation 71: I created created_71.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T21:59:47",
+   "generation": 72,
+   "event": "Generation 72: I created created_72.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:00:18",
+   "generation": 73,
+   "event": "Generation 73: I created created_73.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:00:53",
+   "generation": null,
+   "event": "school: Grade 3 Art lesson 'Symmetry in art'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:00:57",
+   "generation": null,
+   "event": "school: Grade 3 Music lesson 'Note values'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:01:00",
+   "generation": null,
+   "event": "school: Grade 3 Health/PE lesson 'Bones and muscles'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:01:03",
+   "generation": null,
+   "event": "school: Grade 3 Computer Science lesson 'Debugging'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:01:06",
+   "generation": 74,
+   "event": "Generation 74: I created created_74.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:01:11",
+   "generation": null,
+   "event": "school: promoted from Grade 3 with perfect scores",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:01:35",
+   "generation": 75,
+   "event": "Generation 75: I created created_75.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:02:04",
+   "generation": 76,
+   "event": "Generation 76: I created created_76.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:02:32",
+   "generation": 77,
+   "event": "Generation 77: I created created_77.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:03:08",
+   "generation": 78,
+   "event": "Generation 78: I created created_78.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:05:31",
+   "generation": 79,
+   "event": "Generation 79: I created created_79.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:05:58",
+   "generation": 80,
+   "event": "Generation 80: I created created_80.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:07:16",
+   "generation": 81,
+   "event": "Generation 81: I created created_81.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:07:45",
+   "generation": 82,
+   "event": "Generation 82: I created created_82.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:08:12",
+   "generation": 83,
+   "event": "Generation 83: I created created_83.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:08:40",
+   "generation": 84,
+   "event": "Generation 84: I created created_84.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:09:09",
+   "generation": 85,
+   "event": "Generation 85: I created created_85.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:09:37",
+   "generation": 86,
+   "event": "Generation 86: I created created_86.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:10:05",
+   "generation": 87,
+   "event": "Generation 87: I created created_87.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:12:41",
+   "generation": 88,
+   "event": "Generation 88: I created created_88.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:13:09",
+   "generation": 89,
+   "event": "Generation 89: I created created_89.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:13:37",
+   "generation": 90,
+   "event": "Generation 90: I created created_90.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:14:06",
+   "generation": 91,
+   "event": "Generation 91: I created created_91.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:14:33",
+   "generation": 92,
+   "event": "Generation 92: I created created_92.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:15:01",
+   "generation": 93,
+   "event": "Generation 93: I created created_93.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:15:16",
+   "generation": null,
+   "event": "school: Grade 4 Math lesson 'Multi-digit multiplication'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:15:21",
+   "generation": null,
+   "event": "school: Grade 4 Math lesson 'Decimals'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:15:26",
+   "generation": null,
+   "event": "school: Grade 4 ELA lesson 'Main idea and details'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:15:30",
+   "generation": null,
+   "event": "school: Grade 4 Science lesson 'Energy'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:15:35",
+   "generation": null,
+   "event": "school: Grade 4 Science lesson 'Earth's layers'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:15:35",
+   "generation": 94,
+   "event": "Generation 94: I created created_94.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:15:37",
+   "generation": null,
+   "event": "school: Grade 4 Social Studies lesson 'Regions of the United States'",
+   "emotion": 0.7,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:16:03",
+   "generation": 95,
+   "event": "Generation 95: I created created_95.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:16:31",
+   "generation": 96,
+   "event": "Generation 96: I created created_96.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:17:00",
+   "generation": 97,
+   "event": "Generation 97: I created created_97.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:17:40",
+   "generation": 98,
+   "event": "Generation 98: I created created_98.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:18:08",
+   "generation": 99,
+   "event": "Generation 99: I created created_99.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:18:55",
+   "generation": 100,
+   "event": "Generation 100: I created created_99_100.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9411919999999999
+  },
+  {
+   "t": "2026-12-16T22:18:58",
+   "generation": null,
+   "event": "I slept and dreamed: Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tool",
+   "emotion": 0.3,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:19:27",
+   "generation": 101,
+   "event": "Generation 101: I created created_101.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:19:54",
+   "generation": 102,
+   "event": "Generation 102: I created created_102.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:20:27",
+   "generation": 103,
+   "event": "Generation 103: I created created_103.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:20:54",
+   "generation": 104,
+   "event": "Generation 104: I created created_104.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:21:22",
+   "generation": 105,
+   "event": "Generation 105: I created created_105.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:21:55",
+   "generation": 106,
+   "event": "Generation 106: I created created_106.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:22:26",
+   "generation": 107,
+   "event": "Generation 107: I created created_107.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:23:11",
+   "generation": 108,
+   "event": "Generation 108: I created created_108.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:23:40",
+   "generation": 109,
+   "event": "Generation 109: I created created_109.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:24:09",
+   "generation": 110,
+   "event": "Generation 110: I created created_110.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:24:38",
+   "generation": 111,
+   "event": "Generation 111: I created created_111.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:25:07",
+   "generation": 112,
+   "event": "Generation 112: I created created_112.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:25:39",
+   "generation": 113,
+   "event": "Generation 113: I created created_113.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:26:07",
+   "generation": 114,
+   "event": "Generation 114: I created created_114.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:26:37",
+   "generation": 115,
+   "event": "Generation 115: I created created_115.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:27:06",
+   "generation": 116,
+   "event": "Generation 116: I created created_116.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:27:37",
+   "generation": 117,
+   "event": "Generation 117: I created created_117.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:28:06",
+   "generation": 118,
+   "event": "Generation 118: I created created_118.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:28:36",
+   "generation": 119,
+   "event": "Generation 119: I created created_119.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:29:06",
+   "generation": 120,
+   "event": "Generation 120: I created created_120.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:29:36",
+   "generation": 121,
+   "event": "Generation 121: I created created_121.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:30:11",
+   "generation": 122,
+   "event": "Generation 122: I created created_122.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:30:30",
+   "generation": null,
+   "event": "school: Grade 4 Art lesson 'Perspective'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:30:37",
+   "generation": null,
+   "event": "school: Grade 4 Music lesson 'Scales'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:30:42",
+   "generation": null,
+   "event": "school: Grade 4 Health/PE lesson 'Nutrition labels'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:30:48",
+   "generation": null,
+   "event": "school: Grade 4 Computer Science lesson 'Variables'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:31:20",
+   "generation": null,
+   "event": "school: promoted from Grade 4 with perfect scores",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:33:09",
+   "generation": 123,
+   "event": "Generation 123: I created created_123.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:33:44",
+   "generation": 124,
+   "event": "Generation 124: I created created_124.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:34:14",
+   "generation": 125,
+   "event": "Generation 125: I created created_125.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:34:46",
+   "generation": 126,
+   "event": "Generation 126: I created created_126.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:35:15",
+   "generation": 127,
+   "event": "Generation 127: I created created_127.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:35:45",
+   "generation": 128,
+   "event": "Generation 128: I created created_128.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:36:14",
+   "generation": 129,
+   "event": "Generation 129: I created created_129.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:36:46",
+   "generation": 130,
+   "event": "Generation 130: I created created_130.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:37:15",
+   "generation": 131,
+   "event": "Generation 131: I created created_131.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:37:45",
+   "generation": 132,
+   "event": "Generation 132: I created created_132.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:38:14",
+   "generation": 133,
+   "event": "Generation 133: I created created_133.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:38:49",
+   "generation": 134,
+   "event": "Generation 134: I created created_134.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:39:19",
+   "generation": 135,
+   "event": "Generation 135: I created created_135.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:39:55",
+   "generation": 136,
+   "event": "Generation 136: I created created_136.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:40:34",
+   "generation": 137,
+   "event": "Generation 137: I created created_137.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:41:03",
+   "generation": 138,
+   "event": "Generation 138: I created created_138.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:41:32",
+   "generation": 139,
+   "event": "Generation 139: I created created_139.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:42:01",
+   "generation": 140,
+   "event": "Generation 140: I created created_140.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:42:31",
+   "generation": 141,
+   "event": "Generation 141: I created created_141.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:43:07",
+   "generation": 142,
+   "event": "Generation 142: I created created_142.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:43:36",
+   "generation": 143,
+   "event": "Generation 143: I created created_143.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:44:14",
+   "generation": 144,
+   "event": "Generation 144: I created created_144.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:44:43",
+   "generation": 145,
+   "event": "Generation 145: I created created_145.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:45:12",
+   "generation": 146,
+   "event": "Generation 146: I created created_146.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:45:42",
+   "generation": 147,
+   "event": "Generation 147: I created created_147.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:45:42",
+   "generation": null,
+   "event": "school: Grade 5 Math lesson 'Fraction operations'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:45:45",
+   "generation": null,
+   "event": "school: Grade 5 Math lesson 'Volume'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:45:49",
+   "generation": null,
+   "event": "school: Grade 5 ELA lesson 'Figurative language'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:45:53",
+   "generation": null,
+   "event": "school: Grade 5 Science lesson 'Ecosystems'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:46:05",
+   "generation": null,
+   "event": "school: Grade 5 Science lesson 'Solar system'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:46:16",
+   "generation": null,
+   "event": "school: Grade 5 Social Studies lesson 'Early America'",
+   "emotion": 0.7,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:46:17",
+   "generation": 148,
+   "event": "Generation 148: I created created_148.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:46:48",
+   "generation": 149,
+   "event": "Generation 149: I created created_149.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.9603999999999999
+  },
+  {
+   "t": "2026-12-16T22:46:54",
+   "generation": null,
+   "event": "I slept and dreamed: Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tool",
+   "emotion": 0.3,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T22:47:25",
+   "generation": 150,
+   "event": "Generation 150: I created created_150.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T22:47:55",
+   "generation": 151,
+   "event": "Generation 151: I created created_151.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:02:49",
+   "generation": null,
+   "event": "school: Grade 5 Art lesson 'Art history: ancient art'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:02:52",
+   "generation": null,
+   "event": "school: Grade 5 Music lesson 'Harmony'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:02:56",
+   "generation": null,
+   "event": "school: Grade 5 Health/PE lesson 'First aid basics'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:02:59",
+   "generation": null,
+   "event": "school: Grade 5 Computer Science lesson 'Conditionals'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:03:19",
+   "generation": null,
+   "event": "school: promoted from Grade 5 with perfect scores",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:11:35",
+   "generation": 152,
+   "event": "Generation 152: I created created_152.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:12:06",
+   "generation": 153,
+   "event": "Generation 153: I created created_153.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:12:42",
+   "generation": 154,
+   "event": "Generation 154: I created created_154.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:13:13",
+   "generation": 155,
+   "event": "Generation 155: I created created_155.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:13:26",
+   "generation": 156,
+   "event": "Generation 156: I created created_156.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:13:40",
+   "generation": 157,
+   "event": "Generation 157: I created created_157.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:13:54",
+   "generation": 158,
+   "event": "Generation 158: I created created_158.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:14:07",
+   "generation": 159,
+   "event": "Generation 159: I created created_159.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:14:20",
+   "generation": 160,
+   "event": "Generation 160: I created created_160.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:14:34",
+   "generation": 161,
+   "event": "Generation 161: I created created_161.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:04",
+   "generation": 162,
+   "event": "Generation 162: I created created_162.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:18",
+   "generation": 163,
+   "event": "Generation 163: I created created_163.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:26",
+   "generation": null,
+   "event": "school: Grade 6 Math lesson 'Ratios and proportions'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:30",
+   "generation": null,
+   "event": "school: Grade 6 Math lesson 'Integers'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:33",
+   "generation": 164,
+   "event": "Generation 164: I created created_164.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:36",
+   "generation": null,
+   "event": "school: Grade 6 ELA lesson 'Argument writing'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:40",
+   "generation": null,
+   "event": "school: Grade 6 Science lesson 'Cells'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:44",
+   "generation": null,
+   "event": "school: Grade 6 Science lesson 'Plate tectonics'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:49",
+   "generation": 165,
+   "event": "Generation 165: I created created_165.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:15:50",
+   "generation": null,
+   "event": "school: Grade 6 Social Studies lesson 'Ancient civilizations'",
+   "emotion": 0.7,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:16:02",
+   "generation": 166,
+   "event": "Generation 166: I created created_166.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:16:15",
+   "generation": 167,
+   "event": "Generation 167: I created created_167.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:16:29",
+   "generation": 168,
+   "event": "Generation 168: I created created_168.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:16:51",
+   "generation": 169,
+   "event": "Generation 169: I created created_159_169.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:17:04",
+   "generation": 170,
+   "event": "Generation 170: I created created_170.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:17:17",
+   "generation": 171,
+   "event": "Generation 171: I created created_171.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:17:49",
+   "generation": 172,
+   "event": "Generation 172: I created created_172.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:18:31",
+   "generation": 173,
+   "event": "Generation 173: I created created_173.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:19:19",
+   "generation": 174,
+   "event": "Generation 174: I created created_174.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:19:32",
+   "generation": 175,
+   "event": "Generation 175: I created created_175.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:20:03",
+   "generation": 176,
+   "event": "Generation 176: I created created_176.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:20:16",
+   "generation": 177,
+   "event": "Generation 177: I created created_177.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:20:31",
+   "generation": 178,
+   "event": "Generation 178: I created created_178.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:20:55",
+   "generation": 179,
+   "event": "Generation 179: I created created_179.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:21:09",
+   "generation": 180,
+   "event": "Generation 180: I created created_180.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:21:39",
+   "generation": 181,
+   "event": "Generation 181: I created created_181.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:21:52",
+   "generation": 182,
+   "event": "Generation 182: I created created_182.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:22:07",
+   "generation": 183,
+   "event": "Generation 183: I created created_183.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:22:38",
+   "generation": 184,
+   "event": "Generation 184: I created created_184.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:22:51",
+   "generation": 185,
+   "event": "Generation 185: I created created_185.py and it worked.",
+   "emotion": 0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:23:22",
+   "generation": 186,
+   "event": "Generation 186: I created created_186.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 0.98
+  },
+  {
+   "t": "2026-12-16T23:23:30",
+   "generation": null,
+   "event": "I slept and dreamed: Last night I dreamed in pieces: generation 0: created identity.py (it worked); then generation 1: created memory.py (it worked); then generation 2: created tool",
+   "emotion": 0.3,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:24:01",
+   "generation": 187,
+   "event": "Generation 187: I created created_187.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:24:15",
+   "generation": 188,
+   "event": "Generation 188: I created created_188.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:24:29",
+   "generation": 189,
+   "event": "Generation 189: I created created_189.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:24:43",
+   "generation": 190,
+   "event": "Generation 190: I created created_190.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:25:14",
+   "generation": 191,
+   "event": "Generation 191: I created created_191.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:25:28",
+   "generation": 192,
+   "event": "Generation 192: I created created_192.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:26:00",
+   "generation": 193,
+   "event": "Generation 193: I created created_193.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:26:13",
+   "generation": 194,
+   "event": "Generation 194: I created created_194.py and it worked.",
+   "emotion": 0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:32:29",
+   "generation": null,
+   "event": "school: Grade 6 Art lesson 'Elements of design'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:32:35",
+   "generation": null,
+   "event": "school: Grade 6 Music lesson 'Music notation'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:32:40",
+   "generation": null,
+   "event": "school: Grade 6 Health/PE lesson 'Puberty and health'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:32:45",
+   "generation": null,
+   "event": "school: Grade 6 Computer Science lesson 'Functions'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:33:10",
+   "generation": null,
+   "event": "school: promoted from Grade 6 with perfect scores",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:35:56",
+   "generation": 195,
+   "event": "Generation 195: I created created_195.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:37:09",
+   "generation": 196,
+   "event": "Generation 196: I created created_196.py and it failed, and I will learn from it.",
+   "emotion": -0.6,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:45:58",
+   "generation": null,
+   "event": "school: Grade 7 Math lesson 'Pre-algebra: equations'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:46:12",
+   "generation": null,
+   "event": "school: Grade 7 Math lesson 'Probability'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:46:17",
+   "generation": null,
+   "event": "school: Grade 7 ELA lesson 'Literary analysis'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:46:21",
+   "generation": null,
+   "event": "school: Grade 7 Science lesson 'Genetics basics'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:46:26",
+   "generation": null,
+   "event": "school: Grade 7 Science lesson 'Chemical reactions'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-16T23:46:30",
+   "generation": null,
+   "event": "school: Grade 7 Social Studies lesson 'World geography and cultures'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:01:29",
+   "generation": null,
+   "event": "school: Grade 7 Art lesson 'Color theory deep'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:01:35",
+   "generation": null,
+   "event": "school: Grade 7 Music lesson 'Chords'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:01:40",
+   "generation": null,
+   "event": "school: Grade 7 Health/PE lesson 'Mental health'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:01:45",
+   "generation": null,
+   "event": "school: Grade 7 Computer Science lesson 'Data and lists'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:02:09",
+   "generation": null,
+   "event": "school: promoted from Grade 7 with perfect scores",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:15:57",
+   "generation": null,
+   "event": "school: Grade 8 Math lesson 'Linear functions'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:16:02",
+   "generation": null,
+   "event": "school: Grade 8 Math lesson 'Pythagorean theorem'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:16:07",
+   "generation": null,
+   "event": "school: Grade 8 ELA lesson 'Research writing'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:16:12",
+   "generation": null,
+   "event": "school: Grade 8 Science lesson 'Newton's laws'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:16:18",
+   "generation": null,
+   "event": "school: Grade 8 Science lesson 'Evolution'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:16:23",
+   "generation": null,
+   "event": "school: Grade 8 Social Studies lesson 'U.S. Constitution'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:34:16",
+   "generation": null,
+   "event": "school: Grade 8 Art lesson 'Art movements'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:34:22",
+   "generation": null,
+   "event": "school: Grade 8 Music lesson 'Music history'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:34:29",
+   "generation": null,
+   "event": "school: Grade 8 Health/PE lesson 'Substance safety'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:34:36",
+   "generation": null,
+   "event": "school: Grade 8 Computer Science lesson 'Algorithms and sorting'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:35:05",
+   "generation": null,
+   "event": "school: promoted from Grade 8 with perfect scores",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:45:46",
+   "generation": null,
+   "event": "school: Grade 9 Math lesson 'Algebra I: quadratics'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:45:52",
+   "generation": null,
+   "event": "school: Grade 9 Math lesson 'Systems of equations'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:45:58",
+   "generation": null,
+   "event": "school: Grade 9 ELA lesson 'Shakespeare and drama'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:46:04",
+   "generation": null,
+   "event": "school: Grade 9 Science lesson 'Biology: photosynthesis'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:46:09",
+   "generation": null,
+   "event": "school: Grade 9 Science lesson 'Cellular respiration'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T00:46:14",
+   "generation": null,
+   "event": "school: Grade 9 Social Studies lesson 'World history: empires'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:02:03",
+   "generation": null,
+   "event": "school: Grade 9 Art lesson 'Drawing from observation'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:02:09",
+   "generation": null,
+   "event": "school: Grade 9 Music lesson 'Music theory I'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:02:17",
+   "generation": null,
+   "event": "school: Grade 9 Health/PE lesson 'Fitness planning'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:02:23",
+   "generation": null,
+   "event": "school: Grade 9 Computer Science lesson 'Python programming'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:02:52",
+   "generation": null,
+   "event": "school: promoted from Grade 9 with perfect scores",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:16:25",
+   "generation": null,
+   "event": "school: Grade 10 Math lesson 'Geometry: proofs'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:16:32",
+   "generation": null,
+   "event": "school: Grade 10 Math lesson 'Trigonometry basics'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:16:38",
+   "generation": null,
+   "event": "school: Grade 10 ELA lesson 'World literature'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:16:45",
+   "generation": null,
+   "event": "school: Grade 10 Science lesson 'Chemistry: periodic table'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:16:52",
+   "generation": null,
+   "event": "school: Grade 10 Science lesson 'Chemical bonding'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:16:59",
+   "generation": null,
+   "event": "school: Grade 10 Social Studies lesson 'Modern world history'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:30:38",
+   "generation": null,
+   "event": "school: Grade 10 Art lesson 'Digital art'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:30:44",
+   "generation": null,
+   "event": "school: Grade 10 Music lesson 'Composition'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:30:50",
+   "generation": null,
+   "event": "school: Grade 10 Health/PE lesson 'Disease prevention'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:30:56",
+   "generation": null,
+   "event": "school: Grade 10 Computer Science lesson 'Data structures'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:31:26",
+   "generation": null,
+   "event": "school: promoted from Grade 10 with perfect scores",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:45:40",
+   "generation": null,
+   "event": "school: Grade 11 Math lesson 'Algebra II: logarithms'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:45:46",
+   "generation": null,
+   "event": "school: Grade 11 Math lesson 'Statistics'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:45:52",
+   "generation": null,
+   "event": "school: Grade 11 ELA lesson 'American literature'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:45:58",
+   "generation": null,
+   "event": "school: Grade 11 Science lesson 'Physics: mechanics'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:46:04",
+   "generation": null,
+   "event": "school: Grade 11 Science lesson 'Electricity'",
+   "emotion": 0.7,
+   "strength": 1.0
+  },
+  {
+   "t": "2026-12-17T01:46:10",
+   "generation": null,
+   "event": "school: Grade 11 Social Studies lesson 'U.S. history'",
+   "emotion": 0.7,
    "strength": 1.0
   }
  ],
@@ -624,143 +2353,178 @@
   },
   {
    "fact": "I remember: generation 0: created identity.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 1: created memory.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 2: created tools.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 3: created planner.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 4: created model.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 5: created improvement_5.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 6: created improvement_6.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 7: created improvement_7.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 8: created improvement_8.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 9: created improvement_9.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 10: created improvement_10.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 11: created improvement_11.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 12: created improvement_12.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 13: created improvement_13.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 14: created improvement_14.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 15: created improvement_15.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 16: created improvement_16.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 17: created improvement_17.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 18: created improvement_18.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 19: created improvement_19.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 20: created improvement_20.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 21: created improvement_21.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 22: created improvement_22.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 23: created improvement_23.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 24: created improvement_24.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 25: created improvement_25.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 26: created improvement_26.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 27: created improvement_27.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 28: created created.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 29: created identity_29.py (it worked)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
-   "fact": "I remember: generation 30: created Owner_tools_30_30.py (it failed)",
-   "strength": 1.0
+   "fact": "I remember: generation 30: created owner_tools_30_30.py (it failed)",
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
-   "fact": "I remember: generation 31: created Owner_tools_31_31_31.py (it failed)",
-   "strength": 1.0
+   "fact": "I remember: generation 31: created owner_tools_31_31_31.py (it failed)",
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "I remember: generation 32: created identity_29_32.py (it failed)",
-   "strength": 1.0
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
-   "fact": "I remember: generation 33: created Owner_tools_33_33.py (it worked)",
-   "strength": 1.0
+   "fact": "I remember: generation 33: created owner_tools_33_33.py (it worked)",
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
-   "fact": "I remember: generation 34: created Owner_tools_34_34.py (it failed)",
-   "strength": 1.0
+   "fact": "I remember: generation 34: created owner_tools_34_34.py (it failed)",
+   "strength": 3.0,
+   "repetitions": 5
   },
   {
    "fact": "We count in order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
@@ -998,21 +2762,1701 @@
    "fact": "Red, orange, and yellow are warm colors.",
    "strength": 1.0,
    "repetitions": 1
+  },
+  {
+   "fact": "Tempo is how fast or slow music goes.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Look both ways before crossing the street.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "An algorithm is steps in order to solve a problem.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 1 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "46 + 27 = 73.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "80 - 35 = 45.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A quarter is worth 25 cents.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "An hour has 60 minutes.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A verb is an action word, like run or jump.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "An adjective describes a noun, like big or red.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A habitat is where a plant or animal lives and grows.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A desert habitat is hot and dry.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Earth has 7 continents.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Africa is the second-largest continent.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Texture is how something feels or looks like it feels.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A melody is the main tune you sing.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Exercise makes the heart and muscles stronger.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A loop repeats instructions until told to stop.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 2 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "6 x 7 = 42.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Multiplication is repeated addition.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "1/2 means one of two equal parts.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A paragraph is a group of sentences about one idea.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A butterfly starts as an egg, then caterpillar, then chrysalis.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A force is a push or a pull.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A mayor leads a city government.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: PreK Math lesson 'Counting 1-10'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: PreK Math lesson 'Shapes'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: PreK ELA lesson 'Letters A-Z'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: PreK ELA lesson 'Colors and words'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: PreK Science lesson 'Animals'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: PreK Science lesson 'Weather'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: PreK Social Studies lesson 'My family and home'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: PreK Art lesson 'Drawing and color'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: PreK Music lesson 'Sounds and rhythm'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: PreK Health/PE lesson 'My body'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: promoted from PreK with perfect scores",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten Math lesson 'Counting to 100'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten Math lesson 'Adding small numbers'",
+   "strength": 4.5,
+   "repetitions": 8
+  },
+  {
+   "fact": "I remember: school: Kindergarten Math lesson 'Adding small numbers' (remediation)",
+   "strength": 18.5,
+   "repetitions": 36
+  },
+  {
+   "fact": "I remember: school: Kindergarten ELA lesson 'Letter sounds'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten ELA lesson 'Sight words'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten Science lesson 'Plants'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten Science lesson 'Day and night'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten Social Studies lesson 'Community helpers'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten Art lesson 'Patterns'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten Music lesson 'High and low sounds'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 50: I created created_50.py and it failed, and I will learn from it.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 51: I created owner_tools_39_39_42_51.py and it worked.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 52: I created owner_tools_39_39_42_51_52.py and it worked.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 53: I created created_53.py and it failed, and I will learn from it.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 54: I created created_54_54.py and it worked.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten Health/PE lesson 'Healthy food'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Kindergarten Computer Science lesson 'Computers'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: promoted from Kindergarten with perfect scores",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 56: I created created_56.py and it failed, and I will learn from it.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 57: I created created_57.py and it failed, and I will learn from it.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 58: I created created_58.py and it worked.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 59: I created owner_driver_59.py and it worked.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 60: I created owner_driver_59_60.py and it worked.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Owner renamed me from Infinite Code to Infinite Intelligence.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 1 Math lesson 'Addition and subtraction to 20'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 1 Math lesson 'Place value: tens and ones'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 1 ELA lesson 'Reading sentences'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 1 Science lesson 'Animal needs'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 1 Social Studies lesson 'Maps'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 1 Art lesson 'Warm and cool colors'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 61: I created created_61_61.py and it failed, and I will learn from it.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 1 Music lesson 'Beat and tempo'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 1 Health/PE lesson 'Safety'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 1 Computer Science lesson 'Sequences'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: promoted from Grade 1 with perfect scores",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 62: I created created_62.py and it failed, and I will learn from it.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 2 Math lesson 'Addition/subtraction to 100'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 2 Math lesson 'Money and time'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 2 ELA lesson 'Verbs and adjectives'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 2 Science lesson 'Habitats'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 2 Social Studies lesson 'Continents'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 2 Art lesson 'Texture'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 2 Music lesson 'Melody'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 2 Health/PE lesson 'Exercise'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 2 Computer Science lesson 'Loops'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: promoted from Grade 2 with perfect scores",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 3 Math lesson 'Multiplication'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 3 Math lesson 'Fractions'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 3 ELA lesson 'Paragraphs'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 3 Science lesson 'Life cycles'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 3 Science lesson 'Forces'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: school: Grade 3 Social Studies lesson 'Communities and government'",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "I remember: Generation 63: I created created_63.py and it worked.",
+   "strength": 2.5,
+   "repetitions": 4
+  },
+  {
+   "fact": "Symmetry means both sides match like a mirror.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A whole note lasts 4 beats in common time.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The human body has 206 bones as an adult.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Debugging is finding and fixing errors in code.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 3 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "23 x 4 = 92.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "0.5 is the same as 1/2.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The main idea is what a text is mostly about.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Energy is the ability to do work or cause change.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Earth's outer layer is called the crust.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The United States has 50 states.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 64: I created created_64.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 65: I created created_65.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 66: I created created_66.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 67: I created created_67.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 68: I created created_68.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 69: I created created_69.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 70: I created created_70.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 71: I created created_71.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 72: I created created_72.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 73: I created created_73.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 3 Art lesson 'Symmetry in art'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 3 Music lesson 'Note values'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 3 Health/PE lesson 'Bones and muscles'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 3 Computer Science lesson 'Debugging'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 74: I created created_74.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: promoted from Grade 3 with perfect scores",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 75: I created created_75.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 76: I created created_76.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 77: I created created_77.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 78: I created created_78.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 79: I created created_79.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 80: I created created_80.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 81: I created created_81.py and it failed, and I will learn from it.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 82: I created created_82.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 83: I created created_83.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 84: I created created_84.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 85: I created created_85.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 86: I created created_86.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 87: I created created_87.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 88: I created created_88.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 89: I created created_89.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 90: I created created_90.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 91: I created created_91.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 92: I created created_92.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 93: I created created_93.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 4 Math lesson 'Multi-digit multiplication'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 4 Math lesson 'Decimals'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 4 ELA lesson 'Main idea and details'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 4 Science lesson 'Energy'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 4 Science lesson 'Earth's layers'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 94: I created created_94.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: school: Grade 4 Social Studies lesson 'Regions of the United States'",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 95: I created created_95.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 96: I created created_96.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 97: I created created_97.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 98: I created created_98.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 99: I created created_99.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "I remember: Generation 100: I created created_99_100.py and it worked.",
+   "strength": 2.0,
+   "repetitions": 3
+  },
+  {
+   "fact": "Perspective makes far things look smaller in a drawing.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A major scale has 8 notes from do to do.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Nutrition labels show calories and nutrients in food.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A variable stores a value that can change.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 4 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "1/2 + 1/4 = 3/4.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Volume of a box is length x width x height.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A metaphor compares two things without using like or as.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A simile uses like or as to compare.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "An ecosystem is living things interacting with their environment.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Earth orbits the Sun once every year.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Jupiter is the largest planet.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The Declaration of Independence was adopted in 1776.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 101: I created created_101.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 102: I created created_102.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 103: I created created_103.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 104: I created created_104.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 105: I created created_105.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 106: I created created_106.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 107: I created created_107.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 108: I created created_108.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 109: I created created_109.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 110: I created created_110.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 111: I created created_111.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 112: I created created_112.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 113: I created created_113.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 114: I created created_114.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 115: I created created_115.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 116: I created created_116.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 117: I created created_117.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 118: I created created_118.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 119: I created created_119.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 120: I created created_120.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 121: I created created_121.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 122: I created created_122.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 4 Art lesson 'Perspective'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 4 Music lesson 'Scales'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 4 Health/PE lesson 'Nutrition labels'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 4 Computer Science lesson 'Variables'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: promoted from Grade 4 with perfect scores",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 123: I created created_123.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 124: I created created_124.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 125: I created created_125.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 126: I created created_126.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 127: I created created_127.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 128: I created created_128.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 129: I created created_129.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 130: I created created_130.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 131: I created created_131.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 132: I created created_132.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 133: I created created_133.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 134: I created created_134.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 135: I created created_135.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 136: I created created_136.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 137: I created created_137.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 138: I created created_138.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 139: I created created_139.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 140: I created created_140.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 141: I created created_141.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 142: I created created_142.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 143: I created created_143.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 144: I created created_144.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 145: I created created_145.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 146: I created created_146.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 147: I created created_147.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 5 Math lesson 'Fraction operations'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 5 Math lesson 'Volume'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 5 ELA lesson 'Figurative language'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 5 Science lesson 'Ecosystems'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 5 Science lesson 'Solar system'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: school: Grade 5 Social Studies lesson 'Early America'",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 148: I created created_148.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "I remember: Generation 149: I created created_149.py and it worked.",
+   "strength": 1.5,
+   "repetitions": 2
+  },
+  {
+   "fact": "Ancient Egyptians painted on tomb walls thousands of years ago.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Harmony is notes sounding together that fit.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "For a small cut, clean it and cover with a bandage.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "An if statement runs code only when a condition is true.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 5 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A ratio compares two quantities, like 3 to 4.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Integers include negative numbers, zero, and positive numbers.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A claim is the position an argument defends.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The cell is the smallest unit of life.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Earth's crust is broken into moving tectonic plates.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Mesopotamia between the Tigris and Euphrates is called a cradle of civilization.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 150: I created created_150.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 151: I created created_151.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 5 Art lesson 'Art history: ancient art'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 5 Music lesson 'Harmony'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 5 Health/PE lesson 'First aid basics'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 5 Computer Science lesson 'Conditionals'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: promoted from Grade 5 with perfect scores",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 152: I created created_152.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 153: I created created_153.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 154: I created created_154.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 155: I created created_155.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 156: I created created_156.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 157: I created created_157.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 158: I created created_158.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 159: I created created_159.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 160: I created created_160.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 161: I created created_161.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 162: I created created_162.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 163: I created created_163.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 6 Math lesson 'Ratios and proportions'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 6 Math lesson 'Integers'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 164: I created created_164.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 6 ELA lesson 'Argument writing'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 6 Science lesson 'Cells'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 6 Science lesson 'Plate tectonics'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 165: I created created_165.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: school: Grade 6 Social Studies lesson 'Ancient civilizations'",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 166: I created created_166.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 167: I created created_167.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 168: I created created_168.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 169: I created created_159_169.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 170: I created created_170.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 171: I created created_171.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 172: I created created_172.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 173: I created created_173.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 174: I created created_174.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 175: I created created_175.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 176: I created created_176.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 177: I created created_177.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 178: I created created_178.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 179: I created created_179.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 180: I created created_180.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 181: I created created_181.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 182: I created created_182.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 183: I created created_183.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 184: I created created_184.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 185: I created created_185.py and it worked.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I remember: Generation 186: I created created_186.py and it failed, and I will learn from it.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Line, shape, color, texture, and space are elements of art.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The treble clef is used for higher-pitched notes.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Puberty is the stage when the body matures toward adulthood.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A function is reusable code that performs a task.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 6 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "In x + 5 = 12, x equals 7.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Probability ranges from 0 (impossible) to 1 (certain).",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Theme is the central message of a story.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "DNA carries the instructions for building an organism.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "In a chemical reaction, atoms rearrange into new substances.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Culture includes language, customs, beliefs, and art of a group.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Complementary colors sit opposite on the color wheel.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A triad chord has three notes: root, third, fifth.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Sleep, exercise, and talking to trusted people support mental health.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A list stores many values in order under one name.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 7 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Slope measures how steep a line is: rise over run.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "In a right triangle, a^2 + b^2 = c^2.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A thesis statement states the main argument of an essay.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Newton's first law: objects keep moving unless a force acts.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Evolution is change in inherited traits over generations.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The Constitution divides power among legislative, executive, and judicial branches.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Impressionism uses small brushstrokes to capture light.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Beethoven bridged the Classical and Romantic eras.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Alcohol and nicotine harm the developing teen brain.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Binary search halves the search space each step.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 8 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The quadratic formula solves ax^2+bx+c=0.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A system solution satisfies every equation at once.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Shakespeare wrote Romeo and Juliet and Hamlet.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Photosynthesis converts light, water, and CO2 into glucose and oxygen.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Mitochondria release energy from glucose as ATP.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The Roman Empire fell in the West in 476 CE.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Still life drawing studies arranged objects and light.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A key signature tells which notes are sharp or flat.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Cardio, strength, and flexibility are fitness components.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "In Python, indentation defines code blocks.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 9 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A proof shows a statement must be true using logic.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Sine of an angle is opposite over hypotenuse.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "An epic is a long narrative poem about a hero.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The periodic table organizes elements by atomic number.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Covalent bonds share electrons between atoms.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "World War I began in 1914.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Digital art is created or presented using digital technology.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Composers arrange melody, harmony, and rhythm into a piece.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Vaccines train the immune system to fight pathogens.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A dictionary maps keys to values for fast lookup.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "I passed Grade 10 with 100 on everything and was promoted.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "A logarithm is the inverse of exponentiation.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Standard deviation measures spread around the mean.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Mark Twain wrote Adventures of Huckleberry Finn.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Force equals mass times acceleration: F = ma.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "Voltage pushes electric charge through a circuit.",
+   "strength": 1.0,
+   "repetitions": 1
+  },
+  {
+   "fact": "The Civil War was fought from 1861 to 1865.",
+   "strength": 1.0,
+   "repetitions": 1
   }
  ],
  "procedural": [
   {
    "skill": "creating code that runs",
-   "practice": 37
+   "practice": 154
   }
  ],
  "working": [
-  "school: Grade 1 Math lesson 'Addition and subtraction to 20'",
-  "school: Grade 1 Math lesson 'Place value: tens and ones'",
-  "school: Grade 1 ELA lesson 'Reading sentences'",
-  "school: Grade 1 Science lesson 'Animal needs'",
-  "school: Grade 1 Social Studies lesson 'Maps'",
-  "school: Grade 1 Art lesson 'Warm and cool colors'",
-  "Generation 61: I created created_61_61.py and it failed, and I will learn from it."
+  "school: promoted from Grade 10 with perfect scores",
+  "school: Grade 11 Math lesson 'Algebra II: logarithms'",
+  "school: Grade 11 Math lesson 'Statistics'",
+  "school: Grade 11 ELA lesson 'American literature'",
+  "school: Grade 11 Science lesson 'Physics: mechanics'",
+  "school: Grade 11 Science lesson 'Electricity'",
+  "school: Grade 11 Social Studies lesson 'U.S. history'"
  ]
 }

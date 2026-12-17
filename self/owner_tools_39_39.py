@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Owner_tools_39.py – a tiny driver that:
+owner_tools_39.py – a tiny driver that:
 
 1️⃣ Searches all *.py files for the regex pattern ``train(steps``.
 2️⃣ Creates a new file ``new_module.py`` with the minimal template
-   defined in ``Owner_tools.py``.
+   defined in ``owner_tools.py``.
 
 Run it with:
-    python Owner_tools_39.py
+    python owner_tools_39.py
 """
 
 from __future__ import annotations
@@ -20,9 +20,9 @@ from pathlib import Path
 # If the import fails, we exit with a clear error message.
 # --------------------------------------------------------------------------- #
 try:
-    from Owner_tools import search_files, create_file
+    from owner_tools import search_files, create_file
 except ImportError as exc:  # pragma: no cover
-    sys.stderr.write(f"❌  Could not import Owner_tools: {exc}\n")
+    sys.stderr.write(f"❌  Could not import owner_tools: {exc}\n")
     sys.exit(1)
 
 

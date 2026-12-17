@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Owner_tools_34.py – a tiny driver that demonstrates the two
+owner_tools_34.py – a tiny driver that demonstrates the two
 operations from the README:
 
 1️⃣  Search every *.py file for a regular‑expression pattern.
 2️⃣  Create a new file with a minimal template.
 
-The script simply calls the functions defined in `Owner_tools.py`
+The script simply calls the functions defined in `owner_tools.py`
 so that everything stays in one place.
 """
 
@@ -20,9 +20,9 @@ from pathlib import Path
 # They are defined as `search_files` and `create_file`.
 # If the import fails, the user will see a clear error message.
 try:
-    from Owner_tools import search_files, create_file
+    from owner_tools import search_files, create_file
 except ImportError as exc:
-    sys.stderr.write(f"Error importing Owner_tools: {exc}\n")
+    sys.stderr.write(f"Error importing owner_tools: {exc}\n")
     sys.exit(1)
 
 
@@ -40,7 +40,7 @@ def run_create(filename: str, base_dir: Path) -> None:
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(
-        description="Demo driver for Owner_tools – search & create."
+        description="Demo driver for owner_tools – search & create."
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
 

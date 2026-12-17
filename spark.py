@@ -31,6 +31,8 @@ def existing_files():
     out = {}
     for p in sorted(paths, key=lambda p: p.stat().st_mtime, reverse=True):
         txt = p.read_text(errors="replace")
+        if len(txt.strip()) < 10:
+            continue  # empty/trivial creations are not work to build on
         if p.suffix == ".py":
             try: compile(txt, p.name, "exec")
             except SyntaxError: continue
@@ -73,23 +75,43 @@ def payload(generation, extra=None, budget=14000):
                   "thought": None}}
     return json.dumps(d)[:budget]
 
+def _checked(name, code, thought=None):
+    # An empty file runs fine in Python, which let 121 empty
+    # "creations" count as ran_ok by generation 194. Empty or
+    # trivial output is a brain failure: raise so the router falls
+    # through to the next labeled brain instead of faking success.
+    if len(str(code).strip()) < 10:
+        raise ValueError("brain reply was empty/trivial, not a creation")
+    if Path(name).suffix == ".py":
+        # Prose/refusal in a .py file is not a creation either.
+        # Raise so the router tries the next labeled brain; his
+        # own 7B was still tried first.
+        try:
+            compile(str(code), Path(name).name, "exec")
+        except SyntaxError as e:
+            raise ValueError(
+                f"non-python reply ({e.msg}): {str(code)[:240]!r}") from e
+    return {"file": Path(name).name, "code": str(code), "thought": thought}
+
 def parse(raw):
-    raw = raw.strip()
+    raw = (raw or "").strip()
+    if len(raw) < 10:
+        raise ValueError("brain reply was empty/trivial, not a creation")
     m = re.search(r"```(?:python|py|sh|bash|html|js|json|md)?\n(.*?)```", raw, re.S)
     if m and '"file"' not in raw[:200]:
         code = m.group(1)
         fm = re.search(r"#\s*=+\s*([\w.-]+)\s*=+", code) or re.search(r"([\w-]+\.(?:py|sh|html|js|json|md|txt))", raw[:400])
         name = fm.group(1) if fm else "created.py"
         code = re.sub(r"^#\s*=+.*=+\s*\n", "", code)
-        return {"file": Path(name).name, "code": code.strip() + "\n"}
+        return _checked(name, code.strip() + "\n")
     if raw.startswith("```"):
         raw = re.sub(r"^```[a-z]*\n|```$", "", raw, flags=re.M).strip()
     if "{" not in raw:
-        return {"file": "created.py", "code": raw + "\n"}
+        return _checked("created.py", raw + "\n")
     try:
         obj = json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
     except Exception:
-        return {"file": "created.py", "code": raw + "\n"}
+        return _checked("created.py", raw + "\n")
     while isinstance(obj, dict) and not (obj.get("file") or obj.get("search") or obj.get("read")):
         nxt = next((v for v in obj.values() if isinstance(v, dict)), None)
         if nxt is None: break
@@ -106,7 +128,7 @@ def parse(raw):
         # Was a bare KeyError on obj["file"]/obj["code"].
         raise ValueError(f"brain reply had no file/code (keys: {sorted(obj)})")
     name = Path(str(obj.get("file") or "created.py")).name
-    return {"file": name, "code": str(obj["code"]), "thought": thought}
+    return _checked(name, str(obj["code"]), thought)
 
 def _content(data):
     """Message text from an OpenAI-shaped reply. Error replies have
@@ -135,9 +157,13 @@ class TeacherBrain:
         for model in models:
             # ~14k chars ~= 3.8k tokens: under the 8000 TPM limit even
             # with a fix-up attempt inside the same minute.
-            body = json.dumps({"model": model, "temperature": 1.0,
+            # 14k chars + unbounded completion now gets "reduce
+            # the length" from Groq as life/supermemory context
+            # grew. Smaller payload + capped completion fits.
+            body = json.dumps({"model": model, "temperature": 0.7,
+                "max_tokens": 1000,
                 "messages": [{"role": "user",
-                              "content": payload(generation, extra, budget=14000)}]})
+                              "content": payload(generation, extra, budget=2200)}]})
             for i in range(2):
                 try:
                     r = subprocess.run(["curl", "-s", "--http1.1", "-A", "Mozilla/5.0",
@@ -146,9 +172,10 @@ class TeacherBrain:
                         "-d", body, self.base.rstrip("/") + "/chat/completions"],
                         capture_output=True, text=True, timeout=180)
                     return parse(_content(json.loads(r.stdout)))
-                except RuntimeError as e:
-                    # API said no (413/429/...): retrying the same model
-                    # just burns the minute. Next model instead.
+                except (RuntimeError, ValueError, SyntaxError) as e:
+                    # API said no, or reply was empty/non-code:
+                    # retrying the same model just burns the
+                    # minute. Next teacher model instead.
                     last = e
                     break
                 except Exception as e:
@@ -159,20 +186,89 @@ class TeacherBrain:
 LLAMA_CLI = next((str(c) for c in [Path.home()/"llama.cpp/current/llama-cli",
     Path.home()/"bin/llama-cli"] if c.exists()), "llama-cli")
 
+LLAMA_SERVER = "http://127.0.0.1:8091"
+
+def _llama_server_model():
+    try:
+        with urllib.request.urlopen(LLAMA_SERVER + "/props", timeout=2) as r:
+            return json.loads(r.read()).get("model_path")
+    except Exception:
+        return None
+
+def _llama_server_up(gguf=None):
+    # Health alone lied: a stock 0.5B server won port 8091 while
+    # provenance labeled generations as his 7B. Only the exact
+    # requested GGUF counts as up.
+    try:
+        with urllib.request.urlopen(LLAMA_SERVER + "/health", timeout=2) as r:
+            if json.loads(r.read()).get("status") != "ok":
+                return False
+    except Exception:
+        return False
+    if gguf is None:
+        return True
+    model = _llama_server_model()
+    return bool(model) and Path(model).resolve() == Path(gguf).resolve()
+
+def _ensure_llama_server(gguf):
+    """Persistent server: model loads ONCE (~108s) instead of every
+    generation. Started detached; survives spark runs. Localhost only."""
+    if _llama_server_up(gguf):
+        return True
+    if _llama_server_model():
+        # Wrong model on the genesis port: stop only that listener
+        # so the requested GGUF can load. Never answer as it.
+        subprocess.run(["pkill", "-f", "llama-server.*--port 8091"],
+                       capture_output=True)
+        for _ in range(20):
+            if not _llama_server_model():
+                break
+            time.sleep(1)
+    server = Path.home() / "llama.cpp/current/llama-server"
+    if not server.exists():
+        return False
+    try:
+        with open(ROOT / "llama-server.log", "ab") as lf:
+            subprocess.Popen([str(server), "-m", str(gguf),
+                "--host", "127.0.0.1", "--port", "8091", "-c", "2048",
+                "-t", "3", "-tb", "3", "-fa", "on", "--no-webui"],
+                stdout=lf, stderr=lf, start_new_session=True, cwd=ROOT)
+    except Exception:
+        return False
+    for _ in range(72):  # up to ~6 min; 7B load measured up to ~3 min
+        time.sleep(5)
+        if _llama_server_up(gguf):
+            return True
+    return False
+
 class LlamaBrain:
-    name = "his own GGUF via llama-cli"
+    name = "his own GGUF via llama-server"
     def __init__(self, gguf):
         self.gguf = gguf
     def invent(self, generation, extra=None):
-        # Local 7B is slow on this VM (~5 t/s prompt, ~2 t/s gen):
-        # small payload + capped output, long timeout.
+        # Speed (2026-12-16): persistent llama-server (no per-gen
+        # 108s reload), payload 4000->2200 chars, output 800->384
+        # tokens, ctx 4096->2048, threads 4->3 (measured 3.3 t/s
+        # gen vs 2.2). Own brain still first; CLI is fallback only.
+        prompt = payload(generation, extra, budget=2200)
+        if _ensure_llama_server(self.gguf):
+            # Chat endpoint, same payload as the user message. Raw
+            # /completion treated the complete JSON payload as a
+            # document to close, returning "}" or nothing.
+            body = json.dumps({"messages": [{"role": "user",
+                "content": prompt}], "max_tokens": 384,
+                "temperature": 0.7}).encode()
+            req = urllib.request.Request(
+                LLAMA_SERVER + "/v1/chat/completions",
+                body, {"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=900) as r:
+                return parse(_content(json.loads(r.read())))
         r = subprocess.run(
-            [LLAMA_CLI, "-m", str(self.gguf), "-p", payload(generation, extra, budget=4000),
-             "-n", "800", "-c", "4096", "-t", "4", "--single-turn",
+            [LLAMA_CLI, "-m", str(self.gguf), "-p", prompt,
+             "-n", "384", "-c", "2048", "-t", "3", "--single-turn",
              "--no-display-prompt", "--temp", "1.0"],
             capture_output=True, text=True, timeout=1800)
         out = r.stdout
-        # Strip llama-cli banner + echoed prompt ("> ..."): answer follows.
         if "\n> " in out:
             out = out.rsplit("\n> ", 1)[1].split("\n", 1)[-1]
         out = out.split("[ Prompt:")[0]
@@ -195,11 +291,20 @@ class RouterBrain:
     name = "router (all AIs)"
     def __init__(self):
         self.sources = []
-        ggufs = sorted((ROOT / "models").glob("*.gguf")) + \
-            sorted(Path.home().glob("workspace/zero-jarvis/engine-poc/*.gguf"))
+        # Only his own GGUFs in genesis/models. Stock engine-poc
+        # models are not him and must never wear his label; Vision
+        # remains available below as its own labeled source.
+        ggufs = sorted((ROOT / "models").glob("*.gguf"))
         if ggufs and (Path(LLAMA_CLI).exists() or subprocess.run(["which", "llama-cli"], capture_output=True).returncode == 0):
             for g in ggufs:
                 self.sources.append((f"local GGUF {g.name}", LlamaBrain(g)))
+        # Antigravity teachers (agy CLI / Gemini free API), labeled,
+        # after his own GGUF, before other fallbacks. Teacher, never engine.
+        try:
+            import antigravity
+            self.sources += antigravity.teacher_sources()
+        except Exception:
+            pass
         if TEACHER_CONFIG.exists():
             self.sources.append(("Groq teacher", TeacherBrain()))
         self.sources.append(("Vision engine", VisionBrain()))
@@ -389,6 +494,14 @@ def run(generations=5):
              "created": target.name, "attempts": attempt,
              "sha256": hashlib.sha256(idea["code"].encode()).hexdigest()[:12],
              "ran_ok": ok, "output": out[:500]})
+        try:
+            import antigravity
+            antigravity.record_artifact(
+                "creation", f"generation {gen}: {target.name}",
+                f"brain={brain_label} ran_ok={ok} output={out[:300]}",
+                ok=ok)
+        except Exception:
+            pass
         state["created"].append({"generation": gen, "file": target.name, "ran_ok": ok})
         state["generation"] = gen + 1
         STATE.write_text(json.dumps(state, indent=2))

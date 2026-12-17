@@ -86,7 +86,7 @@ def capabilities():
     caps["babble"] = "model.py" in files  # his tiny model: baby talk, honestly
     caps["tools"] = "tools.py" in files
     caps["words"] = "chat.py" in files
-    caps["imitation"] = any("Owner_tools" in f for f in files)  # copied/extended a tool he saw
+    caps["imitation"] = any("owner_tools" in f for f in files)  # copied/extended a tool he saw
     caps["questions"] = any(e.get("event") == "search" for e in prov)
     caps["reading"] = any(e.get("event") == "read" for e in prov)
     caps["school"] = any(e.get("event") == "school_task_done" for e in prov)
@@ -280,7 +280,7 @@ class Mind:
             score = s.get("novelty", 0.3) + abs(s.get("emotion", 0))
             if body["hunger"] > 0.6 and "food" in s["what"]: score += 0.8
             if body["energy"] < 0.3 and "bed" in s["what"]: score += 0.8
-            if self.life["needs"]["social"] > 0.6 and "Owner" in s["what"].lower(): score += 0.8
+            if self.life["needs"]["social"] > 0.6 and "owner" in s["what"].lower(): score += 0.8
             return score
         ranked = sorted(stimuli, key=salience, reverse=True)
         previous = self.life.get("workspace")

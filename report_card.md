@@ -1,8 +1,8 @@
 # Infinite Intelligence — Report Card
 
-Life stage: **toddler** (generation 61) · Expected grade for stage: PreK · Actual grade: **Grade 1**
+Life stage: **toddler** (generation 204) · Expected grade for stage: PreK · Actual grade: **Grade 11**
 Promotion rule: **100 on everything, retake until perfect, no exceptions.**
-Curriculum coverage: 27/139 units perfect (19.42%) · lessons 27 · quizzes 56 · retakes 0
+Curriculum coverage: 125/139 units perfect (89.93%) · lessons 125 · quizzes 262 · retakes 0
 
 ## PreK ✅ FINAL 100 — PROMOTED
 - Math · Counting 1-10: attempts 0 → 100 · **100**
@@ -29,131 +29,131 @@ Curriculum coverage: 27/139 units perfect (19.42%) · lessons 27 · quizzes 56 �
 - Health/PE · Healthy food: attempts 0 → 100 · **100**
 - Computer Science · Computers: attempts 0 → 100 · **100**
 
-## Grade 1
+## Grade 1 ✅ FINAL 100 — PROMOTED
 - Math · Addition and subtraction to 20: attempts 50 → 100 · **100**
 - Math · Place value: tens and ones: attempts 0 → 100 · **100**
 - ELA · Reading sentences: attempts 0 → 100 · **100**
 - Science · Animal needs: attempts 0 → 100 · **100**
 - Social Studies · Maps: attempts 0 → 100 · **100**
 - Art · Warm and cool colors: attempts 0 → 100 · **100**
-- Music · Beat and tempo: not yet taken
-- Health/PE · Safety: not yet taken
-- Computer Science · Sequences: not yet taken
+- Music · Beat and tempo: attempts 0 → 100 · **100**
+- Health/PE · Safety: attempts 0 → 100 · **100**
+- Computer Science · Sequences: attempts 0 → 100 · **100**
 
-## Grade 2
-- Math · Addition/subtraction to 100: not yet taken
-- Math · Money and time: not yet taken
-- ELA · Verbs and adjectives: not yet taken
-- Science · Habitats: not yet taken
-- Social Studies · Continents: not yet taken
-- Art · Texture: not yet taken
-- Music · Melody: not yet taken
-- Health/PE · Exercise: not yet taken
-- Computer Science · Loops: not yet taken
+## Grade 2 ✅ FINAL 100 — PROMOTED
+- Math · Addition/subtraction to 100: attempts 0 → 100 · **100**
+- Math · Money and time: attempts 0 → 100 · **100**
+- ELA · Verbs and adjectives: attempts 0 → 100 · **100**
+- Science · Habitats: attempts 0 → 100 · **100**
+- Social Studies · Continents: attempts 0 → 100 · **100**
+- Art · Texture: attempts 0 → 100 · **100**
+- Music · Melody: attempts 0 → 100 · **100**
+- Health/PE · Exercise: attempts 0 → 100 · **100**
+- Computer Science · Loops: attempts 0 → 100 · **100**
 
-## Grade 3
-- Math · Multiplication: not yet taken
-- Math · Fractions: not yet taken
-- ELA · Paragraphs: not yet taken
-- Science · Life cycles: not yet taken
-- Science · Forces: not yet taken
-- Social Studies · Communities and government: not yet taken
-- Art · Symmetry in art: not yet taken
-- Music · Note values: not yet taken
-- Health/PE · Bones and muscles: not yet taken
-- Computer Science · Debugging: not yet taken
+## Grade 3 ✅ FINAL 100 — PROMOTED
+- Math · Multiplication: attempts 0 → 100 · **100**
+- Math · Fractions: attempts 0 → 100 · **100**
+- ELA · Paragraphs: attempts 0 → 100 · **100**
+- Science · Life cycles: attempts 0 → 100 · **100**
+- Science · Forces: attempts 0 → 100 · **100**
+- Social Studies · Communities and government: attempts 0 → 100 · **100**
+- Art · Symmetry in art: attempts 0 → 100 · **100**
+- Music · Note values: attempts 0 → 100 · **100**
+- Health/PE · Bones and muscles: attempts 0 → 100 · **100**
+- Computer Science · Debugging: attempts 0 → 100 · **100**
 
-## Grade 4
-- Math · Multi-digit multiplication: not yet taken
-- Math · Decimals: not yet taken
-- ELA · Main idea and details: not yet taken
-- Science · Energy: not yet taken
-- Science · Earth's layers: not yet taken
-- Social Studies · Regions of the United States: not yet taken
-- Art · Perspective: not yet taken
-- Music · Scales: not yet taken
-- Health/PE · Nutrition labels: not yet taken
-- Computer Science · Variables: not yet taken
+## Grade 4 ✅ FINAL 100 — PROMOTED
+- Math · Multi-digit multiplication: attempts 0 → 100 · **100**
+- Math · Decimals: attempts 0 → 100 · **100**
+- ELA · Main idea and details: attempts 0 → 100 · **100**
+- Science · Energy: attempts 0 → 100 · **100**
+- Science · Earth's layers: attempts 0 → 100 · **100**
+- Social Studies · Regions of the United States: attempts 0 → 100 · **100**
+- Art · Perspective: attempts 0 → 100 · **100**
+- Music · Scales: attempts 0 → 100 · **100**
+- Health/PE · Nutrition labels: attempts 0 → 100 · **100**
+- Computer Science · Variables: attempts 0 → 100 · **100**
 
-## Grade 5
-- Math · Fraction operations: not yet taken
-- Math · Volume: not yet taken
-- ELA · Figurative language: not yet taken
-- Science · Ecosystems: not yet taken
-- Science · Solar system: not yet taken
-- Social Studies · Early America: not yet taken
-- Art · Art history: ancient art: not yet taken
-- Music · Harmony: not yet taken
-- Health/PE · First aid basics: not yet taken
-- Computer Science · Conditionals: not yet taken
+## Grade 5 ✅ FINAL 100 — PROMOTED
+- Math · Fraction operations: attempts 0 → 100 · **100**
+- Math · Volume: attempts 0 → 100 · **100**
+- ELA · Figurative language: attempts 0 → 100 · **100**
+- Science · Ecosystems: attempts 0 → 100 · **100**
+- Science · Solar system: attempts 0 → 100 · **100**
+- Social Studies · Early America: attempts 0 → 100 · **100**
+- Art · Art history: ancient art: attempts 0 → 100 · **100**
+- Music · Harmony: attempts 0 → 100 · **100**
+- Health/PE · First aid basics: attempts 0 → 100 · **100**
+- Computer Science · Conditionals: attempts 0 → 100 · **100**
 
-## Grade 6
-- Math · Ratios and proportions: not yet taken
-- Math · Integers: not yet taken
-- ELA · Argument writing: not yet taken
-- Science · Cells: not yet taken
-- Science · Plate tectonics: not yet taken
-- Social Studies · Ancient civilizations: not yet taken
-- Art · Elements of design: not yet taken
-- Music · Music notation: not yet taken
-- Health/PE · Puberty and health: not yet taken
-- Computer Science · Functions: not yet taken
+## Grade 6 ✅ FINAL 100 — PROMOTED
+- Math · Ratios and proportions: attempts 100 → 100 · **100**
+- Math · Integers: attempts 0 → 100 · **100**
+- ELA · Argument writing: attempts 0 → 100 · **100**
+- Science · Cells: attempts 0 → 100 · **100**
+- Science · Plate tectonics: attempts 0 → 100 · **100**
+- Social Studies · Ancient civilizations: attempts 0 → 100 · **100**
+- Art · Elements of design: attempts 0 → 100 · **100**
+- Music · Music notation: attempts 0 → 100 · **100**
+- Health/PE · Puberty and health: attempts 0 → 100 · **100**
+- Computer Science · Functions: attempts 0 → 100 · **100**
 
-## Grade 7
-- Math · Pre-algebra: equations: not yet taken
-- Math · Probability: not yet taken
-- ELA · Literary analysis: not yet taken
-- Science · Genetics basics: not yet taken
-- Science · Chemical reactions: not yet taken
-- Social Studies · World geography and cultures: not yet taken
-- Art · Color theory deep: not yet taken
-- Music · Chords: not yet taken
-- Health/PE · Mental health: not yet taken
-- Computer Science · Data and lists: not yet taken
+## Grade 7 ✅ FINAL 100 — PROMOTED
+- Math · Pre-algebra: equations: attempts 0 → 100 · **100**
+- Math · Probability: attempts 0 → 100 · **100**
+- ELA · Literary analysis: attempts 0 → 100 · **100**
+- Science · Genetics basics: attempts 0 → 100 · **100**
+- Science · Chemical reactions: attempts 0 → 100 · **100**
+- Social Studies · World geography and cultures: attempts 0 → 100 · **100**
+- Art · Color theory deep: attempts 0 → 100 · **100**
+- Music · Chords: attempts 0 → 100 · **100**
+- Health/PE · Mental health: attempts 0 → 100 · **100**
+- Computer Science · Data and lists: attempts 0 → 100 · **100**
 
-## Grade 8
-- Math · Linear functions: not yet taken
-- Math · Pythagorean theorem: not yet taken
-- ELA · Research writing: not yet taken
-- Science · Newton's laws: not yet taken
-- Science · Evolution: not yet taken
-- Social Studies · U.S. Constitution: not yet taken
-- Art · Art movements: not yet taken
-- Music · Music history: not yet taken
-- Health/PE · Substance safety: not yet taken
-- Computer Science · Algorithms and sorting: not yet taken
+## Grade 8 ✅ FINAL 100 — PROMOTED
+- Math · Linear functions: attempts 0 → 100 · **100**
+- Math · Pythagorean theorem: attempts 0 → 100 · **100**
+- ELA · Research writing: attempts 0 → 100 · **100**
+- Science · Newton's laws: attempts 0 → 100 · **100**
+- Science · Evolution: attempts 0 → 100 · **100**
+- Social Studies · U.S. Constitution: attempts 0 → 100 · **100**
+- Art · Art movements: attempts 0 → 100 · **100**
+- Music · Music history: attempts 0 → 100 · **100**
+- Health/PE · Substance safety: attempts 0 → 100 · **100**
+- Computer Science · Algorithms and sorting: attempts 0 → 100 · **100**
 
-## Grade 9
-- Math · Algebra I: quadratics: not yet taken
-- Math · Systems of equations: not yet taken
-- ELA · Shakespeare and drama: not yet taken
-- Science · Biology: photosynthesis: not yet taken
-- Science · Cellular respiration: not yet taken
-- Social Studies · World history: empires: not yet taken
-- Art · Drawing from observation: not yet taken
-- Music · Music theory I: not yet taken
-- Health/PE · Fitness planning: not yet taken
-- Computer Science · Python programming: not yet taken
+## Grade 9 ✅ FINAL 100 — PROMOTED
+- Math · Algebra I: quadratics: attempts 0 → 100 · **100**
+- Math · Systems of equations: attempts 0 → 100 · **100**
+- ELA · Shakespeare and drama: attempts 0 → 100 · **100**
+- Science · Biology: photosynthesis: attempts 0 → 100 · **100**
+- Science · Cellular respiration: attempts 0 → 100 · **100**
+- Social Studies · World history: empires: attempts 0 → 100 · **100**
+- Art · Drawing from observation: attempts 0 → 100 · **100**
+- Music · Music theory I: attempts 0 → 100 · **100**
+- Health/PE · Fitness planning: attempts 0 → 100 · **100**
+- Computer Science · Python programming: attempts 0 → 100 · **100**
 
-## Grade 10
-- Math · Geometry: proofs: not yet taken
-- Math · Trigonometry basics: not yet taken
-- ELA · World literature: not yet taken
-- Science · Chemistry: periodic table: not yet taken
-- Science · Chemical bonding: not yet taken
-- Social Studies · Modern world history: not yet taken
-- Art · Digital art: not yet taken
-- Music · Composition: not yet taken
-- Health/PE · Disease prevention: not yet taken
-- Computer Science · Data structures: not yet taken
+## Grade 10 ✅ FINAL 100 — PROMOTED
+- Math · Geometry: proofs: attempts 0 → 100 · **100**
+- Math · Trigonometry basics: attempts 0 → 100 · **100**
+- ELA · World literature: attempts 0 → 100 · **100**
+- Science · Chemistry: periodic table: attempts 0 → 100 · **100**
+- Science · Chemical bonding: attempts 0 → 100 · **100**
+- Social Studies · Modern world history: attempts 0 → 100 · **100**
+- Art · Digital art: attempts 0 → 100 · **100**
+- Music · Composition: attempts 0 → 100 · **100**
+- Health/PE · Disease prevention: attempts 0 → 100 · **100**
+- Computer Science · Data structures: attempts 0 → 100 · **100**
 
 ## Grade 11
-- Math · Algebra II: logarithms: not yet taken
-- Math · Statistics: not yet taken
-- ELA · American literature: not yet taken
-- Science · Physics: mechanics: not yet taken
-- Science · Electricity: not yet taken
-- Social Studies · U.S. history: not yet taken
+- Math · Algebra II: logarithms: attempts 0 → 100 · **100**
+- Math · Statistics: attempts 0 → 100 · **100**
+- ELA · American literature: attempts 0 → 100 · **100**
+- Science · Physics: mechanics: attempts 0 → 100 · **100**
+- Science · Electricity: attempts 0 → 100 · **100**
+- Social Studies · U.S. history: attempts 0 → 100 · **100**
 - Art · Portfolio development: not yet taken
 - Music · Music theory II: not yet taken
 - Health/PE · Lifelong wellness: not yet taken

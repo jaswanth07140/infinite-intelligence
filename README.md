@@ -54,3 +54,18 @@ Store: `supermemory_store.json`, backfilled from lifetime memory.
 Honest label: local implementation unless SUPERMEMORY_API_KEY is set,
 in which case api.supermemory.ai is used with local fallback.
 CLI: `python3 supermemory.py add|search|profile|related|forget|backfill|stats`
+
+## Antigravity: teacher + shape (2026-12-16, owner's order "use both")
+- Teacher: real Antigravity CLI `agy` v1.5.32 installed at ~/.local/bin/agy,
+  wired into spark's router after his own GGUF, before Groq/Vision/Pollinations,
+  labeled "Antigravity agy teacher". Free plan = Gemini 4 Hydrogen, weekly quota.
+  NEEDS OWNER SIGN-IN once (`agy` in terminal, Google OAuth); until then calls
+  fail fast and log a labeled brain_skip. Alternative free route: Gemini API key
+  slot (env GEMINI_API_KEY or genesis/gemini-key.txt, never committed) ->
+  GeminiTeacherBrain, model gemini-4-hydrogen then gemini-2.5-flash, labeled.
+  Teachers only, never the engine; his 7B GGUF stays first.
+- Shape copied in antigravity.py: AgentManager (parallel agents + manager view),
+  Artifacts (proof-of-work records, one per generation/agent/check/automation),
+  BrowserCheck (fetch + assert title/text; text-level, honest), Automations
+  (scheduled jobs registry + run-due; watchdog cron can heartbeat it).
+  CLI: `python3 antigravity.py status|demo|check <url>|artifacts|automations ...`
