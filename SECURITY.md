@@ -4,7 +4,10 @@
 
 The goal-driven agent defaults to `workspace` mode. Its file tools are confined to a
 dedicated workspace outside the source checkout. Arbitrary shell commands and package
-installation are not exposed in this mode.
+installation are not exposed in this mode. File operations are resource-bounded:
+reads and single writes are limited to 1 MB, appends to 250 KB per call and 5 MB per
+file, and directory listings to 200 entries. Oversized reads/writes fail explicitly.
+Generated files are created with owner-only permissions on POSIX systems.
 
 `trusted` mode exposes shell commands and package installation using the permissions
 of the current operating-system account. This is not a sandbox. A command can access,
