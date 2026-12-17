@@ -143,7 +143,8 @@ class LifetimeMemory:
     def __init__(self):
         self.data = json.loads(MEMORY.read_text()) if MEMORY.exists() else {
             "episodic": [], "semantic": [], "procedural": [], "working": []}
-    def save(self): MEMORY.write_text(json.dumps(self.data, indent=1))
+    def save(self):
+        ii_storage.atomic_write_text(MEMORY, json.dumps(self.data, indent=1))
     def episode(self, event, emotion=0.0, generation=None):
         self.data["episodic"].append({"t": time.strftime("%Y-%m-%dT%H:%M:%S"),
             "generation": generation, "event": event, "emotion": emotion, "strength": 1.0})
@@ -403,11 +404,12 @@ def load_life():
         life.update(json.loads(LIFE_STATE.read_text()))
     life["label"] = SIM_LABEL
     return life
-def save_life(life): LIFE_STATE.write_text(json.dumps(life, indent=1))
+def save_life(life):
+    ii_storage.atomic_write_text(LIFE_STATE, json.dumps(life, indent=1))
 
 def _log(path, entry):
     entry["ts"] = time.strftime("%Y-%m-%dT%H:%M:%S")
-    with path.open("a") as f: f.write(json.dumps(entry) + "\n")
+    ii_storage.append_jsonl(path, entry)
 
 def tick(hours=1.0, activity="create", generation=None, event=None,
          brain_thought=None, brain_source=None):
