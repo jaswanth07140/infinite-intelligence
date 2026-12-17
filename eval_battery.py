@@ -43,10 +43,13 @@ import urllib.request
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+import ii_storage
 
 ROOT = Path(__file__).resolve().parent
 QUESTIONS_PATH = ROOT / "eval_questions.json"
-RESULTS_PATH = ROOT / "eval_results.jsonl"
+RESULTS_PATH = ii_storage.private_file(
+    "eval_results.jsonl", area="state", legacy=ROOT / "eval_results.jsonl"
+)
 GGUF_PATH = ROOT / "models" / "infinite-code-7b.gguf"
 LLAMA_CLI = next((str(c) for c in [Path.home() / "llama.cpp/current/llama-cli",
                                    Path.home() / "bin/llama-cli"] if c.exists()),
