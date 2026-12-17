@@ -346,45 +346,93 @@ def _curl_json(url, body, headers=None):
         raise RuntimeError(f"provider connection failed: {type(exc.reason).__name__}") from exc
 
 class RouterBrain:
-    """Every reachable AI. Tries all, labels source. No instruction
-    beyond the owner's line inside payload()."""
+    """Ordered AI-provider router with per-provider exponential cooldowns."""
     name = "router (all AIs)"
+
     def __init__(self):
         self.sources = []
-        # Only his own GGUFs in genesis/models. Stock engine-poc
-        # models are not him and must never wear his label; Vision
-        # remains available below as its own labeled source.
+        self.failures = {}
+        self.retry_after = {}
+        self.last_latency = {}
         ggufs = sorted((ROOT / "models").glob("*.gguf"))
-        if ggufs and (Path(LLAMA_CLI).exists() or subprocess.run(["which", "llama-cli"], capture_output=True).returncode == 0):
-            for g in ggufs:
-                self.sources.append((f"local GGUF {g.name}", LlamaBrain(g)))
-        # Antigravity teachers (agy CLI / Gemini free API), labeled,
-        # after his own GGUF, before other fallbacks. Teacher, never engine.
+        llama_available = Path(LLAMA_CLI).exists()
+        if not llama_available:
+            try:
+                llama_available = subprocess.run(
+                    ["which", "llama-cli"], capture_output=True, timeout=5
+                ).returncode == 0
+            except Exception:
+                llama_available = False
+        if ggufs and llama_available:
+            for model_path in ggufs:
+                self.sources.append((f"local GGUF {model_path.name}", LlamaBrain(model_path)))
         try:
             import antigravity
             self.sources += antigravity.teacher_sources()
-        except Exception:
-            pass
+        except Exception as exc:
+            self._config_skip("Antigravity teachers", exc)
         if TEACHER_CONFIG.exists():
-            self.sources.append(("Groq teacher", TeacherBrain()))
+            try:
+                self.sources.append(("Groq teacher", TeacherBrain()))
+            except Exception as exc:
+                self._config_skip("Groq teacher", exc)
         self.sources.append(("Vision engine", VisionBrain()))
         self.sources.append(("Pollinations text", PollinationsBrain()))
+
+    @staticmethod
+    def _config_skip(label, error):
+        try:
+            log({"event": "brain_config_skip", "brain": label,
+                 "error": type(error).__name__, "detail": str(error)[:200]})
+        except Exception:
+            pass
+
+    def health_snapshot(self):
+        now = time.monotonic()
+        return {
+            label: {
+                "consecutive_failures": self.failures.get(label, 0),
+                "cooldown_seconds": max(0.0, round(self.retry_after.get(label, 0) - now, 2)),
+                "last_latency_seconds": self.last_latency.get(label),
+            }
+            for label, _brain in self.sources
+        }
+
     def invent(self, generation, extra=None):
+        if not self.sources:
+            raise RuntimeError("no AI provider is configured")
+        now = time.monotonic()
+        available = [(label, brain) for label, brain in self.sources
+                     if self.retry_after.get(label, 0) <= now]
+        if not available:
+            # If every provider is cooling, probe the earliest recovery
+            # candidate rather than deadlocking the task permanently.
+            available = [min(self.sources,
+                             key=lambda item: self.retry_after.get(item[0], 0))]
         last = None
-        # His own GGUF first, always; other AIs are fallback only.
-        order = self.sources
-        for label, brain in order:
+        for label, brain in available:
+            started = time.monotonic()
             try:
                 idea = brain.invent(generation, extra)
+                if not isinstance(idea, dict):
+                    raise TypeError("provider returned a non-object response")
                 idea["_brain"] = label
                 self.name = label
+                self.failures[label] = 0
+                self.retry_after[label] = 0
+                self.last_latency[label] = round(time.monotonic() - started, 3)
                 return idea
-            except Exception as e:
-                last = e
+            except Exception as exc:
+                last = exc
+                count = self.failures.get(label, 0) + 1
+                self.failures[label] = count
+                cooldown = min(300, 5 * (2 ** min(count - 1, 6)))
+                self.retry_after[label] = time.monotonic() + cooldown
+                self.last_latency[label] = round(time.monotonic() - started, 3)
                 log({"event": "brain_skip", "generation": generation,
-                     "brain": label, "error": type(e).__name__,
-                     "detail": str(e)[:300]})
-        raise last
+                     "brain": label, "error": type(exc).__name__,
+                     "cooldown_seconds": cooldown, "detail": str(exc)[:300]})
+        raise last or RuntimeError("all AI providers failed")
 
 class VisionBrain:
     name = "Vision engine (vision.hostless.app)"
