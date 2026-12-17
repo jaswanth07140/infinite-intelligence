@@ -25,20 +25,66 @@ TEACHER_CONFIG = Path(os.environ.get(
     "INFINITE_TEACHERS_CONFIG",
     Path.home() / "workspace/infinite-site/infinite-apps/teachers-config.php"))
 
+SENSITIVE_PATH_MARKERS = {
+    ".ssh", ".aws", ".gnupg", ".azure", ".kube", ".netrc", ".npmrc",
+    ".pypirc", "credentials", "secrets",
+}
+SENSITIVE_NAME_MARKERS = (
+    "password", "passwd", "secret", "credential", "private_key",
+    "private-key", "access_token", "access-token", "api_key", "api-key",
+    "gemini-key", "id_rsa", "id_ed25519",
+)
+
+
+def _is_sensitive_path(path):
+    candidate = Path(path).expanduser().resolve()
+    parts = {part.casefold() for part in candidate.parts}
+    name = candidate.name.casefold()
+    if parts & SENSITIVE_PATH_MARKERS:
+        return True
+    if name == ".env" or name.startswith(".env."):
+        return True
+    return any(marker in name for marker in SENSITIVE_NAME_MARKERS)
+
+
+def _sensitive_reads_allowed():
+    return os.environ.get("II_ALLOW_SENSITIVE_READS", "").strip() == "1"
+
+
 def existing_files():
     # Most recently touched first, so payload shrinking drops the
-    # oldest work and keeps what he just made.
-    paths = [p for p in SELF.glob("*") if p.is_file()
-             and not p.name.startswith("improvement_")]
+    # oldest work and keeps what he just made. Never follow symlinks,
+    # read oversized files, or add likely credential material to prompts.
+    paths = []
+    if not SELF.is_dir():
+        return {}
+    for path in SELF.glob("*"):
+        try:
+            if path.is_symlink() or not path.is_file():
+                continue
+            if path.name.startswith("improvement_"):
+                continue
+            if not _sensitive_reads_allowed() and _is_sensitive_path(path):
+                continue
+            if path.stat().st_size > 200_000:
+                continue
+            paths.append(path)
+        except OSError:
+            continue
     out = {}
-    for p in sorted(paths, key=lambda p: p.stat().st_mtime, reverse=True):
-        txt = p.read_text(errors="replace")
+    for path in sorted(paths, key=lambda item: item.stat().st_mtime, reverse=True):
+        try:
+            txt = path.read_text(errors="replace")
+        except OSError:
+            continue
         if len(txt.strip()) < 10:
-            continue  # empty/trivial creations are not work to build on
-        if p.suffix == ".py":
-            try: compile(txt, p.name, "exec")
-            except SyntaxError: continue
-        out[p.name] = txt[:2500]
+            continue
+        if path.suffix == ".py":
+            try:
+                compile(txt, path.name, "exec")
+            except SyntaxError:
+                continue
+        out[path.name] = txt[:2500]
     return out
 
 def _shrink(obj, strcap, listcap):
@@ -484,12 +530,31 @@ def web_search(q):
 
 def read_any(path):
     try:
-        fp = Path(path).expanduser()
+        fp = Path(path).expanduser().resolve()
+        if not _sensitive_reads_allowed() and _is_sensitive_path(fp):
+            raise PermissionError(
+                "reading likely credential files is disabled; set "
+                "II_ALLOW_SENSITIVE_READS=1 only when you intend to share them"
+            )
         if fp.is_dir():
-            return sorted(str(x) for x in fp.iterdir())[:200]
+            entries = []
+            for child in sorted(fp.iterdir(), key=lambda item: item.name.casefold()):
+                try:
+                    if child.is_symlink():
+                        continue
+                    if not _sensitive_reads_allowed() and _is_sensitive_path(child):
+                        continue
+                    entries.append(str(child))
+                    if len(entries) >= 200:
+                        break
+                except OSError:
+                    continue
+            return entries
+        if fp.stat().st_size > 1_000_000:
+            raise ValueError("file is larger than the 1 MB read limit")
         return fp.read_text(errors="replace")[:8000]
-    except Exception as e:
-        return {"error": type(e).__name__}
+    except Exception as exc:
+        return {"error": type(exc).__name__, "detail": str(exc)[:240]}
 
 def doctor():
     """Inspect local provider setup without network calls or revealing secrets."""
