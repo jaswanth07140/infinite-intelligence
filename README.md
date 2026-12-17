@@ -91,6 +91,23 @@ The ignore rules prevent many new runtime files from being added, but do not unt
 files already committed and do not erase Git history. Existing tracked personal state
 must be reviewed separately before the repository is considered private or sanitized.
 
+## Mastery, code practice, experience, and jobs
+
+The optional mastery, code-expert, experience, and jobs workflows store their state,
+logs, reports, and generated artifacts in private XDG data/state directories. Existing
+checkout files are copied on first use; the original tracked copies are not deleted.
+
+Model-written Python in the code-expert and mastery judges is skipped by default.
+To run those checks, set `II_ALLOW_CODE_EXPERT_EXECUTION=1` only inside a disposable,
+low-privilege VM/container. This is an execution opt-in, not a sandbox.
+
+```bash
+python3 mastery.py status
+python3 code_expert.py list
+python3 experience.py status
+python3 jobs.py inbox
+```
+
 ## Learning and memory
 
 - `life.py`: an explicitly labeled simulation with persistent episodic, semantic, and
