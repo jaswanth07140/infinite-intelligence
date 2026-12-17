@@ -11,7 +11,7 @@ brain until his 7B is served; key read from teachers-config.php,
 never printed) -> nothing. Offline = no generation, no placeholder.
 Only KILL file / `stop` and the log remain.
 """
-import fcntl, hashlib, json, os, re, subprocess, sys, time, urllib.request, urllib.error
+import fcntl, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.request, urllib.error
 from pathlib import Path
 import ii_storage
 
@@ -476,6 +476,65 @@ def read_any(path):
     except Exception as e:
         return {"error": type(e).__name__}
 
+def doctor():
+    """Inspect local provider setup without network calls or revealing secrets."""
+    report = {
+        "checks_are_static_only": True,
+        "providers": {},
+        "local_models": [],
+        "runtime": {},
+        "notes": [
+            "This command does not contact hosted providers.",
+            "Configured credentials do not prove that a provider is reachable or that a model is available.",
+        ],
+    }
+    config_status = {"file_present": TEACHER_CONFIG.is_file()}
+    if TEACHER_CONFIG.is_file():
+        try:
+            cfg = TEACHER_CONFIG.read_text(errors="replace")
+            for field in ("key", "model", "base_url", "searchapi_key"):
+                config_status[field + "_present"] = bool(
+                    re.search(r"['\"]" + re.escape(field) + r"['\"]\s*=>\s*['\"][^'\"]+['\"]", cfg)
+                )
+            config_status["parseable_text"] = True
+        except OSError as exc:
+            config_status["parseable_text"] = False
+            config_status["error"] = type(exc).__name__
+    else:
+        config_status.update({
+            "key_present": False, "model_present": False,
+            "base_url_present": False, "searchapi_key_present": False,
+        })
+    report["providers"]["teacher_config"] = config_status
+
+    report["providers"]["gemini_key_slot_present"] = bool(
+        os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    )
+    try:
+        import antigravity
+        report["providers"]["gemini_key_slot_present"] = (
+            report["providers"]["gemini_key_slot_present"] or bool(antigravity.gemini_key())
+        )
+        report["providers"]["antigravity_cli_present"] = bool(antigravity.AGY)
+    except Exception:
+        report["providers"]["antigravity_cli_present"] = False
+
+    model_dir = ROOT / "models"
+    if model_dir.is_dir():
+        report["local_models"] = [
+            {"name": p.name, "bytes": p.stat().st_size}
+            for p in sorted(model_dir.glob("*.gguf")) if p.is_file() and not p.is_symlink()
+        ]
+    llama = Path(LLAMA_CLI).expanduser()
+    report["runtime"]["llama_cli_available"] = llama.is_file() or bool(shutil.which("llama-cli"))
+    report["runtime"]["python"] = sys.version.split()[0]
+    report["runtime"]["data_directory"] = str(ii_storage.data_dir())
+    report["runtime"]["state_directory"] = str(ii_storage.state_dir())
+    report["providers"]["vision_fallback_in_router"] = True
+    report["providers"]["pollinations_fallback_in_router"] = True
+    return report
+
+
 def pick_brain():
     return RouterBrain()
 
@@ -649,6 +708,8 @@ if __name__ == "__main__":
     elif cmd == "status":
         print(STATE.read_text() if STATE.exists() else "blank")
         print("self/:", sorted(p.name for p in SELF.glob("*")) if SELF.exists() else [])
+    elif cmd == "doctor":
+        print(json.dumps(doctor(), indent=2))
     elif cmd == "stop":
         KILL.write_text("stop\n"); print("kill switch on")
     elif cmd == "resume":
