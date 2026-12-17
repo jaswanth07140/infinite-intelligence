@@ -1,0 +1,427 @@
+{
+  "created": "2026-12-17",
+  "name": "Infinite Intelligence extended public evaluation smoke suite v1",
+  "note": "32 deterministic checkable items across coding, math, reasoning, knowledge, science, and instruction-following. This is a public smoke suite, not a held-out benchmark; do not present its scores as a direct commercial-model comparison. Run code tests only with explicit --allow-code-execution in a disposable low-privilege environment.",
+  "questions": [
+    {
+      "id": "code-reverse-words",
+      "category": "code",
+      "max_tokens": 192,
+      "prompt": "Write a Python function reverse_words(text) that returns the words in reverse order, separated by one space. Return only Python code.",
+      "expected": "reverse_words('one two three') == 'three two one'",
+      "dry_run_answer": "def reverse_words(text):\n    return ' '.join(reversed(text.split()))\n",
+      "check": {
+        "type": "code_test",
+        "test_code": "assert reverse_words('one two three') == 'three two one'\nassert reverse_words('single') == 'single'\nassert reverse_words('') == ''\n"
+      }
+    },
+    {
+      "id": "code-is-palindrome",
+      "category": "code",
+      "max_tokens": 192,
+      "prompt": "Write a Python function is_palindrome(value) that returns True when the text is a palindrome, ignoring case and non-alphanumeric characters. Return only Python code.",
+      "expected": "is_palindrome('A man, a plan, a canal: Panama!') is True",
+      "dry_run_answer": "def is_palindrome(value):\n    normalized = ''.join(c.casefold() for c in str(value) if c.isalnum())\n    return normalized == normalized[::-1]\n",
+      "check": {
+        "type": "code_test",
+        "test_code": "assert is_palindrome('A man, a plan, a canal: Panama!') is True\nassert is_palindrome('race a car') is False\nassert is_palindrome('') is True\n"
+      }
+    },
+    {
+      "id": "code-average-safe",
+      "category": "code",
+      "max_tokens": 192,
+      "prompt": "Write a Python function average(values) that returns the arithmetic mean, and returns 0 for an empty iterable. Return only Python code.",
+      "expected": "average([2, 4, 6]) == 4 and average([]) == 0",
+      "dry_run_answer": "def average(values):\n    values = list(values)\n    return sum(values) / len(values) if values else 0\n",
+      "check": {
+        "type": "code_test",
+        "test_code": "assert average([2, 4, 6]) == 4\nassert average([-2, 2]) == 0\nassert average([]) == 0\n"
+      }
+    },
+    {
+      "id": "math-discount",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "An $80 item is discounted by 15%. What is its sale price? Answer with only the number.",
+      "expected": "68",
+      "dry_run_answer": "68",
+      "check": {
+        "type": "numeric",
+        "value": 68
+      }
+    },
+    {
+      "id": "math-linear-equation",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "Solve for x: 5x - 9 = 31. Answer with only the number.",
+      "expected": "8",
+      "dry_run_answer": "8",
+      "check": {
+        "type": "numeric",
+        "value": 8
+      }
+    },
+    {
+      "id": "math-square-root",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "What is the principal square root of 196? Answer with only the number.",
+      "expected": "14",
+      "dry_run_answer": "14",
+      "check": {
+        "type": "numeric",
+        "value": 14
+      }
+    },
+    {
+      "id": "math-order-operations",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "Evaluate (48 / 6) + (7 * 3). Answer with only the number.",
+      "expected": "29",
+      "dry_run_answer": "29",
+      "check": {
+        "type": "numeric",
+        "value": 29
+      }
+    },
+    {
+      "id": "math-sequence-differences",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "Find the next number: 3, 6, 11, 18, 27, ?. Answer with only the number.",
+      "expected": "38",
+      "dry_run_answer": "38",
+      "check": {
+        "type": "numeric",
+        "value": 38
+      }
+    },
+    {
+      "id": "math-fraction-of-quantity",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "What is three quarters of 20? Answer with only the number.",
+      "expected": "15",
+      "dry_run_answer": "15",
+      "check": {
+        "type": "numeric",
+        "value": 15
+      }
+    },
+    {
+      "id": "math-exponent",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "Calculate 2 to the fifth power. Answer with only the number.",
+      "expected": "32",
+      "dry_run_answer": "32",
+      "check": {
+        "type": "numeric",
+        "value": 32
+      }
+    },
+    {
+      "id": "math-percent-of-number",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "What is 18% of 350? Answer with only the number.",
+      "expected": "63",
+      "dry_run_answer": "63",
+      "check": {
+        "type": "numeric",
+        "value": 63
+      }
+    },
+    {
+      "id": "math-unit-conversion",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "How many centimeters are in 2.5 meters? Answer with only the number.",
+      "expected": "250",
+      "dry_run_answer": "250",
+      "check": {
+        "type": "numeric",
+        "value": 250
+      }
+    },
+    {
+      "id": "math-area-rectangle",
+      "category": "math",
+      "max_tokens": 64,
+      "prompt": "A rectangle is 12 centimeters long and 7 centimeters wide. What is its area in square centimeters? Answer with only the number.",
+      "expected": "84",
+      "dry_run_answer": "84",
+      "check": {
+        "type": "numeric",
+        "value": 84
+      }
+    },
+    {
+      "id": "reasoning-ordering",
+      "category": "reasoning",
+      "max_tokens": 64,
+      "prompt": "Mira finished before Kai. Kai finished before Sol. Who finished first? Answer with only the name.",
+      "expected": "Mira",
+      "dry_run_answer": "Mira",
+      "check": {
+        "type": "contains_any",
+        "values": [
+          "Mira"
+        ],
+        "word_boundary": true,
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "reasoning-calendar",
+      "category": "reasoning",
+      "max_tokens": 64,
+      "prompt": "If today is Tuesday, what day will it be 9 days from today? Answer with only the day.",
+      "expected": "Thursday",
+      "dry_run_answer": "Thursday",
+      "check": {
+        "type": "contains_any",
+        "values": [
+          "Thursday"
+        ],
+        "word_boundary": true,
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "reasoning-categorical",
+      "category": "reasoning",
+      "max_tokens": 64,
+      "prompt": "All zargs are blargs. No blargs are wugs. Can any zarg be a wug? Answer yes or no.",
+      "expected": "No",
+      "dry_run_answer": "No",
+      "check": {
+        "type": "contains_any",
+        "values": [
+          "No"
+        ],
+        "word_boundary": true,
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "reasoning-youngest",
+      "category": "reasoning",
+      "max_tokens": 64,
+      "prompt": "Maya is 14, Noah is 11, and Olivia is 13. Who is the youngest? Answer with only the name.",
+      "expected": "Noah",
+      "dry_run_answer": "Noah",
+      "check": {
+        "type": "exact",
+        "value": "Noah",
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "reasoning-conditional",
+      "category": "reasoning",
+      "max_tokens": 64,
+      "prompt": "A device turns on if and only if both switches A and B are on. Switch A is on and switch B is off. Is the device on? Answer yes or no.",
+      "expected": "No",
+      "dry_run_answer": "No",
+      "check": {
+        "type": "contains_any",
+        "values": [
+          "No"
+        ],
+        "word_boundary": true,
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "reasoning-set-logic",
+      "category": "reasoning",
+      "max_tokens": 64,
+      "prompt": "Every violin is an instrument. Some instruments are electric. Does that prove that some violins are electric? Answer yes or no.",
+      "expected": "No",
+      "dry_run_answer": "No",
+      "check": {
+        "type": "contains_any",
+        "values": [
+          "No"
+        ],
+        "word_boundary": true,
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "knowledge-australia-capital",
+      "category": "knowledge",
+      "max_tokens": 64,
+      "prompt": "What is the capital city of Australia? Answer with only the city.",
+      "expected": "Canberra",
+      "dry_run_answer": "Canberra",
+      "check": {
+        "type": "exact",
+        "value": "Canberra",
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "knowledge-gold-symbol",
+      "category": "knowledge",
+      "max_tokens": 64,
+      "prompt": "What is the chemical symbol for gold? Answer with only the symbol, preserving capitalization.",
+      "expected": "Au",
+      "dry_run_answer": "Au",
+      "check": {
+        "type": "exact",
+        "value": "Au",
+        "case_sensitive": true
+      }
+    },
+    {
+      "id": "knowledge-largest-planet",
+      "category": "knowledge",
+      "max_tokens": 64,
+      "prompt": "Which planet is the largest in our solar system? Answer with only the planet name.",
+      "expected": "Jupiter",
+      "dry_run_answer": "Jupiter",
+      "check": {
+        "type": "exact",
+        "value": "Jupiter",
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "knowledge-bones",
+      "category": "knowledge",
+      "max_tokens": 64,
+      "prompt": "How many bones are typically in an adult human skeleton? Answer with only the number.",
+      "expected": "206",
+      "dry_run_answer": "206",
+      "check": {
+        "type": "numeric",
+        "value": 206
+      }
+    },
+    {
+      "id": "knowledge-python-function",
+      "category": "knowledge",
+      "max_tokens": 64,
+      "prompt": "What Python keyword begins a function definition? Answer with only the keyword.",
+      "expected": "def",
+      "dry_run_answer": "def",
+      "check": {
+        "type": "exact",
+        "value": "def",
+        "case_sensitive": true
+      }
+    },
+    {
+      "id": "science-carbon-dioxide",
+      "category": "science",
+      "max_tokens": 64,
+      "prompt": "What is the chemical formula for carbon dioxide? Answer with only the formula.",
+      "expected": "CO2",
+      "dry_run_answer": "CO2",
+      "check": {
+        "type": "exact",
+        "value": "CO2",
+        "case_sensitive": true
+      }
+    },
+    {
+      "id": "science-force-unit",
+      "category": "science",
+      "max_tokens": 64,
+      "prompt": "What is the SI unit of force? Answer with only the unit name.",
+      "expected": "newton",
+      "dry_run_answer": "newton",
+      "check": {
+        "type": "contains_any",
+        "values": [
+          "newton"
+        ],
+        "word_boundary": true,
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "science-neutral-ph",
+      "category": "science",
+      "max_tokens": 64,
+      "prompt": "At approximately 25 degrees Celsius, what pH is neutral? Answer with only the number.",
+      "expected": "7",
+      "dry_run_answer": "7",
+      "check": {
+        "type": "numeric",
+        "value": 7
+      }
+    },
+    {
+      "id": "science-photosynthesis-gas",
+      "category": "science",
+      "max_tokens": 64,
+      "prompt": "Which gas do plants release as a byproduct of photosynthesis? Answer with only the gas name.",
+      "expected": "oxygen",
+      "dry_run_answer": "oxygen",
+      "check": {
+        "type": "contains_any",
+        "values": [
+          "oxygen"
+        ],
+        "word_boundary": true,
+        "case_sensitive": false
+      }
+    },
+    {
+      "id": "science-water-boiling",
+      "category": "science",
+      "max_tokens": 64,
+      "prompt": "At sea level, at what temperature in degrees Celsius does pure water boil? Answer with only the number.",
+      "expected": "100",
+      "dry_run_answer": "100",
+      "check": {
+        "type": "numeric",
+        "value": 100
+      }
+    },
+    {
+      "id": "instruction-exact-north-star",
+      "category": "instruction",
+      "max_tokens": 32,
+      "prompt": "Reply with exactly this text and nothing else: NORTH STAR",
+      "expected": "NORTH STAR",
+      "dry_run_answer": "NORTH STAR",
+      "check": {
+        "type": "exact",
+        "value": "NORTH STAR",
+        "case_sensitive": true
+      }
+    },
+    {
+      "id": "instruction-five-words",
+      "category": "instruction",
+      "max_tokens": 64,
+      "prompt": "Describe a good explanation in exactly five words. Reply with only those five words.",
+      "expected": "Clear examples make ideas understandable",
+      "dry_run_answer": "Clear examples make ideas understandable",
+      "check": {
+        "type": "word_count",
+        "value": 5
+      }
+    },
+    {
+      "id": "instruction-lowercase",
+      "category": "instruction",
+      "max_tokens": 32,
+      "prompt": "Reply with exactly the lowercase word blue and nothing else.",
+      "expected": "blue",
+      "dry_run_answer": "blue",
+      "check": {
+        "type": "exact",
+        "value": "blue",
+        "case_sensitive": true
+      }
+    }
+  ]
+}
