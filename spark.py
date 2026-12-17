@@ -278,13 +278,25 @@ class LlamaBrain:
 
 
 def _curl_json(url, body, headers=None):
-    args = ["curl", "-s", "--http1.1", "-A", "Mozilla/5.0",
-            "-H", "Content-Type: application/json"]
-    for k, v in (headers or {}).items():
-        args += ["-H", f"{k}: {v}"]
-    args += ["-d", json.dumps(body), url]
-    r = subprocess.run(args, capture_output=True, text=True, timeout=180)
-    return json.loads(r.stdout)
+    """POST JSON without exposing authorization headers in process arguments."""
+    request_headers = {"Content-Type": "application/json",
+                       "User-Agent": "InfiniteIntelligence/1.0"}
+    request_headers.update(headers or {})
+    req = urllib.request.Request(
+        url, data=json.dumps(body).encode("utf-8"),
+        headers=request_headers, method="POST"
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=180) as response:
+            raw = response.read(2_000_001)
+        if len(raw) > 2_000_000:
+            raise RuntimeError("provider response exceeded 2 MB")
+        return json.loads(raw.decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        detail = exc.read(2000).decode("utf-8", "replace")
+        raise RuntimeError(f"provider HTTP {exc.code}: {detail[:500]}") from exc
+    except urllib.error.URLError as exc:
+        raise RuntimeError(f"provider connection failed: {type(exc.reason).__name__}") from exc
 
 class RouterBrain:
     """Every reachable AI. Tries all, labels source. No instruction
