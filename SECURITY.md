@@ -17,6 +17,12 @@ Genesis-generated Python and shell files are saved but not executed by default. 
 must be treated as untrusted; this flag does not isolate it. The evaluation battery has
 a separate explicit `--allow-code-execution` opt-in for model-written code checks.
 
+The code-expert and mastery judges also skip model-written Python unless
+`II_ALLOW_CODE_EXPERT_EXECUTION=1` is explicitly set. This is not a sandbox: enabled
+Python can read and modify files, access the network, and launch other processes using
+the current account's permissions. Enable it only in a disposable low-privilege
+VM/container after inspecting the candidate code.
+
 ## Private runtime storage
 
 The project stores runtime data outside its checkout:
@@ -30,12 +36,16 @@ the current user and private files are created with restrictive permissions.
 
 On first use, the storage module copies regular legacy files and directories into the
 private locations; it does not remove the originals. Symlinks are skipped during
-migration. Atomic replacement is used for key state files.
+migration. Atomic replacement is used for key state files. The mastery, code-expert,
+experience, jobs, and teacher modules now use this layer for runtime state, logs,
+reports, and generated work. Teacher server logs are private too.
 
 **Important:** This does not retroactively make the public Git repository private.
 Files already tracked remain tracked unless explicitly removed in a new commit, and
-older commits remain available in Git history. Assume previously committed personal
-data may have been copied. Review the tracked files and Git history, rotate any
+older commits remain available in Git history. Previously committed mastery, experience,
+jobs, and code-expert state/artifacts may still be tracked in the repository and its
+history; migration and ignore rules do not untrack or erase old copies. Assume any
+previously committed personal data may have been copied. Review the tracked files and Git history, rotate any
 credentials that may have been committed, and use a deliberate history-cleanup process
 if data must be removed from repository history.
 
