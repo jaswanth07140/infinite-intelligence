@@ -459,6 +459,11 @@ def _life_environment():
     except Exception:
         return None
 
+def generated_execution_enabled() -> bool:
+    """Whether generated Python/shell files may be executed by the legacy loop."""
+    return os.environ.get("II_EXECUTE_GENERATED", "").strip() == "1"
+
+
 def _life_hook(gen, target_name, ok, brain_label, thought):
     """After each generation: memory, attention, inner monologue
     (brain thought verbatim+labeled, else simulation template),
@@ -527,7 +532,7 @@ def run(generations=5):
                 target = SELF / f"{target.stem}_{gen}.py"
             ii_storage.atomic_write_text(target, idea["code"])
             executed = False
-            execute_generated = os.environ.get("II_EXECUTE_GENERATED", "").strip() == "1"
+            execute_generated = generated_execution_enabled()
             try:
                 if target.suffix in {".py", ".sh"} and not execute_generated:
                     ok = True
