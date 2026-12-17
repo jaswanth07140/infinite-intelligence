@@ -45,7 +45,10 @@ python3 agent.py --resume --steps 40
 
 The default `workspace` mode confines the agent's file tools to a dedicated workspace
 under `~/.local/share/infinite-intelligence/workspace` (or `$XDG_DATA_HOME`).
-It does not expose arbitrary shell or package installation.
+It does not expose arbitrary shell or package installation. File tools also apply
+resource limits: reads are capped at 1 MB, single writes at 1 MB, appends at 250 KB
+per call and 5 MB per file, and directory listings at 200 entries. Oversized reads
+and writes fail explicitly instead of silently returning partial content.
 
 `--mode trusted` exposes shell commands and package installation using the permissions
 of the operating-system account running the program. This is **not a sandbox**.
