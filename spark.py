@@ -515,18 +515,82 @@ class PollinationsBrain:
              "messages": [{"role": "user", "content": payload(generation, extra, budget=14000)}]})
         return parse(_content(data), strict=_is_agent_request(extra))
 
+def normalize_search_results(results, limit=8):
+    """Keep bounded, deduplicated HTTP(S) sources with stable citation IDs.
+
+    Search snippets are leads, not verified facts. Fetch and inspect a source
+    before relying on it for consequential claims.
+    """
+    if not isinstance(results, list):
+        return []
+    normalized, seen = [], set()
+    for item in results:
+        if not isinstance(item, dict):
+            continue
+        raw_url = item.get("link") or item.get("url")
+        if not isinstance(raw_url, str) or len(raw_url) > 8192:
+            continue
+        try:
+            parsed = urllib.parse.urlsplit(raw_url.strip())
+            scheme = parsed.scheme.lower()
+            if scheme not in {"http", "https"} or not parsed.hostname:
+                continue
+            if parsed.username is not None or parsed.password is not None:
+                continue
+            host = parsed.hostname.encode("idna").decode("ascii").lower().rstrip(".")
+            if not host or host == "localhost" or host.endswith((".localhost", ".local", ".internal", ".lan")):
+                continue
+            port = parsed.port
+            if port is not None and not 1 <= port <= 65535:
+                continue
+            netloc = f"[{host}]" if ":" in host else host
+            if port is not None:
+                netloc += f":{port}"
+            url = urllib.parse.urlunsplit((scheme, netloc, parsed.path or "/", parsed.query, ""))
+        except (UnicodeError, ValueError):
+            continue
+        if url in seen:
+            continue
+        seen.add(url)
+        normalized.append({
+            "source_id": f"S{len(normalized) + 1}",
+            "title": str(item.get("title") or host)[:300],
+            "link": url,
+            "host": host,
+            "snippet": str(item.get("snippet") or "")[:1200],
+            "evidence_status": "search_snippet_unverified",
+        })
+        if len(normalized) >= max(1, min(int(limit), 8)):
+            break
+    return normalized
+
+
 def web_search(q):
+    """Return bounded search leads with stable IDs; snippets are not verified."""
     try:
+        if not isinstance(q, str) or not q.strip():
+            raise ValueError("query must be non-empty text")
+        if len(q) > 4000:
+            raise ValueError("query exceeds 4000 characters")
         cfg = TEACHER_CONFIG.read_text()
-        key = re.search(r"'searchapi_key'\s*=>\s*'([^']+)'", cfg).group(1)
-        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.parse.quote(q,safe='')
-        req = urllib.request.Request(url, headers={"Authorization": "Bearer " + key,
-                                                   "User-Agent": "Mozilla/5.0"})
-        data = json.loads(urllib.request.urlopen(req, timeout=60).read())
-        return [{"title": r.get("title"), "link": r.get("link"),
-                 "snippet": r.get("snippet")} for r in data.get("organic_results", [])[:8]]
+        match = re.search(r"'searchapi_key'\\s*=>\\s*'([^']+)'", cfg)
+        if not match:
+            raise RuntimeError("search provider credential is not configured")
+        key = match.group(1)
+        url = "https://www.searchapi.io/api/v1/search?engine=google&q=" + urllib.parse.quote(q, safe="")
+        req = urllib.request.Request(url, headers={
+            "Authorization": "Bearer " + key,
+            "User-Agent": "InfiniteIntelligence/1.0",
+            "Accept": "application/json",
+        })
+        with urllib.request.urlopen(req, timeout=20) as response:
+            raw = response.read(1_000_001)
+        if len(raw) > 1_000_000:
+            raise ValueError("search response exceeded 1 MB")
+        data = json.loads(raw)
+        return normalize_search_results(data.get("organic_results", []))
     except Exception as e:
-        return {"error": type(e).__name__}
+        return {"error": type(e).__name__, "detail": str(e)[:180]}
 
 def read_any(path):
     try:
